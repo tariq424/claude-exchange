@@ -2,7 +2,7 @@
     "schema":  "stock-result/1",
     "request_id":  "20261210_144709_short_b3",
     "status":  "not_found",
-    "delivered_at":  "2026-12-10T16:54:13-05:00",
+    "delivered_at":  "2026-12-10T17:01:12-05:00",
     "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\short_b3_stock.mp4",
     "source":  "",
     "page_url":  "",
@@ -15,5 +15,5 @@
     "bytes":  0,
     "sha256":  "",
     "people_check":  "",
-    "notes":  "searched Pexels, Mixkit, Pixabay with queries: printing press newspaper | newspaper printing machine"
+    "notes":  "round2: Mixkit tags printing,newspaper,press,printing-press; Pexels/Coverr query: printing press"
 }

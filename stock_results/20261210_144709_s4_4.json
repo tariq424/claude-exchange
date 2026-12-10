@@ -2,7 +2,7 @@
     "schema":  "stock-result/1",
     "request_id":  "20261210_144709_s4_4",
     "status":  "not_found",
-    "delivered_at":  "2026-12-10T16:54:45-05:00",
+    "delivered_at":  "2026-12-10T17:04:54-05:00",
     "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\s4_4_stock.mp4",
     "source":  "",
     "page_url":  "",
@@ -15,5 +15,5 @@
     "bytes":  0,
     "sha256":  "",
     "people_check":  "",
-    "notes":  "searched Pexels, Mixkit, Pixabay with queries: businessman suit sitting table | man in suit meeting table"
+    "notes":  "round2: Mixkit tags businessman,business-meeting,suit,meeting; Pexels/Coverr query: businessman suit table"
 }
