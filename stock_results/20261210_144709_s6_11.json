@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_144709_s6_11",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-10T16:56:30-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\s6_11_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "searched Pexels, Mixkit, Pixabay with queries: stacks of money banknotes | counting money stacks"
+}
