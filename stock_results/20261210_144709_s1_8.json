@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_144709_s1_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-10T16:54:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\s1_8_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/businesswoman-suit-office/",
+    "download_url":  "https://assets.mixkit.co/videos/199/199-360.mp4",
+    "licence":  "Mixkit License (free commercial use)",
+    "license":  "Mixkit License (free commercial use)",
+    "width":  640,
+    "height":  360,
+    "duration_sec":  15.3,
+    "bytes":  917383,
+    "sha256":  "2f70f10a7d7e9ca1ccfd058575106ccbe8ba2c40090b07ed2e21415c307e247d",
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  ""
+}

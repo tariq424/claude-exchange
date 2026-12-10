@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_144709_s2_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-10T16:54:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\s2_3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/business-people-shaking-hands/",
+    "download_url":  "https://assets.mixkit.co/videos/15773/15773-360.mp4",
+    "licence":  "Mixkit License (free commercial use)",
+    "license":  "Mixkit License (free commercial use)",
+    "width":  640,
+    "height":  360,
+    "duration_sec":  8.2,
+    "bytes":  498096,
+    "sha256":  "45c1b55d9964385ff6b076a9b82def50319b53c5815fb794e0439cfe5ffa6715",
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  ""
+}

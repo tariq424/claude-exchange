@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_144709_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-10T16:54:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\short_b7_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/white-house-washington/",
+    "download_url":  "https://assets.mixkit.co/videos/22786/22786-360.mp4",
+    "licence":  "Mixkit License (free commercial use)",
+    "license":  "Mixkit License (free commercial use)",
+    "width":  null,
+    "height":  null,
+    "duration_sec":  null,
+    "bytes":  null,
+    "sha256":  null,
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  ""
+}

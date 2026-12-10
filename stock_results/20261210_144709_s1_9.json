@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_144709_s1_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-10T16:54:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_144709\\assets\\s1_9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/skyscrapers-low-angle-city/",
+    "download_url":  "https://assets.mixkit.co/videos/40711/40711-360.mp4",
+    "licence":  "Mixkit License (free commercial use)",
+    "license":  "Mixkit License (free commercial use)",
+    "width":  640,
+    "height":  360,
+    "duration_sec":  9.1,
+    "bytes":  717155,
+    "sha256":  "6dc5b3bed8e4c9edc06e11f9e0f5958dfdb820eba6e05d75aaa14b55d03ae9f2",
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  ""
+}
