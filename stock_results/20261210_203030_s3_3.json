@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261210_203030_s3_3",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-11T02:22:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261210_203030\\assets\\s3_3_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "open search across free sources found no downloadable clip passing cursory subject check"
+}
