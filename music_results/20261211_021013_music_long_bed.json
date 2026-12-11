@@ -1,11 +1,11 @@
 {
     "schema":  "music-result/1",
     "request_id":  "20261211_021013_music_long_bed",
-    "status":  "error",
-    "delivered_at":  "2026-12-11T04:22:29-05:00",
+    "status":  "refused",
+    "delivered_at":  "2026-12-11T05:02:45-05:00",
     "target_path":  "F:\\videos_test\\jobs\\20261211_021013\\assets\\music_long_bed.mp3",
     "duration_sec":  0,
     "bytes":  0,
     "sha256":  "",
-    "notes":  "no audio downloaded"
+    "notes":  "Gemini reply verbatim: Couldn\u0027t generate content. Try again. (1211)"
 }
