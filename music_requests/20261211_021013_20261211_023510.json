@@ -1,0 +1,31 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261211_021013_20261211_023510",
+ "job_id": "20261211_021013",
+ "requests": [
+  {
+   "request_id": "20261211_021013_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a tense cinematic build-up, low pulsing strings and a ticking pulse, 15-20 seconds, ending on a hit, with choir pads and deep drums. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: AI's 6-Month Countdown.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261211_021013\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261211_021013_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with choir pads and deep drums. It is quiet background music under a narrator for a whole news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: AI's 6-Month Countdown.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261211_021013\\assets\\music_long_bed.mp3"
+  },
+  {
+   "request_id": "20261211_021013_music_short_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with orchestral brass and timpani. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: He Turned Down $200M To Warn You.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261211_021013\\assets\\music_short_hook.mp3"
+  },
+  {
+   "request_id": "20261211_021013_music_short_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with orchestral brass and timpani. It is quiet background music under a narrator for a whole news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: He Turned Down $200M To Warn You.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261211_021013\\assets\\music_short_bed.mp3"
+  }
+ ]
+}
