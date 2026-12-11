@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261211_021013_s7_12",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-11T02:41:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261211_021013\\assets\\s7_12_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "no suitable free clip found after open-ended search"
+}

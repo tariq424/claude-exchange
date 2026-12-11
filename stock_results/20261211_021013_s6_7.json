@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261211_021013_s6_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-11T02:41:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261211_021013\\assets\\s6_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20corridor%20hallway",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-walking-down-a-hallway-7053/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.6,
+    "bytes":  3228876,
+    "sha256":  "064529ed02fc410f0ae2d3983b391b080c4b5615143cd0ca6f20ab5311750e42",
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  "D418 open-ended; subject label: coverr-walking-down-a-hallway-7053"
+}

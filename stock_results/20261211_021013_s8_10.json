@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261211_021013_s8_10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-11T02:42:23-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261211_021013\\assets\\s8_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=chain%20link%20fence",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-adjusts-her-boyfriend-s-chain-2643/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.2,
+    "bytes":  5226311,
+    "sha256":  "3d4b1b21f127fe6278817d1b077c3937b5d276e043620ac36ec330e7449ef7bf",
+    "people_check":  "licensed free stock; faces allowed, no stand-in for a named person",
+    "notes":  "D418 open-ended; subject label: coverr-woman-adjusts-her-boyfriend-s-chain-2643"
+}
