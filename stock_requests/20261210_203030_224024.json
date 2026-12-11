@@ -1,0 +1,42 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261210_203030_224024",
+ "created_at": "2026-12-10T22:40:25",
+ "job_id": "20261210_203030",
+ "requests": [
+  {
+   "request_id": "20261210_203030_s2_0",
+   "beat": "s2_0",
+   "kind": "explainer",
+   "query": "Long shot of the Banque de France building in Paris at dusk",
+   "shot": "Long shot of the Banque de France building in Paris at dusk, its grand stone facade lit warmly while a delivery truck idles outside the secured entrance",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Long shot of the Banque de France building in Paris at dusk that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "motion",
+   "target_path": "F:\\videos_test\\jobs\\20261210_203030\\assets\\s2_0_stock.mp4"
+  },
+  {
+   "request_id": "20261210_203030_s3_3",
+   "beat": "s3_3",
+   "kind": "explainer",
+   "query": "Close-up of a small pile of gold coins sitting",
+   "shot": "Close-up of a small pile of gold coins sitting on a polished mahogany desk beside a darkened trading terminal, the screen out of frame and out of focus, warm lamplight on the gold, The screen is seen at a steep side angle and out of focus - no readable code or text anywhere; the people, the room and",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Close-up of a small pile of gold coins sitting that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "motion",
+   "target_path": "F:\\videos_test\\jobs\\20261210_203030\\assets\\s3_3_stock.mp4"
+  }
+ ]
+}
