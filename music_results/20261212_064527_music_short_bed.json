@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261212_064527_music_short_bed",
+    "status":  "error",
+    "delivered_at":  "2026-12-12T07:25:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\music_short_bed.mp3",
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "notes":  "no audio downloaded"
+}
