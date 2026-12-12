@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:14:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\short_b0_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/hacker/",
+    "download_url":  "https://assets.mixkit.co/videos/46639/46639-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  46.3,
+    "bytes":  16352485,
+    "sha256":  "1a2f9ef3b98a308138c1d6698065fe2b1346d6b8c7864d95514d30c29d68adc4",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D472 open-ended fulfill; subject label: hacker"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:16:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\short_b10_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/cell/",
+    "download_url":  "https://assets.mixkit.co/videos/31563/31563-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15,
+    "bytes":  5634613,
+    "sha256":  "44efde69bc79485098fb2e92dfaf8a4f23c2b8090b12f648b39045a2b7a8d446",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D472 open-ended fulfill; subject label: cell"
+}

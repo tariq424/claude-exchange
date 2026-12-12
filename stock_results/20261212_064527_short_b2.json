@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_short_b2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:15:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\short_b2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=orchid%20flower%20close%20up",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-taking-photos-of-orchids-3595/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.5,
+    "bytes":  5641197,
+    "sha256":  "8c88e056a0211321137f4bce60ff74d6441b6bf55df74350da42090c71be6648",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D472 open-ended fulfill; subject label: coverr-taking-photos-of-orchids-3595"
+}
