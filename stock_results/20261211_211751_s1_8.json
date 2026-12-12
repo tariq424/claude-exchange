@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261211_211751_s1_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-11T21:44:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261211_211751\\assets\\s1_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=futuristic%20city%20night%20aerial",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-futuristic-car-speeding-in-neon-city/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1320,
+    "height":  720,
+    "duration_sec":  4,
+    "bytes":  1166888,
+    "sha256":  "60a05d53210b101995ee4a850beb39e7d92fa5db03466e6c1e4de1b4d9eed478",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D446 open-ended fulfill; subject label: coverr-futuristic-car-speeding-in-neon-city"
+}
