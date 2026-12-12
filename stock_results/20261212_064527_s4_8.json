@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_s4_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:18:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\s4_8_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/server/",
+    "download_url":  "https://assets.mixkit.co/videos/23219/23219-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15.4,
+    "bytes":  5249658,
+    "sha256":  "f259746a3420bfc183c7036d6ed035dd3a12019f0ff6b994aa62871513bbc230",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D473 open-ended fulfill; subject label: server"
+}

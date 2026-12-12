@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_s9_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:17:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\s9_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=protesters%20crowd%20city%20square",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-crowded-bridge-8424/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  3120039,
+    "sha256":  "dd963d0fbd27ed5507ab54bee03ae0a6b8e51af40662d5fec09dbe215320771b",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D473 open-ended fulfill; subject label: coverr-crowded-bridge-8424"
+}

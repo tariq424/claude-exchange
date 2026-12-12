@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_s7_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:19:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\s7_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=abstract%20metal%20sculpture%20rings",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-diverse-collection-of-rings-on-display/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  6.6,
+    "bytes":  2081914,
+    "sha256":  "079e680d7adb9397d916d3c4bc40157249c45d309d71e9db9d0f2a466057b7e7",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D473 open-ended fulfill; subject label: coverr-diverse-collection-of-rings-on-display"
+}

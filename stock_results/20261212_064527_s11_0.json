@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_064527_s11_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T07:19:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_064527\\assets\\s11_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=surfer%20silhouette%20beach",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-serene-surfer-gazing-at-the-sea/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  3139222,
+    "sha256":  "0ac702e09712124bc1cf584ed74b25b24835ebd75d843efd39f868fc60ffcaa5",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D473 open-ended fulfill; subject label: coverr-serene-surfer-gazing-at-the-sea"
+}
