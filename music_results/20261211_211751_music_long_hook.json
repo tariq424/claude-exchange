@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261211_211751_music_long_hook",
+    "status":  "error",
+    "delivered_at":  "2026-12-11T21:46:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261211_211751\\assets\\music_long_hook.mp3",
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "notes":  "no audio downloaded"
+}
