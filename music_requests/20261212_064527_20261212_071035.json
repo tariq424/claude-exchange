@@ -1,0 +1,31 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261212_064527_20261212_071035",
+ "job_id": "20261212_064527",
+ "requests": [
+  {
+   "request_id": "20261212_064527_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a tense cinematic build-up, low pulsing strings and a ticking pulse, 15-20 seconds, ending on a hit, with acoustic guitar and soft percussion. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: The UFO Whisperer\u2019s Guide to Summoning the Demon.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261212_064527\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261212_064527_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with world percussion and flute. It is quiet background music under a narrator for the whole of a narrated news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: The UFO Whisperer\u2019s Guide to Summoning the Demon.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261212_064527\\assets\\music_long_bed.mp3"
+  },
+  {
+   "request_id": "20261212_064527_music_short_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a tense cinematic build-up, low pulsing strings and a ticking pulse, 15-20 seconds, ending on a hit, with orchestral brass and timpani. It is the opening cue of a short vertical news video (a YouTube Short, under 3 minutes): it plays under the first lines and ends on a clean hit. The video is about: Eric Weinstein.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261212_064527\\assets\\music_short_hook.mp3"
+  },
+  {
+   "request_id": "20261212_064527_music_short_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with strings and low piano. It is quiet background music under a narrator for the whole of a short vertical news video (a YouTube Short, under 3 minutes): steady, no sudden loud peaks, loops cleanly. The video is about: Eric Weinstein.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261212_064527\\assets\\music_short_bed.mp3"
+  }
+ ]
+}
