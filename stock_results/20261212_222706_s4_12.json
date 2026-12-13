@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_s4_12",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:32:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\s4_12_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=elevated%20maglev%20guideway%20mountains",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-misty-mountain-road-journey/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  23.5,
+    "bytes":  7213887,
+    "sha256":  "23120738f85dd911603389e03daf2f28668ca52c450ef37de9b0fe9125d9f302",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D492 open-ended fulfill; subject label: coverr-misty-mountain-road-journey"
+}

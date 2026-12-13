@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_s9_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:35:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\s9_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=comment%20icon%20close%20up%20phone",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-close-up-of-man-using-iphone-15/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8.2,
+    "bytes":  2554509,
+    "sha256":  "3961a68a8c5aa61066aafbaa6e4edd8c25019dfad222542641f692b84285d45c",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D492 open-ended fulfill; subject label: coverr-close-up-of-man-using-iphone-15"
+}

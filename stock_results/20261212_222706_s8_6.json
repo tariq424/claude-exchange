@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_s8_6",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:34:40-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\s8_6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=elevated%20maglev%20train",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-train-going-through-a-tunnel-2526/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  26.2,
+    "bytes":  8353351,
+    "sha256":  "7525a86471534511daeca86c1a2b76ff06c77a62f882a8650746ba3687864783",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D492 open-ended fulfill; subject label: coverr-train-going-through-a-tunnel-2526"
+}
