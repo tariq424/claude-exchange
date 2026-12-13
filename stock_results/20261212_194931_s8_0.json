@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_s8_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:29:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\s8_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=gaming%20pc%20tower%20rgb",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-high-voltage-power-line-tower-against-blue-sky/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  20.2,
+    "bytes":  6370290,
+    "sha256":  "6fc1ff7a74428b406d16aba71ecf767b578d700057d9a5fe91f50f4ba100527c",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D482 open-ended fulfill; subject label: coverr-high-voltage-power-line-tower-against-blue-sky"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_s9_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:30:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\s9_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=backlit%20keyboard%20blue%20light",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.4,
+    "bytes":  3867831,
+    "sha256":  "eeae5e529cc32a5a7a249ef7bd34ebea425560bb6f1ebfd1bace1829d4a72e09",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D482 open-ended fulfill; subject label: coverr-close-up-of-a-man-typing-on-the-keyboard-4926"
+}

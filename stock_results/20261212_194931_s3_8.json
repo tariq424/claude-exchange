@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_s3_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:28:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\s3_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hand%20adjusting%20dial%20control%20panel",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-man-using-a-vr-headset-control-panel-4845/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  19.4,
+    "bytes":  6158532,
+    "sha256":  "76edfa5181342e582d2f5ffd5f05e3740202321758297bd56ada3334fad12443",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D482 open-ended fulfill; subject label: coverr-a-man-using-a-vr-headset-control-panel-4845"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_s7_6",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:28:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\s7_6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=color%20grading%20panel%20slider",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-colorful-salad-bowl-1709/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11,
+    "bytes":  3389854,
+    "sha256":  "cff10eb63a7352a4e9e67143c268b8f00974b7744834629a1262013b24645b79",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D482 open-ended fulfill; subject label: coverr-colorful-salad-bowl-1709"
+}
