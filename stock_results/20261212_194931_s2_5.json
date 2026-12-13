@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_s2_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:27:33-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\s2_5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=video%20editor%20searching%20footage%20computer",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-man-looking-at-christmas-pictures-on-his-computer-2695/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.6,
+    "bytes":  4036072,
+    "sha256":  "d3181f85ba9f1c669321a237142e259bdb3ccf6d1622a5688764f1905883dc13",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D481 open-ended fulfill; subject label: coverr-a-man-looking-at-christmas-pictures-on-his-computer-2695"
+}

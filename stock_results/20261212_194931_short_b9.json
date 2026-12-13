@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_194931_short_b9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-12T20:26:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_194931\\assets\\short_b9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=video%20editor%20timeline%20screen",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-female-video-editor-is-checking-her-social-media-5063/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.1,
+    "bytes":  4214118,
+    "sha256":  "7d55e835ae49902db15fe854c71e61cc7c7650b76d4af3b3aa1731e7192cc06d",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D481 open-ended fulfill; subject label: coverr-a-female-video-editor-is-checking-her-social-media-5063"
+}
