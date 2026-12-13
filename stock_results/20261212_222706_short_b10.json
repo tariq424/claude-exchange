@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:29:39-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\short_b10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=shanghai%20airport%20arrival",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-sitting-on-seat-at-the-airport-3965/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15.1,
+    "bytes":  4774865,
+    "sha256":  "52d7d873da68407cdca755207de82a65dd51dc06c48fc8ae7707294275d27b3e",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D491 open-ended fulfill; subject label: coverr-sitting-on-seat-at-the-airport-3965"
+}

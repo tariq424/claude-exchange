@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_s1_11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:30:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\s1_11_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=circuit%20boards%20cooling%20fans%20cabinet",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-control-panel-in-an-airplane-8656/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.1,
+    "bytes":  3171200,
+    "sha256":  "a9e8c54372b963b459b416933b09e731230a9f86e15b1acc6801782d42863097",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D491 open-ended fulfill; subject label: coverr-control-panel-in-an-airplane-8656"
+}

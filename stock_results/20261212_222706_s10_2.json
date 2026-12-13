@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261212_222706_s10_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T00:28:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261212_222706\\assets\\s10_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=shanghai%20maglev%20train",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.3,
+    "bytes":  4382555,
+    "sha256":  "46db67eef640d1bc6503365494c34e931b6b92d204eb132a44e298919873036b",
+    "people_check":  "licensed free stock; faces allowed; named-person requests matched by name in source title/slug, no stand-in",
+    "notes":  "D491 open-ended fulfill; subject label: coverr-a-moving-train-6272"
+}
