@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_060557_s13",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T06:09:32-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s13.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=new%20york%20city%20map%20illustration",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-pinpointing-locations-on-a-map-452/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.3,
+    "bytes":  6738596,
+    "sha256":  "a70c4c0e489b3c8476c6809c8f70e369f81fa521c57f9285df6867b531401320",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D500 open-ended fulfill; subject label: coverr-pinpointing-locations-on-a-map-452"
+}

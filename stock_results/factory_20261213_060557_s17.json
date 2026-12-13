@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_060557_s17",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T06:09:51-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s17.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=grave%20shrine%20memorial%20stones",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-gravestone-covered-in-leaves-465/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  32.9,
+    "bytes":  10281033,
+    "sha256":  "37cfc51a0d4ffde859a8eddfa616f9e253519f3227d0ea76870f37cb880b9c06",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D500 open-ended fulfill; subject label: coverr-gravestone-covered-in-leaves-465"
+}

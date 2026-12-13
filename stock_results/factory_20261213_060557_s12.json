@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_060557_s12",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T06:09:13-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s12.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=childrens%20picture%20book%20reading",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-looking-at-a-picture-book-1664/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  15,
+    "bytes":  4628170,
+    "sha256":  "7f23a52738d7ef0e0d600a8e3e007db9828a71731e9b65e4dc9d9102a6534ca4",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D500 open-ended fulfill; subject label: coverr-woman-looking-at-a-picture-book-1664"
+}
