@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_163423_s04",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T16:38:15-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=sourdough%20loaf%20banneton%20basket",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-cutting-bread-dough-7572/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.2,
+    "bytes":  4058607,
+    "sha256":  "4c5ef2d41cb0953617aec92643876b9ca04567e69b1ce883edfff3811ab5ddf4",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D501 open-ended fulfill; subject label: coverr-cutting-bread-dough-7572"
+}
