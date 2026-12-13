@@ -1,0 +1,31 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261212_222706_20261213_002507",
+ "job_id": "20261212_222706",
+ "requests": [
+  {
+   "request_id": "20261212_222706_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with synth pads and pulsing bass. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: China\u2019s \u2018Floating\u2019 Train Is 20 Years Old \u2014 And Slower Than It Used to Be.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261212_222706\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261212_222706_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with choir pads and deep drums. It is quiet background music under a narrator for the whole of a narrated news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: China\u2019s \u2018Floating\u2019 Train Is 20 Years Old \u2014 And Slower Than It Used to Be.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261212_222706\\assets\\music_long_bed.mp3"
+  },
+  {
+   "request_id": "20261212_222706_music_short_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a playful, cheeky pizzicato and woodblock sting, bright and quick, 15-20 seconds, with world percussion and flute. It is the opening cue of a short vertical news video (a YouTube Short, under 3 minutes): it plays under the first lines and ends on a clean hit. The video is about: China's Floating Train Just Got Even Faster.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261212_222706\\assets\\music_short_hook.mp3"
+  },
+  {
+   "request_id": "20261212_222706_music_short_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: upbeat modern news-style background, light percussion and plucked synths, energetic but quiet, loopable, with acoustic guitar and soft percussion. It is quiet background music under a narrator for the whole of a short vertical news video (a YouTube Short, under 3 minutes): steady, no sudden loud peaks, loops cleanly. The video is about: China's Floating Train Just Got Even Faster.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261212_222706\\assets\\music_short_bed.mp3"
+  }
+ ]
+}
