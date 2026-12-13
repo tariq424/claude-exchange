@@ -1,0 +1,59 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261213_163423_163424",
+ "created_at": "2026-12-13T16:34:24",
+ "job_id": "factory_20261213_163423",
+ "requests": [
+  {
+   "request_id": "factory_20261213_163423_s02",
+   "beat": "s02",
+   "kind": "explainer",
+   "query": "feeding sourdough starter flour water equal parts",
+   "shot": "A close-up shows a person's hands feeding a clear glass jar of bubbly sourdough starter on the same flour-dusted wooden counter. Three identical small glass ramekins sit in a row, one holding thick beige starter, one white flour, one water, each filled to the same level, suggesting one-to-one-to-one",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of feeding sourdough starter flour water equal parts that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s02.mp4"
+  },
+  {
+   "request_id": "factory_20261213_163423_s04",
+   "beat": "s04",
+   "kind": "explainer",
+   "query": "sourdough loaf banneton refrigerator",
+   "shot": "A round cane banneton basket lined with a floured cotton cloth holds a tightly shaped sourdough loaf, its smooth, flour-dusted surface pulled into a taut ball, seam tucked beneath. The basket sits on a glass refrigerator shelf, condensation beading on the glass and the back wall. Cool blue refrigera",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of sourdough loaf banneton refrigerator that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.mp4"
+  },
+  {
+   "request_id": "factory_20261213_163423_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "cast iron Dutch oven steam oven",
+   "shot": "Inside a home oven heated to five hundred degrees Fahrenheit, a heavy enameled cast-iron Dutch oven sits centered on the middle rack, its lid slightly ajar and a wisp of steam curling from the gap, illuminated by the oven\u2019s fiery orange glow. The dark interior walls, glowing heating elements, and sh",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of cast iron Dutch oven steam oven that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4"
+  }
+ ]
+}
