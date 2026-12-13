@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_052736_s04",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T05:32:11-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=dark%20stage%20arched%20niches",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-walking-under-an-arch-5488/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  24.9,
+    "bytes":  7998248,
+    "sha256":  "0e1d62aa8642abc1c41dad3cd91c6f30d29c62a86254bce2766d5b5810b8fbaf",
+    "people_check":  "licensed free stock; faces allowed; named-person beats (s16/s24) matched strictly by surname in source title/slug, no stand-in",
+    "notes":  "D499 open-ended fulfill; subject label: coverr-walking-under-an-arch-5488"
+}

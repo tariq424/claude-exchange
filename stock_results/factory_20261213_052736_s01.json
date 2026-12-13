@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_052736_s01",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T05:31:21-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s01.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=old%20european%20stone%20street%20sign",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-cobblestone-pavement-with-people-walking-543/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.6,
+    "bytes":  5952069,
+    "sha256":  "c6102d1eba75c69fd5d3f7ccbcc95f087ba670061174ce55ed5a1816376fa72e",
+    "people_check":  "licensed free stock; faces allowed; named-person beats (s16/s24) matched strictly by surname in source title/slug, no stand-in",
+    "notes":  "D499 open-ended fulfill; subject label: coverr-cobblestone-pavement-with-people-walking-543"
+}
