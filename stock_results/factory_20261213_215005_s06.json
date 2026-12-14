@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_215005_s06",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T21:54:12-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s06.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/jerusalem/",
+    "download_url":  "https://assets.mixkit.co/videos/12815/12815-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15,
+    "bytes":  4579152,
+    "sha256":  "99b8f320231b21da1802270b5261ca1b3472be74323f68ff85cbf89da7cbd5ad",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D508 open-ended fulfill; subject label: jerusalem"
+}

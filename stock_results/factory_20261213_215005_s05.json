@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_215005_s05",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T21:53:54-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=torah%20scroll%20reading",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-graphic-designer-scrolls-his-website-9604/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.5,
+    "bytes":  6653167,
+    "sha256":  "6e348ebbda7986618c372acb35dbfa44610ab88a052618102b706334388a660e",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D508 open-ended fulfill; subject label: coverr-a-graphic-designer-scrolls-his-website-9604"
+}

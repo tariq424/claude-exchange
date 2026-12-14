@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_215005_s04",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T21:53:38-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/voting/",
+    "download_url":  "https://assets.mixkit.co/videos/49264/49264-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  7.3,
+    "bytes":  2670496,
+    "sha256":  "c74c6632486b18035d704dfd9dff6d4c5143724ebd559f3ef84b51129ece52eb",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D508 open-ended fulfill; subject label: voting"
+}

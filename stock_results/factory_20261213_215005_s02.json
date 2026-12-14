@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_215005_s02",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T21:53:24-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s02.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=vintage%20printing%20press%20print%20shop",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-printer-at-work-in-the-office-5252/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.2,
+    "bytes":  4467574,
+    "sha256":  "e124007190170cd840e45edd8b2128164d8b27d2cc3f7450995736599b720ade",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D508 open-ended fulfill; subject label: coverr-a-printer-at-work-in-the-office-5252"
+}
