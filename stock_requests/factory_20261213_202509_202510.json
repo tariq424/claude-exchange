@@ -1,0 +1,25 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261213_202509_202510",
+ "created_at": "2026-12-13T20:25:10",
+ "job_id": "factory_20261213_202509",
+ "requests": [
+  {
+   "request_id": "factory_20261213_202509_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "Culebra Cut Panama Canal cargo ship",
+   "shot": "A cargo ship glides far below through the Culebra Cut, the narrow man-made canyon slicing eight and three-quarter miles across Panama's Continental Divide. Layered rock terraces rise steeply on both sides in brown and green hues, patched with dense green vegetation and forested hills. Late afternoon",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Culebra Cut Panama Canal cargo ship that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4"
+  }
+ ]
+}
