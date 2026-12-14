@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261213_202509_s05",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-13T20:28:34-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Panama%20Canal%20ship%20aerial",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-boats-floating-on-a-river-shore-in-panama-city-121/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.5,
+    "bytes":  3759639,
+    "sha256":  "f0a662cd0d5ac33b56fc64e2cfdd65e09f88ec68722620e538b90d13ed227846",
+    "people_check":  "licensed free stock; faces allowed; no stock person presented as a named person",
+    "notes":  "D504 open-ended fulfill; subject label: coverr-boats-floating-on-a-river-shore-in-panama-city-121"
+}
