@@ -1,0 +1,42 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261214_182153_182203",
+ "created_at": "2026-12-14T18:22:03",
+ "job_id": "factory_20261214_182153",
+ "requests": [
+  {
+   "request_id": "factory_20261214_182153_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "aircraft wing wind tunnel smoke airflow",
+   "shot": "Inside a wind tunnel, a large airliner wing section is mounted, viewed from the side. Four ribbons of translucent smoke stream toward it: one above and one below the leading edge, one curling over the curved upper surface, one passing beneath the flat lower surface. The streams remain smooth and per",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of aircraft wing wind tunnel smoke airflow that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.mp4"
+  },
+  {
+   "request_id": "factory_20261214_182153_s34",
+   "beat": "s34",
+   "kind": "explainer",
+   "query": "airfoil deflecting airflow downward wind tunnel",
+   "shot": "Close-up side view inside the same cool blue wind tunnel: the polished metal airfoil is now tilted upward a few degrees more, and white smoke threads from the left strike the underside and trailing edge, bending sharply downward as they pass the wing. The smoke streams are denser below the wing, pus",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of airfoil deflecting airflow downward wind tunnel that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s34.mp4"
+  }
+ ]
+}
