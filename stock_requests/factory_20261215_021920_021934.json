@@ -1,0 +1,42 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261215_021920_021934",
+ "created_at": "2026-12-15T02:19:34",
+ "job_id": "factory_20261215_021920",
+ "requests": [
+  {
+   "request_id": "factory_20261215_021920_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "1985 Chicago hospital exterior maternity entrance",
+   "shot": "An establishing street-level view outside a Chicago hospital on April 22, 1985: a low brick and concrete medical building with a recessed maternity entrance, a boxy 1980s ambulance parked at the curb, and downtown skyscrapers rising behind. Wacker Drive is busy with late-1970s and early-1980s sedans",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of 1985 Chicago hospital exterior maternity entrance that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.mp4"
+  },
+  {
+   "request_id": "factory_20261215_021920_s29",
+   "beat": "s29",
+   "kind": "explainer",
+   "query": "patent document embossed seal close up",
+   "shot": "A close-up of a heavy United States patent document lying on a polished conference table inside a glass-walled Googleplex room, Mountain View, California. The cream cover is angled so printed words are not visible; a raised gold embossed seal gleams as a soft metallic starburst, and one page shows o",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of patent document embossed seal close up that allows commercial use.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s29.mp4"
+  }
+ ]
+}
