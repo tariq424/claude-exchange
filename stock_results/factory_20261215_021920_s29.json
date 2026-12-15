@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261215_021920_s29",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-15T02:22:56-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s29.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=document%20close%20up%20seal",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-close-up-of-stack-of-us-dollars/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.6,
+    "bytes":  3603863,
+    "sha256":  "90ff5464715ef3be966a86ddf67847aaec07ce4b07a3cf7db14dfae2ffe5fecd",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D531 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-close-up-of-stack-of-us-dollars"
+}

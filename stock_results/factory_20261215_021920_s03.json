@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261215_021920_s03",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-15T02:22:37-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hospital%20exterior%20ambulance",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-hospital-entrance-in-paris-1523/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  19.6,
+    "bytes":  6195787,
+    "sha256":  "061aa05762fb6c8b7640ec38233c8abe31dc1ad01488b07bbc4c4e837dc74262",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D531 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-hospital-entrance-in-paris-1523"
+}
