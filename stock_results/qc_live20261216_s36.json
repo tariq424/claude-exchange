@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_live20261216_s36",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "\u003cone-line reason\u003e. Show more Copy message Share prompt Edit message Visualizing Video Frames Across Timeline Visualizing Video Frames Across Timeline Visualizing Video Frames Across Timeline ChatGPT can make mistakes. Check important info. Latest response Add files and more Ask ChatGPT",
+    "delivered_at":  "2026-12-16T08:53:58-05:00",
+    "clip_path":  "F:\\tmp\\vqc_live\\scene_36.mp4",
+    "target_path":  "F:\\tmp\\vqc_live\\scene_36.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D561: ChatGPT web judged clip against beat prompt; clip untouched"
+}
