@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s5_9",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a blurred human silhouette on the left and a hovering hummingbird with an iridescent ruby-violet throat on the right, against a softly focused green forest illuminated by golden sunlight. The composition, lighting, subjects, and photorealistic appearance closely match the prompt, with no recognizable known person visible.",
+    "delivered_at":  "2026-12-16T18:27:17-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_9.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_9.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D594: ChatGPT video QC of AI clip s5_9 (silhouetted human foreground, tiny hummingbird hovering, vast green forest bokeh, ruby/violet throat, golden hour) vs beat prompt; verdict+reason per request qc_20261216_141425_s5_9"
+}
