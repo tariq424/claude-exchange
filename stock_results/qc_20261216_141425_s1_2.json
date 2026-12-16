@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s1_2",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a kestrel with spotted underparts, outstretched wings, and a fanned rufous tail suspended above a grassy coastal cliff, with a blurred grey sea and overcast sky behind it",
+    "delivered_at":  "2026-12-16T18:38:12-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s1_2.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s1_2.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D597: ChatGPT video QC of AI clip s1_2 (kestrel hovering against coastal headwind over windswept cliff top, grey sea and pale sky) vs beat prompt; verdict+reason per request qc_20261216_141425_s1_2"
+}
