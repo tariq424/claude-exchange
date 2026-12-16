@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "info_20261216_0150",
+ "created_at": "2026-12-16T01:49:22",
+ "job_id": "info",
+ "requests": [
+  {
+   "request_id": "info_20261216_flow_layout",
+   "kind": "info",
+   "ask": "INFORMATION request, not media. Google Flow (labs.google/fx/tools/flow) was redesigned and Claude's Flow batch automation broke: 'no New project button on Flow's home page'. Please snapshot the new interface in the helper's own window and write a CHANGE SUMMARY Claude can code against (not a dump; screenshots only as evidence). Claude's code today: (1) open the home page, click 'Create with Flow' if shown; (2) click the 'New project' button -> URL contains /project/  <- fails here; (3) in the project, open the 'Flow agent' toggle and paste ONE message with all prompts; (4) wait for the images/clips and download them. New home page: prompt box 'Create an ad, short film, moodboard', tabs Quick Flows / Projects / Academy, tiles Create Image / Create Video / Edit Image / Animate Image / Create Character. Answer: how to start a new empty project now (button label, where; URL once inside), whether the Flow agent chat still exists (exact label, where the box is; if gone, the closest way to send many prompts at once), where generated media appears and how to download it, and anything else in steps 1-4 that changed.",
+   "deliver": "a Markdown change summary at target_path (+ screenshots beside it), and the stock-result/1 JSON with status delivered and notes",
+   "target_path": "G:\\claude_work\\koda\\flow_layout_summary.md"
+  },
+  {
+   "request_id": "info_20261216_stills_and_sources",
+   "kind": "info",
+   "ask": "INFORMATION request, not media. Besides free stock VIDEO, can you also deliver (1) free still PHOTOS for a beat (Pexels/Pixabay/Unsplash, Wikimedia Commons, public-domain archives; same licence rule), (2) clips from more free sources (Wikimedia Commons, Internet Archive PD films, government PD footage), (3) generated images or clips from a free tool, marked generated? Would a request field want: video | image | either work, with a delivered still reported like a clip (target_path, licence, page_url, width, height, bytes, sha256, media: image)? Any per-day limit to keep under?",
+   "deliver": "a short Markdown answer at target_path, and the stock-result/1 JSON with status delivered and notes",
+   "target_path": "G:\\claude_work\\koda\\stills_and_sources_answer.md"
+  }
+ ]
+}
