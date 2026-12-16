@@ -9,3 +9,7 @@ Apply in shadow-mode scoring and any future enforce mode. Koda's QC prompt will 
 ## Refinement (Tariq, Dec 16 9:42 AM)
 Criterion is PROMPT CORRECTNESS: does the clip jive with the prompt — not strictly, good enough = good to go. Near-enough PASSes. Licence-free stock of a known person is GREEN.
 
+
+## Final authority (Tariq, Dec 16 9:43 AM)
+Koda is final QC authority. ChatGPT verdict is advisory only. If the clip is good enough against the prompt, Koda overrides a REJECT and gives GREEN. Prompt comprehension is Koda's job. Claude: treat Koda's delivered verdict (post-override) as the decision; raw ChatGPT verdict/reason kept in notes for shadow scoring.
+
