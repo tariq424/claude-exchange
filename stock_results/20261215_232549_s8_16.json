@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s8_16",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:18:13-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s8_16_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=dried%20white%20flower%20close%20up",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-white-orchid-7913/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.2,
+    "bytes":  3458649,
+    "sha256":  "f62465eb711e20d305f5eaf5c47fc609b55e578dd2d1fd67e34cb2d792533714",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-white-orchid-7913"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s5_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:17:09-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s5_4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Roman%20soldiers%20marching%20armor",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-woman-in-futuristic-armor-gazes-over-the-landscape/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  3.2,
+    "bytes":  995015,
+    "sha256":  "5541c17e986fa5cc6ad6bc69976080e7932d86597448672898fdd00eea4a000f",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-a-woman-in-futuristic-armor-gazes-over-the-landscape"
+}

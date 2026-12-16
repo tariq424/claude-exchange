@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s4_13",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:16:55-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s4_13_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=feather%20quill%20inkwell%20close%20up",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-focused-writing-session-outdoors/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.8,
+    "bytes":  3375535,
+    "sha256":  "b63c6773e1084bd5941a19b052811fac4961d1c2e12d7b2dd361dc17546777e0",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-focused-writing-session-outdoors"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s6_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:17:33-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s6_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=ancient%20stone%20courtyard%20Mediterranean",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-sunny-courtyard-reflections/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1320,
+    "height":  720,
+    "duration_sec":  4,
+    "bytes":  1174548,
+    "sha256":  "fd4f14bcdcc2e7cb48938bd91c71b921f421aed64280e830ffa8fd70725322e7",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-sunny-courtyard-reflections"
+}

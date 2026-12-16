@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s6_10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:17:47-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s6_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=ancient%20church%20stone%20wall",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-mysterious-cloaked-figure-approaching-ancient-ruins/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1440,
+    "height":  720,
+    "duration_sec":  3.2,
+    "bytes":  1012502,
+    "sha256":  "9f01416be8818e440929431d94068fbf51560155e9487efebbea1b15c35dd5fe",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-mysterious-cloaked-figure-approaching-ancient-ruins"
+}

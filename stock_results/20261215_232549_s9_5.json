@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s9_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:18:38-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s9_5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=charcoal%20sketch%20easel%20drawing",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-charcoal-drawing-of-a-tree-2651/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  24.9,
+    "bytes":  7861471,
+    "sha256":  "ecb0373cdee53eeec4773fbcec0b749b7df83975390868a5eef2e33aee3a2254",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D550 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-charcoal-drawing-of-a-tree-2651"
+}
