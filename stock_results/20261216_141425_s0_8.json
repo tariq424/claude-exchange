@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s0_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:39:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s0_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=A%20hummingbird%20silhouette%20against%20a%20warm%20sunset%20sky%20over%20a%20mountain%20valley",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-soaring-above-the-clouds-and-mountains/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.8,
+    "bytes":  3970147,
+    "sha256":  "a920c628edcf42ca7e45a98e3725b69135348319fb6d202b8175242889b4cd28",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D569 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-soaring-above-the-clouds-and-mountains"
+}
