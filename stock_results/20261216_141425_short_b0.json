@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:33:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\short_b0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=bee%20hummingbird%20perched%20on%20fingertip",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-squirrel-on-seaside-rocks/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.7,
+    "bytes":  3121698,
+    "sha256":  "90184d53f786dad4337c749ef5126031dc972ccbfd71fb8e7cb305308b231ff9",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D568 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-squirrel-on-seaside-rocks"
+}

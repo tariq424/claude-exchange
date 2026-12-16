@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:34:42-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s0_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Extreme%20macro%20of%20a%20bee%20hummingbird%20perched",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-flowers-and-bees-4545/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.5,
+    "bytes":  3573359,
+    "sha256":  "60de8029778d64073e72dce73cd5570228a7a0bc8c6b6d5d34769c2e6f4e8bf7",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D568 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-flowers-and-bees-4545"
+}
