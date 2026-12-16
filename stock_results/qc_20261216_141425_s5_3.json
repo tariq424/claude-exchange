@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s5_3",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a male Anna\u0027s hummingbird perched on a branch, with a brilliant ruby-red throat and crown, grey-green plumage, a pale underside, and a glinting dark eye against soft forest bokeh. Although presented within a moving rectangular frame rather than showing distinct head movement, the bird\u0027s appearance, lighting",
+    "delivered_at":  "2026-12-16T18:09:01-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_3.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_3.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D590: ChatGPT video QC of AI clip s5_3 (male Annas hummingbird, ruby-red throat, dark forest bokeh) vs beat prompt; verdict+reason per request qc_20261216_141425_s5_3"
+}
