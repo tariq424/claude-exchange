@@ -3,10 +3,10 @@
     "request_id":  "qc_live20261216_s36",
     "status":  "delivered",
     "verdict":  "REJECT",
-    "reason":  "The screen displays terminal code and a red UI label instead of the required ChatGPT-style conversation interface. ChatGPT can make mistakes. Check important info. Scroll to bottom Latest response Add files and more Ask ChatGPT",
-    "delivered_at":  "2026-12-16T08:58:41-05:00",
+    "reason":  "The clip shows a developer facing a large desktop monitor displaying green terminal code and a red rectangular notification. The prompt required a laptop displaying rounded message bubbles, a conversation sidebar, and a glowing bottom input bar, none of which are visible.",
+    "delivered_at":  "2026-12-16T09:02:32-05:00",
     "clip_path":  "F:\\tmp\\vqc_live\\scene_36.mp4",
     "target_path":  "F:\\tmp\\vqc_live\\scene_36.mp4",
     "source":  "chatgpt-video-qc-via-helper",
-    "notes":  "D562: ChatGPT web judged clip against beat prompt; clip untouched"
+    "notes":  "D563: D563 extraction/speed fix test: detailed REASON prompt, 3s poll, boilerplate-stripped extraction"
 }
