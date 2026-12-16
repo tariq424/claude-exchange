@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s0_4",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a small hummingbird with iridescent blue-green feathers, a pale grey underside, and a straight black bill perched on a thin twig surrounded by tropical foliage and pink flowers. The warm sunlight,",
+    "delivered_at":  "2026-12-16T17:44:44-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_4.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_4.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D585: ChatGPT video QC of AI clip s0_4 (bee hummingbird) vs beat prompt; verdict+reason per request qc_20261216_141425_s0_4"
+}
