@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261216_141425_s0_4",
+ "created_at": "2026-12-16T17:40:45",
+ "job_id": "20261216_141425",
+ "requests": [
+  {
+   "request_id": "qc_20261216_141425_s0_4",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and ask it to judge the clip against the prompt. Answer PASS or REJECT with a one-line reason. REJECT when: (1) the prompt's main subject is not visible; (2) anything on the avoid list is visible; (3) the clip contradicts the prompt; (4) this clip is AI-made, so ANY recognisable real, known person is a REJECT - a described, unnamed look-alike type is fine. A clip that is related but not exact is a PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict': 'PASS' or 'REJECT', and 'reason'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_4.mp4",
+   "clip_kind": "ai",
+   "prompt": "A close, low-angle shot of a bee hummingbird, the smallest bird in the world, perched on a thin twig in a Cuban garden. The bird is tiny, about the size of a large insect, with iridescent blue-green upperparts, a pale grey underside, and a short, straight black bill. It sits motionless, head slightly turned, one eye catching the golden light. The background is a soft blur of tropical leaves and a distant, sunlit wall, evoking a warm Caribbean morning. The camera is at the bird's level, using a macro lens to emphasize its miniature scale, with gentle, warm light and a shallow depth of field, 16:9, photorealistic, cinematic lighting, no text or logos.",
+   "narration": "some time with them because they are the most extreme machines nature has ever built. At the small end is the bee hummingbird of Cuba, weighing just one point six grams. Sixteen of them, the host puts it,, could be mailed in one ordinary envelope,",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_4.mp4"
+  }
+ ]
+}
