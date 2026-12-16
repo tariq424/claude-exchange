@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s4_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:54:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s4_4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Low%20angle%20shot%20of%20a%20young%20rufous%20hummingbird%20flying%20alone",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-lush-green-mountain-pathway/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.9,
+    "bytes":  4216539,
+    "sha256":  "f20b637acbd2fec1f50b9a255818c29ff14cdbad704949f54085047a70a13e68",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D573 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-lush-green-mountain-pathway"
+}

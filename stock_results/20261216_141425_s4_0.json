@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s4_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:53:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s4_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Overhead%20shot%20of%20a%20rufous%20hummingbird%20hovering%20beside%20a%20nickle%20coin",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-bird-flying-in-the-sky-6957/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  26.5,
+    "bytes":  8481088,
+    "sha256":  "c63c74519e9fa557238bc4296db2abb19b418d0ed8ad7e541372168f8709a16a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D573 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-bird-flying-in-the-sky-6957"
+}

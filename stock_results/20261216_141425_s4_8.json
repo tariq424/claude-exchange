@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s4_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:54:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s4_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=High%20angle%20looking%20down",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-man-sitting-on-a-mountain-8730/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.1,
+    "bytes":  3830024,
+    "sha256":  "44a94a73630419dbd75c7406fde3d02bcda055e9232559818eaf60ca89458955",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D573 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-man-sitting-on-a-mountain-8730"
+}

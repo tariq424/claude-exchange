@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s4_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:53:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s4_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Aerial%20view%20of%20the%20Gulf%20of%20Mexico%20coastline%20at%20sunset",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-beach-during-sunset-4905/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.8,
+    "bytes":  5847212,
+    "sha256":  "e6f4dd738a5793d9d002ee2c90ca69b6c2bca9ece6b5719b46163dfb6c8072b1",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D573 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-beach-during-sunset-4905"
+}
