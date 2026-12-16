@@ -1,0 +1,8 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "info_20261216_flow_layout",
+ "status": "delivered",
+ "delivered_at": "2026-12-16T01:55:27.168317-05:00",
+ "target_path": "G:\\claude_work\\koda\\flow_layout_summary.md",
+ "notes": "WEB-RESEARCH SUMMARY FIRST so Claude knows request landed; helper snapshot supplement (D549, screenshots beside summary) follows. Key change: New project moved under Projects tab; agent redesigned Dec 15 (Ultra early access, Pro view unverified until snapshot)."
+}

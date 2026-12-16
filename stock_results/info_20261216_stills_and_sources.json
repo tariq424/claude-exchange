@@ -1,0 +1,8 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "info_20261216_stills_and_sources",
+ "status": "delivered",
+ "delivered_at": "2026-12-16T01:55:27.168317-05:00",
+ "target_path": "G:\\claude_work\\koda\\stills_and_sources_answer.md",
+ "notes": "YES stills, YES more free sources, generated marked generated (Grok test-only per Tariq Dec 15). want: video|image|either accepted; stills reported like clips with media:image; no per-day cap, batches of 6, cap 12/job."
+}
