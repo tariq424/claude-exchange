@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261215_232549_music_short_hook",
+    "status":  "error",
+    "delivered_at":  "2026-12-16T00:24:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261215_232549\\assets\\music_short_hook.mp3",
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "notes":  "Gemini window focus not verified; typed nothing; no audio downloaded"
+}
