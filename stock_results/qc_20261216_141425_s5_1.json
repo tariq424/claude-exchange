@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s5_1",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a laboratory stereo microscope illuminating an iridescent blue-green feather sample on a glass slide, with a blue-gloved hand adjusting the focus knob. The elevated camera angle, cool white LED lighting, dark background, and photorealistic scientific setting closely match the prompt. View analysis Copy Feedback Read aloud Share More actions",
+    "delivered_at":  "2026-12-16T18:04:05-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_1.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D589: ChatGPT video QC of AI clip s5_1 (lab stereo microscope, hummingbird feather on glass slide) vs beat prompt; verdict+reason per request qc_20261216_141425_s5_1"
+}
