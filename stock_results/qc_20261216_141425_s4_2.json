@@ -1,12 +1,12 @@
 {
     "schema":  "stock-result/1",
     "request_id":  "qc_20261216_141425_s4_2",
-    "status":  "error",
-    "verdict":  "",
-    "reason":  "ChatGPT shell not seen (signed out or page not loaded)",
-    "delivered_at":  "2026-12-16T18:31:21-05:00",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a small orange-bronze hummingbird with a brilliant reddish throat and motion-blurred wings flying low over expansive turquoise ocean water. The warm sunlight, unobstructed horizon, and relative smallness of the bird against the vast ocean closely match the requested composition.",
+    "delivered_at":  "2026-12-16T18:34:23-05:00",
     "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s4_2.mp4",
     "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s4_2.mp4",
     "source":  "chatgpt-video-qc-via-helper",
-    "notes":  "D595 blocked: UIA gate, see screenshot F:\\downloads\\d595-chatgpt-window.png"
+    "notes":  "D596: ChatGPT video QC of AI clip s4_2 (tiny male rufous hummingbird, orange-bronze back and throat, flying low over open turquoise Gulf of Mexico water, late afternoon warm glow) vs beat prompt; verdict+reason per request qc_20261216_141425_s4_2"
 }
