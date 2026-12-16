@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s5_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T15:00:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s5_9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Telephoto%20shot%20of%20a%20human%20silhouette%20standing%20separate",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-the-silhouette-of-a-man-who-is-standing-in-a-tunnel-6498/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.2,
+    "bytes":  5083929,
+    "sha256":  "f39eb44a0e3bd8ab8f0b928022b24dd76f21209483dbe7c571d1b9099a61996b",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D575 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-the-silhouette-of-a-man-who-is-standing-in-a-tunnel-6498"
+}
