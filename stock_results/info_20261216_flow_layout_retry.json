@@ -1,0 +1,8 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "info_20261216_flow_layout_retry",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T02:05:47-05:00",
+    "target_path":  "G:\\claude_work\\koda\\flow_layout_summary.md",
+    "notes":  "Retry D555 verified-focus capture. Projects tab label=[CLICKED: [Projects] @7623,1365 Projects]; New project label=[CLICK [New project]: NOT FOUND in UIA labels ]; project URL=https://flow.google.com/; Flow agent present=False; screenshots flow_01_home.png, flow_02_projects.png, flow_03_after_new_project.png distinctHashes=3/3; labels in flow_layout_labels.txt; summary appended at target_path."
+}
