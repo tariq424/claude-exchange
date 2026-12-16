@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s0_2",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a realistic satellite-style view of North and South America connected by Central America, surrounded by deep blue oceans and scattered cloud formations. The visible mountain ranges, snowy northern regions, coastlines, and atmospheric lighting closely match the requested composition, with no visible text, logos, or people. View analysis Copy Feedback Read aloud Share More actions Do",
+    "delivered_at":  "2026-12-16T17:40:33-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_2.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_2.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D584: ChatGPT video QC of AI clip s0_2 (Americas aerial) vs beat prompt; verdict+reason per request qc_20261216_141425_s0_2"
+}
