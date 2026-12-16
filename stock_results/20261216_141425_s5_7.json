@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s5_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:58:42-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s5_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Low%20angle%20shot%20of%20a%20male%20ruby-throated%20hummingbird%20hovering%20at%20eye%20level",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-bird-flying-over-the-lake-7108/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  33.6,
+    "bytes":  10634780,
+    "sha256":  "21ce6e48136bcd2f50af9741ad216d758d82dbb263584f7a808ee7e2bcb2f831",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D574 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-bird-flying-over-the-lake-7108"
+}

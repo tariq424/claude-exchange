@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s5_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:57:07-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s5_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Extreme%20macro%20photograph%20of%20a%20single%20iridescent%20hummingbird%20feather",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-ai-generated-art-of-enchanted-forest-unicorns-gathering/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1296,
+    "height":  720,
+    "duration_sec":  8.7,
+    "bytes":  2555003,
+    "sha256":  "ed0fcbb7a3c5e052f2f454dab1a10cd7b1179bdacce962fc587f7ac01af0414f",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D574 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-ai-generated-art-of-enchanted-forest-unicorns-gathering"
+}
