@@ -1,0 +1,8 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "info_20261216_flow_layout_retry2",
+    "status":  "error",
+    "delivered_at":  "2026-12-16T02:13:30-05:00",
+    "target_path":  "G:\\claude_work\\koda\\flow_layout_summary.md",
+    "notes":  "Retry2 D557 maximized-on-primary capture. WindowRect=-11,-11-3851,2099 primaryWorking={X=0,Y=0,Width=2560,Height=1392}; Projects tab label=[] type=; New project label=[] type=; prompt/agent candidates=[Google Flow - AI Creative Studio for Video, Images \u0026 Custom Tools - Opera [ControlType.Pane] @0,0 3841x2090; Browser non-client [ControlType.Pane] @0,0 3841x2090; Browser client [ControlType.Group] @0,0 3841x2090; Browser contents [ControlType.Group] @101,0 3741x2090; Top bar container [ControlType.Group] @109,0 3732x76; Minimize [ControlType.Button] @3614,0 76x76]; project URL=https://flow.google.com/; Flow agent present=False; projects URL=; screenshots flow_02_projects.png, flow_03_after_new_project.png overwritten (01_home kept) distinctHashes=2/2; labels appended to flow_layout_labels.txt; summary appended at target_path."
+}
