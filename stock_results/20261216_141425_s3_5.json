@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s3_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:49:14-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s3_5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Close%20detail%20of%20a%20hummingbird%20resting%20on%20a%20shadowy%20branch%20at%20night",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-bird-sitting-on-a-streetlight-8677/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.8,
+    "bytes":  4638661,
+    "sha256":  "97e9823701cc148a2e72d365a0bf3e73e8de1b70298fd09e4c773d6ae7f2315a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D572 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-a-bird-sitting-on-a-streetlight-8677"
+}
