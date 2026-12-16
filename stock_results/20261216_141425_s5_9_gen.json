@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s5_9_gen",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-16T15:05:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s5_9_kodagen.jpg",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "D577 no downloadable free image found for gen request: Telephoto shot of a human silhouette standing separate"
+}
