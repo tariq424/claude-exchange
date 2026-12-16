@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s6_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T15:04:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s6_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Low%20angle%20looking%20up%20at%20newly%20hatched%20hummingbird%20chicks%20in%20a%20nest",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-close-up-of-a-woman-in-snowy-mountains-gazing-forward/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1320,
+    "height":  720,
+    "duration_sec":  4,
+    "bytes":  1138799,
+    "sha256":  "8e0840324b6c192cfac8d0d79f15c51a695f67cd9da94d8b34934bcff5beab82",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D576 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-close-up-of-a-woman-in-snowy-mountains-gazing-forward"
+}

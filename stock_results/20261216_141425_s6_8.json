@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s6_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T15:04:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s6_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Close%20detail%20of%20two%20hummingbird%20chicks%20with%20closed%20eyes",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-walking-to-the-mountain-top-8360/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15.2,
+    "bytes":  4852434,
+    "sha256":  "1666215021636880defcc3ee5c50847acc75806f3f022343312bb185ed7dd5ae",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D576 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-walking-to-the-mountain-top-8360"
+}
