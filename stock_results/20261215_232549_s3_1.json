@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s3_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:14:26-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s3_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=biblical%20scholar%20discussing%20manuscript",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-religious-woman-reads-a-bible-near-a-church-3407/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.3,
+    "bytes":  4100486,
+    "sha256":  "7ed492b80c7bd11d4fc15597d452f947a61db379ca994a9a961d5542f500bd9e",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D549 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-a-religious-woman-reads-a-bible-near-a-church-3407"
+}

@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s8_14",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:15:23-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s8_14_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=ancient%20cloth%20linen%20close%20up",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-folding-baby-clothes-9894/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.6,
+    "bytes":  5856244,
+    "sha256":  "7f689955dfb9c304130a97c6922068f1f832afe105d92acbe09b46f7a278c8c9",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D549 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-folding-baby-clothes-9894"
+}

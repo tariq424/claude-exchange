@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:14:11-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s1_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=professor%20lecturing%20university",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-preparing-for-a-video-conference-call-6023/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  26.9,
+    "bytes":  8227606,
+    "sha256":  "971681d9f299adb8bde46b651e8cf5fc7aaeee36945c71036c312499f9ba1bde",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D549 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-woman-preparing-for-a-video-conference-call-6023"
+}

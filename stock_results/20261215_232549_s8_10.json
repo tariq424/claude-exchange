@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s8_10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:14:54-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s8_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=scientist%20examining%20samples%20laboratory",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-inspecting-branches-of-a-tree-4276/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.8,
+    "bytes":  7046353,
+    "sha256":  "b133c8893393be745f36e36f02a291f3f44e2add58e40b02caf4bdddd8f7c730",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D549 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-inspecting-branches-of-a-tree-4276"
+}

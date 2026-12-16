@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261215_232549_s3_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T00:16:05-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261215_232549\\\\assets\\\\s3_9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=ancient%20scroll%20wooden%20table",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-scrolling-on-iphone-5037/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.2,
+    "bytes":  4407663,
+    "sha256":  "99d069ff4e2b022148b4f266d97f44b65f2417fe1d27f7a0cf909fd8acf16ba8",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D549 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-scrolling-on-iphone-5037"
+}
