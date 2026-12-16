@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s1_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:42:28-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s1_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Telephoto%20shot%20of%20a%20kestrel%20hovering%20against%20a%20coastal%20headwind",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-waves-crashing-near-the-coast-4158/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  2274,
+    "duration_sec":  37.3,
+    "bytes":  11547751,
+    "sha256":  "168e756400f3c487bc98e9b199befd70ea2ec7b03e9da99019298cc738b60350",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D570 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-waves-crashing-near-the-coast-4158"
+}
