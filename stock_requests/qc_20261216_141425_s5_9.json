@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261216_141425_s5_9",
+ "created_at": "2026-12-16T18:23:00",
+ "job_id": "20261216_141425",
+ "requests": [
+  {
+   "request_id": "qc_20261216_141425_s5_9",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and ask it to judge the clip against the prompt. Answer PASS or REJECT with a one-line reason. REJECT when: (1) the prompt's main subject is not visible; (2) anything on the avoid list is visible; (3) the clip contradicts the prompt; (4) this clip is AI-made, so ANY recognisable real, known person is a REJECT - a described, unnamed look-alike type is fine. A clip that is related but not exact is a PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict': 'PASS' or 'REJECT', and 'reason'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_9.mp4",
+   "clip_kind": "ai",
+   "prompt": "Telephoto shot of a silhouetted human standing in the foreground, slightly out of focus, a tiny hummingbird hovering in the same frame against a vast green forest bokeh, the bird's iridescent throat glinting with ruby and violet colors, late golden hour light shining through leaves, contemplative wide composition, 16:9 photorealistic.",
+   "narration": "locked out of. Which is, honestly, a little rude. The source doesn't mention gorgets or UV signatures, so our take stands: these birds are flirting in a channel we literally cannot tune into, which is the most exclusive club on Earth. Kind of like having a 4K TV and only ever watching security footage of a parking lot.",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_9.mp4"
+  }
+ ]
+}
