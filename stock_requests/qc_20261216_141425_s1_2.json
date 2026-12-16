@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261216_141425_s1_2",
+ "created_at": "2026-12-16T18:31:26",
+ "job_id": "20261216_141425",
+ "requests": [
+  {
+   "request_id": "qc_20261216_141425_s1_2",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and ask it to judge the clip against the prompt. Answer PASS or REJECT with a one-line reason. REJECT when: (1) the prompt's main subject is not visible; (2) anything on the avoid list is visible; (3) the clip contradicts the prompt; (4) this clip is AI-made, so ANY recognisable real, known person is a REJECT - a described, unnamed look-alike type is fine. A clip that is related but not exact is a PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict': 'PASS' or 'REJECT', and 'reason'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s1_2.mp4",
+   "clip_kind": "ai",
+   "prompt": "A kestrel, a small falcon with rufous upperparts and spotted underparts, hovers in place against a strong coastal headwind. Its wings are spread and angled, tail fanned, head perfectly still as it scans the short grass below for prey. The bird is suspended over a windswept cliff top, with the grey sea and pale sky behind it. Soft overcast light flattens the scene, making the bird's fine markings stand out. The camera is at eye level, shooting with a telephoto lens to keep the bird sharp against the blurred background. The mood is one of intense focus and effortless control, 16:9, photorealistic, cinematic lighting, no text or logos.",
+   "narration": "isn't the hovering itself. It's that the wingbeat changes with the stakes. Hovering at a flower, the wings are a blur at fifty beats per second. In a dive, that jumps to two hundred. Same animal, same wings, four times the urgency. Hummingbirds are the only vertebrates that can sustain hovering, not just brief bursts like",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s1_2.mp4"
+  }
+ ]
+}
