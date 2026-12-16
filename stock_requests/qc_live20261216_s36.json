@@ -1,0 +1,20 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_live20261216_s36",
+ "created_at": "2026-12-16T08:48:20",
+ "job_id": "qc_live20261216",
+ "requests": [
+  {
+   "request_id": "qc_live20261216_s36",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and ask it to judge the clip against the prompt. Answer PASS or REJECT with a one-line reason. REJECT when: (1) the prompt's main subject is not visible; (2) anything on the avoid list is visible; (3) the clip contradicts the prompt; (4) a real, known person is recognisably shown. A clip that is related but not exact is a PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict': 'PASS' or 'REJECT', and 'reason'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\tmp\\vqc_live\\scene_36.mp4",
+   "prompt": "A close-up over a developer's shoulder in a dim OpenAI office in San Francisco on November 30, 2022. A modern laptop on a dark wooden desk displays a minimal web app: empty rounded message bubbles stacked in the upper central area, a narrow sidebar on the left with blank conversation rows, and a soft glowing horizontal input bar at the bottom. The screen's cool blue light falls on the developer's hands resting near the keyboard. The background is a dark open-plan office with blurred monitor glows. Photorealistic, shallow depth of field, 16:9, no readable text or logos.",
+   "narration": "On November thirtieth, twenty twenty-two, OpenAI shipped ChatGPT as a simple web app: a text box at the bottom, responses above, conversation history in the sidebar. Within days, it was everywhere.",
+   "avoid": "readable text, UI labels, logos, smartphones, cartoon",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\tmp\\vqc_live\\scene_36.mp4"
+  }
+ ]
+}
