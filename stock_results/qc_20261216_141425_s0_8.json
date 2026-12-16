@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s0_8",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a silhouetted hummingbird with blurred wings against an orange-pink sunset, overlooking layered mountain ridges and a mist-filled valley. Although the scene appears within an animated rectangular frame rather than a continuous natural camera shot, the main subject and landscape match the prompt, with no visible text, logos, or people.",
+    "delivered_at":  "2026-12-16T17:54:59-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_8.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_8.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D587: ChatGPT video QC of AI clip s0_8 (bee hummingbird over misty valley at sunset) vs beat prompt; verdict+reason per request qc_20261216_141425_s0_8"
+}
