@@ -1,0 +1,53 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261216_141425_142851_11",
+ "created_at": "2026-12-16T14:28:53",
+ "job_id": "20261216_141425",
+ "requests": [
+  {
+   "request_id": "20261216_141425_short_b6_gen",
+   "beat": "b6",
+   "kind": "short",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "Close detail of a hummingbird's forked tongue extended into a tiny flower",
+   "shot": "Close detail of a hummingbird's forked tongue extended into a tiny flower, hair-like lamellae fringing the tip, nectar droplets gleaming between the grooves, soft natural light",
+   "orient": "portrait",
+   "people_allowed": false,
+   "ask": "Generate one 9:16 portrait photorealistic picture: Close detail of a hummingbird's forked tongue extended into a tiny flower, hair-like lamellae fringing the tip, nectar droplets gleaming between the grooves, soft natural light. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\assets\\short_b6_kodagen.jpg"
+  },
+  {
+   "request_id": "20261216_141425_s0_0_gen",
+   "beat": "s0_0",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "Extreme macro of a bee hummingbird perched",
+   "shot": "Extreme macro of a bee hummingbird perched on a delicate tropical flower stem in Cuba, iridescent blue-green feathers catching soft morning light, lush green foliage blurred behind",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: Extreme macro of a bee hummingbird perched on a delicate tropical flower stem in Cuba, iridescent blue-green feathers catching soft morning light, lush green foliage blurred behind. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\assets\\s0_0_kodagen.jpg"
+  },
+  {
+   "request_id": "20261216_141425_s0_9_gen",
+   "beat": "s0_9",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A hummingbird feeding from a red tubular flower",
+   "shot": "A hummingbird feeding from a red tubular flower, long tongue just visible, wings fully extended, frozen motion by high-speed flash, garden setting with soft",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A hummingbird feeding from a red tubular flower, long tongue just visible, wings fully extended, frozen motion by high-speed flash, garden setting with soft. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\assets\\s0_9_kodagen.jpg"
+  }
+ ]
+}
