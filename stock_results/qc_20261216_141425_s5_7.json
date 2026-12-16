@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s5_7",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a hovering hummingbird with a deep crimson throat, iridescent green and blue plumage, and blurred wings against soft green and purple forest bokeh. Although the scene appears within a rotating rectangular frame, the bird and atmospheric lighting closely match the requested visual.",
+    "delivered_at":  "2026-12-16T18:22:54-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_7.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_7.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D593: ChatGPT video QC of AI clip s5_7 (male ruby-throated hummingbird hovering at eye level, crimson gorget, backlit forest bokeh) vs beat prompt; verdict+reason per request qc_20261216_141425_s5_7"
+}
