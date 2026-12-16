@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s0_10",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a tiny silhouetted bird flying near the left edge of the frame, with rugged misty mountains behind it",
+    "delivered_at":  "2026-12-16T17:59:00-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_10.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_10.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D588: ChatGPT video QC of AI clip s0_10 (hummingbird over vast coastal landscape, early morning) vs beat prompt; verdict+reason per request qc_20261216_141425_s0_10"
+}
