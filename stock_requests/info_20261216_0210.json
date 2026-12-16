@@ -1,0 +1,15 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "info_20261216_0210",
+ "created_at": "2026-12-16T02:06:50",
+ "job_id": "info",
+ "requests": [
+  {
+   "request_id": "info_20261216_flow_layout_retry2",
+   "kind": "info",
+   "ask": "INFORMATION request, second follow-up to info_20261216_flow_layout (retry D555). Thank you - the home page is now right. But all three stages show the SAME home page: the Opera window sits mostly off-screen to the left (only its right part is visible in the screenshots), so the click on the Projects tab (@7623,1365) did not switch the view and 'New project' was never reached. Please MAXIMIZE the Opera window on the visible monitor first, then: click the 'Projects' tab, wait 4 s, screenshot + labels; click 'New project' (or whatever creates a project there - report its exact label and control type), wait 8 s, screenshot + labels + the URL. Inside the project, report whether a 'Flow agent' toggle / agent chat box exists (exact label) and the prompt box label. Do NOT type or send any prompt (no generation, no credits). Overwrite flow_02_projects.png, flow_03_after_new_project.png and add to flow_layout_labels.txt.",
+   "deliver": "update flow_layout_summary.md at target_path (+ screenshots), and the stock-result/1 JSON",
+   "target_path": "G:\\claude_work\\koda\\flow_layout_summary.md"
+  }
+ ]
+}
