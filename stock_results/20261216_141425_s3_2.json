@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261216_141425_s3_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-16T14:46:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\assets\\s3_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Extreme%20macro%20shot%20of%20a%20hummingbird\u0027s%20forked%20tongue%20extended",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-cross-on-a-mountain-1957/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.3,
+    "bytes":  4198969,
+    "sha256":  "874454b667b89fe7713e92d2a0d405dad20cba547ef0d24a7c809c8ea5fb5cd3",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D571 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-cross-on-a-mountain-1957"
+}
