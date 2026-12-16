@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s5_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "Write two or three full sentences here describing what the clip actually shows, what the prompt required, and the specific match or mismatch that decided the verdict. Name concrete objects, text, and layout you saw. Do not repeat these instructions.",
+    "delivered_at":  "2026-12-16T18:18:46-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_5.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_5.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D592: ChatGPT video QC of AI clip s5_5 (lab bird behaviour setup, hummingbird hovering before three circular light ports (ultraviolet/green/mixed)) vs beat prompt; verdict+reason per request qc_20261216_141425_s5_5"
+}
