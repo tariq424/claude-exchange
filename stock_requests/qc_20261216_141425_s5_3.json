@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261216_141425_s5_3",
+ "created_at": "2026-12-16T18:04:22",
+ "job_id": "20261216_141425",
+ "requests": [
+  {
+   "request_id": "qc_20261216_141425_s5_3",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and ask it to judge the clip against the prompt. Answer PASS or REJECT with a one-line reason. REJECT when: (1) the prompt's main subject is not visible; (2) anything on the avoid list is visible; (3) the clip contradicts the prompt; (4) this clip is AI-made, so ANY recognisable real, known person is a REJECT - a described, unnamed look-alike type is fine. A clip that is related but not exact is a PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict': 'PASS' or 'REJECT', and 'reason'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_3.mp4",
+   "clip_kind": "ai",
+   "prompt": "Low angle close-up of a male Anna's hummingbird turning its head slightly toward the camera, its throat flashing brilliant ruby red from direct sunlight, the rest of its body grey-green and white, isolated against a soft dark forest bokeh, tiny dark eye glinting, 100mm macro lens, 16:9 photorealistic.",
+   "narration": "about hummingbirds that breaks your brain: none of that color is paint. That ruby throat isn't red pigment sitting in the feather. It's engineering. The feathers are built from microscopic layers of melanosomes, those dark granules, with light scattering through air pockets between them. Light hits those layers, bounces around, and only certain angles make the color appear.",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s5_3.mp4"
+  }
+ ]
+}
