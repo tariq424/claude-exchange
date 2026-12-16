@@ -1,0 +1,12 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_141425_s0_6",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a brownish-grey hummingbird with a long, slightly curved black bill and a visible white rump patch, perched calmly on a leafy shrub branch. The layered misty mountain peaks, shadowed valley, and warm golden rim lighting closely match the requested Andean landscape, with no visible text or logos. View analysis Copy Feedback Read aloud Share More actions",
+    "delivered_at":  "2026-12-16T17:49:48-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_6.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261216_141425\\build\\video_qc\\s0_6.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D586: ChatGPT video QC of AI clip s0_6 (northern giant hummingbird) vs beat prompt; verdict+reason per request qc_20261216_141425_s0_6"
+}
