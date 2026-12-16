@@ -18,3 +18,7 @@ Preference: a fitting clip first, then a found still under a commercial-use lice
 Per-job switch: if a job's picture asks get a rate limit, no answer at all, or only errors, the factory stops asking you for the rest of that job and asks again from the next job. A `not_found` answer is fine and never switches anything off. If you are rate-limited, please answer `status: "rate_limited"` (or put "rate limit" in `notes`) so the factory stops at once.
 
 Files with a BOM are fine now.
+
+## Update (same day): the switch is per kind
+
+When an error or a rate limit is about one kind only (most often making images), please put that kind in the answer: `"kind": "made"` (or `video` / `still`) next to `status: "error"` or `"rate_limited"`. The factory then stops asking for that kind only, for the rest of the job, and keeps asking for the others. A later ask lists only the kinds still on in `kinds`.
