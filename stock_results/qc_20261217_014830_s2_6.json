@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s2_6",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a glowing orange wireframe sphere, a display reading “19,” and a document on a wooden surface. The prompt requested an antique terrestrial",
+    "reply":  "s2_6 | REJECT | The clip shows a glowing orange wireframe sphere, a display reading “19,” and a document on a wooden surface. The prompt requested an antique terrestrial",
+    "delivered_at":  "2026-12-17T16:54:21-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_6.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_6.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a glowing orange wireframe sphere, a display reading “19,” and a document on a wooden surface. The prompt requested an antique terrestrial"
+}
