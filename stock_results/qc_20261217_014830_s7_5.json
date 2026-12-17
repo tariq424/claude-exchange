@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s7_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows stylized 3D objects against a teal background, a display reading “16,” and a heading reading “Shared Bans.” The prompt requested a photorealistic ceramic plate of raw meat and a clay bowl of dark liquid on a stone counter, which are not shown.",
+    "reply":  "s7_5 | REJECT | The clip shows stylized 3D objects against a teal background, a display reading “16,” and a heading reading “Shared Bans.” The prompt requested a photorealistic ceramic plate of raw meat and a clay bowl of dark liquid on a stone counter, which are not shown.",
+    "delivered_at":  "2026-12-17T16:19:20-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows stylized 3D objects against a teal background, a display reading “16,” and a heading reading “Shared Bans.” The prompt requested a photorealistic ceramic plate of raw meat and a clay bowl of dark liquid on a stone counter, which are not shown."
+}
