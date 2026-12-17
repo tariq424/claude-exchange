@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s6_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a minimalist 3D diagram with geometric blocks labeled \"ROPE,\" \"CRATE,\" and \"BEAM,\" beneath the heading \"Lifting the Crate.\" The prompt required a realistic rope-and-pulley system lifting a wooden crate alongside an old stone wall, but the actual lifting mechanism and stone wall are missing.",
+    "reply":  "s6_5 | REJECT | The clip shows a minimalist 3D diagram with geometric blocks labeled \"ROPE,\" \"CRATE,\" and \"BEAM,\" beneath the heading \"Lifting the Crate.\" The prompt required a realistic rope-and-pulley system lifting a wooden crate alongside an old stone wall, but the actual lifting mechanism and stone wall are missing.",
+    "delivered_at":  "2026-12-17T15:54:41-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_5.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_5.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a minimalist 3D diagram with geometric blocks labeled \"ROPE,\" \"CRATE,\" and \"BEAM,\" beneath the heading \"Lifting the Crate.\" The prompt required a realistic rope-and-pulley system lifting a wooden crate alongside an old stone wall, but the actual lifting mechanism and stone wall are missing."
+}
