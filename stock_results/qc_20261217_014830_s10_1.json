@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s10_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a computer-generated room with two orange wall lights, gray blocks, a pedestal, and instructional text overlays. The prompt requested a photorealistic archive room with rows of old filing cabinets, which are entirely missing.",
+    "reply":  "s10_1 | REJECT | The clip shows a computer-generated room with two orange wall lights, gray blocks, a pedestal, and instructional text overlays. The prompt requested a photorealistic archive room with rows of old filing cabinets, which are entirely missing.",
+    "delivered_at":  "2026-12-17T17:28:34-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s10_1.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s10_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a computer-generated room with two orange wall lights, gray blocks, a pedestal, and instructional text overlays. The prompt requested a photorealistic archive room with rows of old filing cabinets, which are entirely missing."
+}
