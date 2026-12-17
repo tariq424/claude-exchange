@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261216_200457_s02",
+ "created_at": "2026-12-16T20:25:40",
+ "job_id": "qc_20261216_200457",
+ "requests": [
+  {
+   "request_id": "qc_20261216_200457_s02",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown, e.g. a high-school diploma for a building certificate), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names Eugene Aserinsky, a different person shown is a wrong person. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\tmp\\fourpass_trial3\\video_qc\\20261216_200457\\scene_02.mp4",
+   "clip_kind": "real",
+   "prompt": "A hand-drawn courtroom-sketch-artist illustration, charcoal and soft pastel on cream paper, loose quick strokes, visible paper grain, not a photograph. Only the drawing style is a courtroom sketch: the setting is where the story happens, never a courtroom, judge or trial. The person drawn: male (age and clothing as fits the scene's time). Scene: A nineteen-fifties sleep laboratory at the University of Chicago, dim amber lamplight in a shadowy room. A man in his late twenties with dark wavy hair on his forehead, clean-shaven, wearing a white laboratory coat over a shirt and tie, leans over a heavy gray-brown EEG machine and watches its ink pens trace jagged lines on rolling paper. Beside him, a young boy sleeps on an iron cot beneath a metal fume hood, glass electrodes and tangled wires clipped near his closed eyes. Three-quarter view, 50mm lens, shallow focus, quiet concentration. 16:9. ",
+   "narration": "In nineteen fifty-one at the University of Chicago, Eugene Aserinsky watched ink pens trace wild zigzags from his sleeping son's eyes, the first recording of rapid eye movement sleep.",
+   "avoid": "modern hospital monitors, digital screens, laptops, smartphones, 21st-century equipment, cartoon",
+   "people_named": "Eugene Aserinsky",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\tmp\\fourpass_trial3\\video_qc\\20261216_200457\\scene_02.mp4"
+  }
+ ]
+}
