@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_193321_s02",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:39:55-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s02.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=gothic%20window%20curtains",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-jeronimos-monastery-showing-prominent-late-gothic-styled-architecture-6401/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.4,
+    "bytes":  6756994,
+    "sha256":  "ee9fdd577aea25d58bba960fd0420f70911996dda388bdcef05c513280737e90",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D612 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-jeronimos-monastery-showing-prominent-late-gothic-styled-architecture-6401"
+}

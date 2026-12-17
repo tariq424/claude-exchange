@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_193321_s03",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:40:37-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s03.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/tunnel/",
+    "download_url":  "https://assets.mixkit.co/videos/2026/2026-1080.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  13,
+    "bytes":  36924624,
+    "sha256":  "16a85b0e3f9a6a9c27930826b99c39b1e39e8048c1ab4114128f86d3501586ac",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D612 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=False; subject label: tunnel"
+}

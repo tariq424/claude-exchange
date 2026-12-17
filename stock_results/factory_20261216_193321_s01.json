@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_193321_s01",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:39:33-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s01.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=polluted%20river%20thames",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-yacht-sailing-on-the-river-thames-in-london-2708/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  24.1,
+    "bytes":  7560944,
+    "sha256":  "d22328590cbdebc31998e85605434f30cad9f9bc4c80b7ffb762026eed08b8b7",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D612 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-yacht-sailing-on-the-river-thames-in-london-2708"
+}
