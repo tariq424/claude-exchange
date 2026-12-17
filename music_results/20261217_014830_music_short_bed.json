@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261217_014830_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-17T02:16:18-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162223,
+    "sha256":  "a6cb241288942ebbe6a7ea5bee409e853df8fccb62edaf60ef77daf9baf817a3",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3 Title: Dreams Become Real by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Dreams Become Real Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: somber reflective ambient underscore, soft piano/pads, slow, loopable, acoustic guitar, soft percussion (Short). Claude decides include/exclude."
+}
