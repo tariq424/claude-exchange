@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_191158_s02",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:16:51-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s02.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hummingbird%20hovering%20flight%20wingbeat",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-bird-flying-in-the-sky-6957/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  26.5,
+    "bytes":  8481088,
+    "sha256":  "c63c74519e9fa557238bc4296db2abb19b418d0ed8ad7e541372168f8709a16a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D599 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-bird-flying-in-the-sky-6957"
+}

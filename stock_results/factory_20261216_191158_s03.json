@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_191158_s03",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:17:07-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s03.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=laser%20lit%20wing%20airflow%20vortex",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.4,
+    "bytes":  4467310,
+    "sha256":  "5e4a2b7c551affd55b36695170ddd4b8fbab0f7a2ad8704a207c636e6ab69244",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D599 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-nature-through-airplane-window-1639"
+}
