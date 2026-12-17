@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s3_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows abstract glass figurines arranged around a black display featuring a glowing yellow number \"16,\" with readable text including \"Inherited Status\" and \"GRANDCHILD.\" The prompt requested an elderly couple seen from behind at an airport departure gate, but both the couple and the airport setting are entirely missing.",
+    "reply":  "s3_5 | REJECT | The clip shows abstract glass figurines arranged around a black display featuring a glowing yellow number \"16,\" with readable text including \"Inherited Status\" and \"GRANDCHILD.\" The prompt requested an elderly couple seen from behind at an airport departure gate, but both the couple and the airport setting are entirely missing.",
+    "delivered_at":  "2026-12-17T17:14:12-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_5.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_5.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows abstract glass figurines arranged around a black display featuring a glowing yellow number \"16,\" with readable text including \"Inherited Status\" and \"GRANDCHILD.\" The prompt requested an elderly couple seen from behind at an airport departure gate, but both the couple and the airport setting are entirely missing."
+}
