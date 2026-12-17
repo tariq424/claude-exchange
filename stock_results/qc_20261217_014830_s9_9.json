@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s9_9",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows stylized green polygonal trees, a purple figure, the number 16, and a question mark on a wooden surface. The prompt requested a massive solitary old tree with bare branches in a dry field beneath a pale sky; the animated miniature trees and indoor setting clearly mismatch the requested subject.",
+    "reply":  "s9_9 | REJECT | The clip shows stylized green polygonal trees, a purple figure, the number 16, and a question mark on a wooden surface. The prompt requested a massive solitary old tree with bare branches in a dry field beneath a pale sky; the animated miniature trees and indoor setting clearly mismatch the requested subject.",
+    "delivered_at":  "2026-12-17T16:44:38-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_9.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_9.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows stylized green polygonal trees, a purple figure, the number 16, and a question mark on a wooden surface. The prompt requested a massive solitary old tree with bare branches in a dry field beneath a pale sky; the animated miniature trees and indoor setting clearly mismatch the requested subject."
+}
