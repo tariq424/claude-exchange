@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_short_b2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:24:07-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\short_b2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=vintage%20printing%20press",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-close-up-of-the-manual-stereo-receiver-9073/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12,
+    "bytes":  3744483,
+    "sha256":  "bd412fc9b4e79353539b26b8cc5a7b6f403dc2d5cc978082e16be30c268346b2",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D663 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-close-up-of-the-manual-stereo-receiver-9073"
+}
