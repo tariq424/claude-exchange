@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261217_014830_s3_10",
+ "created_at": "2026-12-17T17:17:06",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "qc_20261217_014830_s3_10",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_10.mp4",
+   "clip_kind": "ai",
+   "prompt": "A solitary man standing outside a synagogue entrance without entering, late golden hour, long shadow stretching behind him, low angle looking up, the facade is generic and without readable text, the man is in everyday clothes, 16:9, photorealistic, cinematic lighting.",
+   "narration": "Jewish maternal grandmother may be technically Jewish under religious law, but the bureaucracy is designed not to recognize it in practice. One documented case is Mark Halawa, born in Kuwait to a Palestinian refugee father, who discovered his maternal grandmother was Jewish. Chabad accepted him as a Jew, but he only secured citizenship in",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_10.mp4"
+  }
+ ]
+}
