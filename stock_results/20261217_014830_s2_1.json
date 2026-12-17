@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s2_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:30:03-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s2_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=antique%20metronome",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-close-up-of-a-man-and-a-manual-stereo-receiver-3901/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  7.4,
+    "bytes":  2285023,
+    "sha256":  "faa7d3980f6fda340b93cd01fe1a580439f27e7d0f4d772f92043f2cae340106",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D665 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-close-up-of-a-man-and-a-manual-stereo-receiver-3901"
+}
