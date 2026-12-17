@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_191158_s04",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T19:18:13-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s04.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=black%20metaltail%20hummingbird%20perched%20twig",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-black-bug-crawling-2704/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.5,
+    "bytes":  4501955,
+    "sha256":  "63dae6eaabebef88210ecf38d38ecc7df7b968a75c4adc9119ef109b353d4a81",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D600 no-restrictions fulfill (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); subject label: coverr-black-bug-crawling-2704"
+}
