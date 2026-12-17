@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s1_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a man standing behind a metal railing, photographing a mountainous landscape under a clear blue sky. The prompt required a flagpole with a plain flag fluttering on a rocky hilltop, but neither a flag nor a flagpole is visible.",
+    "reply":  "s1_5 | REJECT | The clip shows a man standing behind a metal railing, photographing a mountainous landscape under a clear blue sky. The prompt required a flagpole with a plain flag fluttering on a rocky hilltop, but neither a flag nor a flagpole is visible.",
+    "delivered_at":  "2026-12-17T15:14:32-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s1_5.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s1_5.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a man standing behind a metal railing, photographing a mountainous landscape under a clear blue sky. The prompt required a flagpole with a plain flag fluttering on a rocky hilltop, but neither a flag nor a flagpole is visible."
+}
