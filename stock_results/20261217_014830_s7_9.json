@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s7_9",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:27:26-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s7_9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=woman%20headscarf%20old%20city",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-urban-journey-woman-with-suitcase/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.9,
+    "bytes":  5570841,
+    "sha256":  "f7073e0cbb55c57e81552b39574a423c5dd767bbb010139ec65c9a499d27dced",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D664 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-urban-journey-woman-with-suitcase"
+}
