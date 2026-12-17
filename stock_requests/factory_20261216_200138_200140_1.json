@@ -1,0 +1,148 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261216_200138_200140_1",
+ "created_at": "2026-12-16T20:01:40",
+ "job_id": "factory_20261216_200138",
+ "requests": [
+  {
+   "request_id": "factory_20261216_200138_s02",
+   "beat": "s02",
+   "kind": "explainer",
+   "query": "Eugene Aserinsky 1951 sleep laboratory University of Chicago",
+   "shot": "A nineteen-fifties sleep laboratory at the University of Chicago, dim amber lamplight in a shadowy room. A man in his late twenties with dark wavy hair on his forehead, clean-shaven, wearing a white laboratory coat over a shirt and tie, leans over a heavy gray-brown EEG machine and watches its ink p",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still"
+   ],
+   "ask": "Find a free video of Eugene Aserinsky - Eugene Aserinsky 1951 sleep laboratory University of Chicago - that allows commercial use (public domain, CC0 or CC BY; government / press-pool / archive footage is ideal) or else a found photo of Eugene Aserinsky under such a licence. It must show Eugene Aserinsky themself, never a lookalike or an actor, and never a made image. Say its kind (video / still), source_url and licence. It will be used with credit.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s02.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s02.jpg",
+   "person": "Eugene Aserinsky",
+   "must_show": "Eugene Aserinsky",
+   "unmodified": true
+  },
+  {
+   "request_id": "factory_20261216_200138_s01",
+   "beat": "s01",
+   "kind": "explainer",
+   "query": "sleeping woman eyes moving under lids",
+   "shot": "A woman in her early thirties lies asleep in bed at night, seen in close-up from above, her face relaxed against a pale pillow. Her eyelids are shut, the eyeballs visibly darting rapidly beneath them. Cool blue moonlight falls across her cheek and brow, the rest of the small bedroom sinking into sof",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of sleeping woman eyes moving under lids that allows commercial use. If there is none, find a still of sleeping woman eyes moving under lids by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of sleeping woman eyes moving under lids. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s01.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s01.jpg"
+  },
+  {
+   "request_id": "factory_20261216_200138_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "neurons firing brain network",
+   "shot": "Inside a sleeping human brain at night during REM sleep, a visualization: a dark blue network of branching neurons glows faintly, with sparse, muted norepinephrine molecules drifting in dim space. At one side a region representing the prefrontal cortex sits dark and inactive, while bright acetylchol",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of neurons firing brain network that allows commercial use. If there is none, find a still of neurons firing brain network by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of neurons firing brain network. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s03.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s03.jpg"
+  },
+  {
+   "request_id": "factory_20261216_200138_s04",
+   "beat": "s04",
+   "kind": "explainer",
+   "query": "ringing alarm clock bedside table",
+   "shot": "A early-morning bedroom in a vintage-style home: a round twin-bell alarm clock on a wooden bedside table, its bells visibly ringing and face angling toward the camera, beside a crumpled paper morning to-do list with handwritten lines; beyond it, a rumpled figure's arm stretches across tangled white ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of ringing alarm clock bedside table that allows commercial use. If there is none, find a still of ringing alarm clock bedside table by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of ringing alarm clock bedside table. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s04.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s04.jpg"
+  },
+  {
+   "request_id": "factory_20261216_200138_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "sleep lab participant monitoring electrodes",
+   "shot": "A view of a university sleep laboratory in an academic building, mid-morning: a narrow single bed with white sheets in a plain beige-walled room, a seated participant's bare arm and shoulder visible under a blanket beside a small bedside recorder and electrode leads trailing toward a monitor on a ca",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of sleep lab participant monitoring electrodes that allows commercial use. If there is none, find a still of sleep lab participant monitoring electrodes by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of sleep lab participant monitoring electrodes. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s05.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s05.jpg"
+  },
+  {
+   "request_id": "factory_20261216_200138_s06",
+   "beat": "s06",
+   "kind": "explainer",
+   "query": "woman waking half asleep bed",
+   "shot": "A woman in her mid-thirties sleeping lightly in a pale dawn bedroom, her head turned on the pillow and eyes half-opening as she stirs toward waking, then lying awake looking at the ceiling. She has shoulder-length dark hair, a slim build, and wears a soft white cotton sleep shirt. The room is quiet,",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of woman waking half asleep bed that allows commercial use. If there is none, find a still of woman waking half asleep bed by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of woman waking half asleep bed. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s06.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s06.jpg"
+  }
+ ]
+}

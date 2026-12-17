@@ -1,0 +1,31 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261216_200138_200140_2",
+ "created_at": "2026-12-16T20:01:40",
+ "job_id": "factory_20261216_200138",
+ "requests": [
+  {
+   "request_id": "factory_20261216_200138_s07",
+   "beat": "s07",
+   "kind": "explainer",
+   "query": "person sleeping deeply bed dawn",
+   "shot": "A sleeping man in his thirties lies beneath a white duvet in a dim, blue pre-dawn bedroom, completely motionless, the vivid worlds of his dreams absent from the room. The sheets beside his head are smooth and undisturbed, the nightstand holds only a closed notebook and a glass of water. Cool indigo ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of person sleeping deeply bed dawn that allows commercial use. If there is none, find a still of person sleeping deeply bed dawn by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of person sleeping deeply bed dawn. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s07.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s07.jpg"
+  }
+ ]
+}
