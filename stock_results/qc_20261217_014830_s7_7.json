@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s7_7",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a computer-generated display featuring a glowing number 16, a green lidded vessel, a flat cloth graphic, and the heading \"Shared Legal Roots.\" The prompt requested a carved stone basin on a low pedestal beside a folded white cloth in a sunlit courtyard, which is clearly missing.",
+    "reply":  "s7_7 | REJECT | The clip shows a computer-generated display featuring a glowing number 16, a green lidded vessel, a flat cloth graphic, and the heading \"Shared Legal Roots.\" The prompt requested a carved stone basin on a low pedestal beside a folded white cloth in a sunlit courtyard, which is clearly missing.",
+    "delivered_at":  "2026-12-17T16:23:08-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_7.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_7.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a computer-generated display featuring a glowing number 16, a green lidded vessel, a flat cloth graphic, and the heading \"Shared Legal Roots.\" The prompt requested a carved stone basin on a low pedestal beside a folded white cloth in a sunlit courtyard, which is clearly missing."
+}
