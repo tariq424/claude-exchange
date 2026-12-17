@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s4_10",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a minimalist 3D diagram with a concrete block, a separate bridge-shaped model, and labels including “Bridge or wall” and “FOOTBRIDGE.” The prompt required an actual concrete footbridge spanning a deep barrier beneath an overcast sky, whereas the clip presents an abstract infographic rather than the requested physical scene.",
+    "reply":  "s4_10 | REJECT | The clip shows a minimalist 3D diagram with a concrete block, a separate bridge-shaped model, and labels including “Bridge or wall” and “FOOTBRIDGE.” The prompt required an actual concrete footbridge spanning a deep barrier beneath an overcast sky, whereas the clip presents an abstract infographic rather than the requested physical scene.",
+    "delivered_at":  "2026-12-17T15:37:23-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_10.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_10.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a minimalist 3D diagram with a concrete block, a separate bridge-shaped model, and labels including “Bridge or wall” and “FOOTBRIDGE.” The prompt required an actual concrete footbridge spanning a deep barrier beneath an overcast sky, whereas the clip presents an abstract infographic rather than the requested physical scene."
+}
