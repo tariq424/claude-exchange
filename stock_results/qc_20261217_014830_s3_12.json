@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s3_12",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a floating white document between a green checkmark and a red cross, with the heading “Selective Family Tree” and labels “RETURN” and “WALL.” The prompt requested a worn burgundy passport-like booklet resting on a stainless steel counter, but the booklet is entirely missing.",
+    "reply":  "s3_12 | REJECT | The clip shows a floating white document between a green checkmark and a red cross, with the heading “Selective Family Tree” and labels “RETURN” and “WALL.” The prompt requested a worn burgundy passport-like booklet resting on a stainless steel counter, but the booklet is entirely missing.",
+    "delivered_at":  "2026-12-17T17:24:43-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_12.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_12.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a floating white document between a green checkmark and a red cross, with the heading “Selective Family Tree” and labels “RETURN” and “WALL.” The prompt requested a worn burgundy passport-like booklet resting on a stainless steel counter, but the booklet is entirely missing."
+}
