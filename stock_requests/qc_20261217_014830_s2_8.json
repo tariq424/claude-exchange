@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261217_014830_s2_8",
+ "created_at": "2026-12-17T16:54:35",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "qc_20261217_014830_s2_8",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_8.mp4",
+   "clip_kind": "ai",
+   "prompt": "A wagon wheel half sunk in thick mud beside a rutted country road, overcast sky, a single lantern glowing weakly from a pole, late 19th-century rural Eastern European landscape, damp earth and grey clouds, close-up from a low angle, 16:9, photorealistic, cinematic lighting.",
+   "narration": "is permanent, he reasoned, so Jews must concentrate in one territory and gain sovereignty. He did not seek to eliminate antisemitism but to escape it. The goal was not to persuade Europeans to stop hating Jews, but to remove the condition that made Jews a vulnerable minority inside other people's states. Sovereignty, not assimilation, was the answer. That",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_8.mp4"
+  }
+ ]
+}
