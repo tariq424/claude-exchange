@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261216_191158_191159",
+ "created_at": "2026-12-16T19:11:59",
+ "job_id": "factory_20261216_191158",
+ "requests": [
+  {
+   "request_id": "factory_20261216_191158_s01",
+   "beat": "s01",
+   "kind": "explainer",
+   "query": "hummingbird hovering pink flower",
+   "shot": "A ruby-throated hummingbird hovers in midair beside a pink garden flower, seen in close side view as its wings dissolve into a translucent blur. Its iridescent green back catches the light while its ruby-red throat patch glows against the soft, overcast daylight. The bird's slender beak aims toward ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of hummingbird hovering pink flower that allows commercial use. If there is none, find a still of hummingbird hovering pink flower by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of hummingbird hovering pink flower. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s01.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s01.jpg"
+  },
+  {
+   "request_id": "factory_20261216_191158_s02",
+   "beat": "s02",
+   "kind": "explainer",
+   "query": "hummingbird hovering flight wingbeat",
+   "shot": "A ruby-throated hummingbird hovers mid-air against a deep, dark background, captured in extreme macro with high-speed clarity. Its iridescent green back and ruby throat glint under rim lighting, while several translucent, overlapping wing positions trace a figure-eight path around its small body, re",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of hummingbird hovering flight wingbeat that allows commercial use. If there is none, find a still of hummingbird hovering flight wingbeat by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of hummingbird hovering flight wingbeat. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s02.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s02.jpg"
+  },
+  {
+   "request_id": "factory_20261216_191158_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "laser lit wing airflow vortex",
+   "shot": "A dark laboratory wind tunnel in 2005, where a hummingbird-scale wing is mounted upright in a steady airflow while an olive oil mist is lit by a pulsing green laser sheet. Curling, glowing vortices form along the wing's leading edge, swirling bright green in the dark air. The room is dim, with scien",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of laser lit wing airflow vortex that allows commercial use. If there is none, find a still of laser lit wing airflow vortex by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of laser lit wing airflow vortex. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s03.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s03.jpg"
+  },
+  {
+   "request_id": "factory_20261216_191158_s04",
+   "beat": "s04",
+   "kind": "explainer",
+   "query": "black metaltail hummingbird perched twig",
+   "shot": "A black metaltail hummingbird, small and slender with a long thin beak, almost-black body with a glossy sheen, long narrow wings and a short rounded tail, is perched motionless on a lichen-covered twig in cold Andean mist at twilight. Its feathers are fluffed against the chill, its head tucked low, ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of black metaltail hummingbird perched twig that allows commercial use. If there is none, find a still of black metaltail hummingbird perched twig by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of black metaltail hummingbird perched twig. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s04.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s04.jpg"
+  },
+  {
+   "request_id": "factory_20261216_191158_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "black metaltail perched branch",
+   "shot": "Pre-dawn on a high Andean mountain slope, cold blue light over dry grass and scattered wildflowers. In the foreground, a black metaltail sits motionless on a thin, dry twig: a small, slender hummingbird with a long, slender beak, a dark almost-black body with a glossy sheen, long narrow wings folded",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of black metaltail perched branch that allows commercial use. If there is none, find a still of black metaltail perched branch by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of black metaltail perched branch. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s05.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s05.jpg"
+  },
+  {
+   "request_id": "factory_20261216_191158_s06",
+   "beat": "s06",
+   "kind": "explainer",
+   "query": "black metaltail waking sunrise",
+   "shot": "First golden light breaks over the high Andean slope as the tiny black metaltail, dark glossy body, long slender beak, short rounded tail, half-opens its eyes and grips the dry twig more firmly, feathers fluffing to hold warmth. Wildflowers and frost-tipped grass fill the soft foreground; far above,",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of black metaltail waking sunrise that allows commercial use. If there is none, find a still of black metaltail waking sunrise by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of black metaltail waking sunrise. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s06.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial\\topic_tmp\\koda\\koda_s06.jpg"
+  }
+ ]
+}
