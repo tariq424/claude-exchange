@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s2_10",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a 3D graphic featuring a black panel displaying “16,” a blank white board, and the heading “Borrowed Race Science.” The prompt requested an aged map with faded borders hanging on a peeling wall beneath a dim bulb. The requested map and abandoned setting are missing.",
+    "reply":  "s2_10 | REJECT | The clip shows a 3D graphic featuring a black panel displaying “16,” a blank white board, and the heading “Borrowed Race Science.” The prompt requested an aged map with faded borders hanging on a peeling wall beneath a dim bulb. The requested map and abandoned setting are missing.",
+    "delivered_at":  "2026-12-17T17:05:19-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_10.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_10.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a 3D graphic featuring a black panel displaying “16,” a blank white board, and the heading “Borrowed Race Science.” The prompt requested an aged map with faded borders hanging on a peeling wall beneath a dim bulb. The requested map and abandoned setting are missing."
+}
