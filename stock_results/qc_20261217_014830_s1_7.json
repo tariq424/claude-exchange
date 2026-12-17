@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s1_7",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a man wearing a beige jacket and orange shirt beside a modern curved glass building and a wooden bench. The prompt required an empty early 20th-century meeting chamber with rows of wooden benches, a podium and narrow windows. The requested chamber is entirely absent.",
+    "reply":  "s1_7 | REJECT | The clip shows a man wearing a beige jacket and orange shirt beside a modern curved glass building and a wooden bench. The prompt required an empty early 20th-century meeting chamber with rows of wooden benches, a podium and narrow windows. The requested chamber is entirely absent.",
+    "delivered_at":  "2026-12-17T15:18:30-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s1_7.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s1_7.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a man wearing a beige jacket and orange shirt beside a modern curved glass building and a wooden bench. The prompt required an empty early 20th-century meeting chamber with rows of wooden benches, a podium and narrow windows. The requested chamber is entirely absent."
+}
