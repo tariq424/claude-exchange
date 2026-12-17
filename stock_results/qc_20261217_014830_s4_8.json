@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s4_8",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a modern asphalt road with a concrete curb, dry grass, scattered shrubs, and distant hills. The prompt required an ancient stone wall separating an olive grove from barren soil, but the defining stone wall and distinct landscapes are missing.",
+    "reply":  "s4_8 | REJECT | The clip shows a modern asphalt road with a concrete curb, dry grass, scattered shrubs, and distant hills. The prompt required an ancient stone wall separating an olive grove from barren soil, but the defining stone wall and distinct landscapes are missing.",
+    "delivered_at":  "2026-12-17T15:30:23-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_8.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_8.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a modern asphalt road with a concrete curb, dry grass, scattered shrubs, and distant hills. The prompt required an ancient stone wall separating an olive grove from barren soil, but the defining stone wall and distinct landscapes are missing."
+}
