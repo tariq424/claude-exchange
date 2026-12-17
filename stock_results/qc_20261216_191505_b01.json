@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_191505_b01",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows wisps of grey smoke curling against a black background. The prompt requires a mounted hummingbird-scale wing inside a laser-lit laboratory wind tunnel, but the wing, green laser sheet and scientific equipment are entirely absent.",
+    "reply":  "s03 | REJECT | The clip shows wisps of grey smoke curling against a black background. The prompt requires a mounted hummingbird-scale wing inside a laser-lit laboratory wind tunnel, but the wing, green laser sheet and scientific equipment are entirely absent.",
+    "delivered_at":  "2026-12-16T19:29:13-05:00",
+    "clip_path":  "F:\\tmp\\fourpass_trial\\video_qc\\20261216_191505\\scene_03.mp4",
+    "target_path":  "F:\\tmp\\fourpass_trial\\video_qc\\20261216_191505\\scene_03.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows wisps of grey smoke curling against a black background. The prompt requires a mounted hummingbird-scale wing inside a laser-lit laboratory wind tunnel, but the wing, green laser sheet and scientific equipment are entirely absent."
+}
