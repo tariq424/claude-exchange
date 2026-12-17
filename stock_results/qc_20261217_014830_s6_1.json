@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s6_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a simplified 3D animation featuring brown rectangular blocks on a wooden floor, a cream paneled wall, and the text “Evangelical Alliance.” The prompt required a contemporary church auditorium with curved rows of padded seats, tall windows, and a wooden stage, but the auditorium itself is entirely missing.",
+    "reply":  "s6_1 | REJECT | The clip shows a simplified 3D animation featuring brown rectangular blocks on a wooden floor, a cream paneled wall, and the text “Evangelical Alliance.” The prompt required a contemporary church auditorium with curved rows of padded seats, tall windows, and a wooden stage, but the auditorium itself is entirely missing.",
+    "delivered_at":  "2026-12-17T15:42:15-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_1.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a simplified 3D animation featuring brown rectangular blocks on a wooden floor, a cream paneled wall, and the text “Evangelical Alliance.” The prompt required a contemporary church auditorium with curved rows of padded seats, tall windows, and a wooden stage, but the auditorium itself is entirely missing."
+}
