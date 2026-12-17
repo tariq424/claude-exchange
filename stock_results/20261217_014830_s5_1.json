@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s5_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:21:25-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s5_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=Palestinian%20man%20Hebron",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-man-skips-rocks-into-the-ocean/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.8,
+    "bytes":  3385830,
+    "sha256":  "848146d5af48005a3ca8bab166b8ee3b5675bae2ddf7ec16809a22432a98b17a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D662 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-man-skips-rocks-into-the-ocean"
+}
