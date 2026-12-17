@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s7_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows hands shaping a clay vessel on a spinning pottery wheel surrounded by a metal basin. The prompt asks for a modest household interior with a clay pitcher, wooden stand, prayer mat, and bookshelf; the pottery-making activity is a different main subject.",
+    "reply":  "s7_1 | REJECT | The clip shows hands shaping a clay vessel on a spinning pottery wheel surrounded by a metal basin. The prompt asks for a modest household interior with a clay pitcher, wooden stand, prayer mat, and bookshelf; the pottery-making activity is a different main subject.",
+    "delivered_at":  "2026-12-17T16:10:28-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_1.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows hands shaping a clay vessel on a spinning pottery wheel surrounded by a metal basin. The prompt asks for a modest household interior with a clay pitcher, wooden stand, prayer mat, and bookshelf; the pottery-making activity is a different main subject."
+}
