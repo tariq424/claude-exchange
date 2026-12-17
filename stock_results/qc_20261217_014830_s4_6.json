@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s4_6",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows three upright, stylized documents on a wooden table with the heading \"Residency Law: Two Layers Closed.\" The prompt required two passports lying flat, one partially open and the other closed. Neither passport is visible, making this a clear subject mismatch.",
+    "reply":  "s4_6 | REJECT | The clip shows three upright, stylized documents on a wooden table with the heading \"Residency Law: Two Layers Closed.\" The prompt required two passports lying flat, one partially open and the other closed. Neither passport is visible, making this a clear subject mismatch.",
+    "delivered_at":  "2026-12-17T15:26:26-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_6.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_6.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows three upright, stylized documents on a wooden table with the heading \"Residency Law: Two Layers Closed.\" The prompt required two passports lying flat, one partially open and the other closed. Neither passport is visible, making this a clear subject mismatch."
+}
