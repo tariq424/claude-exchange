@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s7_3",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a stylized pawn labeled “SCHOLAR,” an upright document, a glowing number 16, and the heading “Law wrapping all of life.” The prompt requested a photorealistic scholar leaning over parchment by candlelight, but the actual scholar and study",
+    "reply":  "s7_3 | REJECT | The clip shows a stylized pawn labeled “SCHOLAR,” an upright document, a glowing number 16, and the heading “Law wrapping all of life.” The prompt requested a photorealistic scholar leaning over parchment by candlelight, but the actual scholar and study",
+    "delivered_at":  "2026-12-17T16:15:24-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_3.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_3.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a stylized pawn labeled “SCHOLAR,” an upright document, a glowing number 16, and the heading “Law wrapping all of life.” The prompt requested a photorealistic scholar leaning over parchment by candlelight, but the actual scholar and study"
+}
