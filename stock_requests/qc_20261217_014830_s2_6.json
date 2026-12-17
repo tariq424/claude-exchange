@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261217_014830_s2_6",
+ "created_at": "2026-12-17T16:49:38",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "qc_20261217_014830_s2_6",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_6.mp4",
+   "clip_kind": "ai",
+   "prompt": "A close-up of an old terrestrial globe on a wooden stand, half in warm lamplight and half in deep shadow, a pair of wire spectacles resting beside it on a dark wooden desk, the globe showing faded 19th-century cartography, intimate and still, 16:9, photorealistic, cinematic lighting.",
+   "narration": "premise. It embraced the antisemitic classification of Jews by European Christendom, treating Jews as a people rather than a religious community. Instead of arguing that Jews are simply a faith group with the same rights as Catholics or Lutherans, Zionism adopted the racial and national framing the antisemites had built. Herzl's logic was circular but internally tidy. Antisemitism",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_6.mp4"
+  }
+ ]
+}
