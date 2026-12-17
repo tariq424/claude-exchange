@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s3_8",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows an empty covered walkway with concrete pillars, glass windows, metal railings, and patches of sunlight. The prompt requested three generations of a family standing apart in a sunlit courtyard, but no people are visible, making the main subject entirely absent.",
+    "reply":  "s3_8 | REJECT | The clip shows an empty covered walkway with concrete pillars, glass windows, metal railings, and patches of sunlight. The prompt requested three generations of a family standing apart in a sunlit courtyard, but no people are visible, making the main subject entirely absent.",
+    "delivered_at":  "2026-12-17T17:17:00-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_8.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s3_8.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows an empty covered walkway with concrete pillars, glass windows, metal railings, and patches of sunlight. The prompt requested three generations of a family standing apart in a sunlit courtyard, but no people are visible, making the main subject entirely absent."
+}
