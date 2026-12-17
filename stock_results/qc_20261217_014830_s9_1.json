@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s9_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a paved road with a low concrete curb, dry grass, scattered shrubs, and distant hills under a clear blue sky. The prompt calls for a heavy stone wall stretching across a dusty landscape, but the main subject—the stone wall—is missing.",
+    "reply":  "s9_1 | REJECT | The clip shows a paved road with a low concrete curb, dry grass, scattered shrubs, and distant hills under a clear blue sky. The prompt calls for a heavy stone wall stretching across a dusty landscape, but the main subject—the stone wall—is missing.",
+    "delivered_at":  "2026-12-17T16:33:03-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_1.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a paved road with a low concrete curb, dry grass, scattered shrubs, and distant hills under a clear blue sky. The prompt calls for a heavy stone wall stretching across a dusty landscape, but the main subject—the stone wall—is missing."
+}
