@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s6_10",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:36:03-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s6_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=documents%20ribbons%20desk",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-natures-desk-outdoor-writing-session/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.4,
+    "bytes":  5478869,
+    "sha256":  "344481c8cebbbfe7fbbed0b0c1c0c8dda0ce63f080a7af63708fcfda55007627",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D667 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-natures-desk-outdoor-writing-session"
+}

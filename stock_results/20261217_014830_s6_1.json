@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s6_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:35:27-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s6_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20church%20auditorium",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-looking-up-at-a-grey-and-white-church-9260/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15.1,
+    "bytes":  4622522,
+    "sha256":  "030073ddcf994101904d6b72824c1e99dc26106cddd72adc035c2105b6337a9e",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D667 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-looking-up-at-a-grey-and-white-church-9260"
+}
