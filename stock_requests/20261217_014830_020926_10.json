@@ -1,0 +1,53 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261217_014830_020926_10",
+ "created_at": "2026-12-17T02:09:28",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "20261217_014830_s3_1_gen",
+   "beat": "s3_1",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A single aged official document lying on a dark wooden desk",
+   "shot": "A single aged official document lying on a dark wooden desk, faded paper texture visible, dramatic side lighting, close-up",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A single aged official document lying on a dark wooden desk, faded paper texture visible, dramatic side lighting, close-up. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s3_1_kodagen.jpg"
+  },
+  {
+   "request_id": "20261217_014830_s4_8_gen",
+   "beat": "s4_8",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "An old stone wall separating two different landscapes",
+   "shot": "An old stone wall separating two different landscapes, olive trees on one side, dry earth on the other, golden hour light, wide establishing shot",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: An old stone wall separating two different landscapes, olive trees on one side, dry earth on the other, golden hour light, wide establishing shot. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s4_8_kodagen.jpg"
+  },
+  {
+   "request_id": "20261217_014830_s4_10_gen",
+   "beat": "s4_10",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A winding footbridge crossing a deep concrete barrier",
+   "shot": "A winding footbridge crossing a deep concrete barrier, empty path, overcast sky, distant city lights on the horizon, aerial view",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A winding footbridge crossing a deep concrete barrier, empty path, overcast sky, distant city lights on the horizon, aerial view. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s4_10_kodagen.jpg"
+  }
+ ]
+}
