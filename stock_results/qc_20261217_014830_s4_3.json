@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s4_3",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a stylized graphic featuring a white abstract object labeled “GAVEL,” a red question mark labeled “ORIGIN,” and an upright document labeled “REJECTION.” The prompt required a polished wooden gavel resting beside a closed grey folder on a wooden desk, but neither requested physical object is accurately depicted.",
+    "reply":  "s4_3 | REJECT | The clip shows a stylized graphic featuring a white abstract object labeled “GAVEL,” a red question mark labeled “ORIGIN,” and an upright document labeled “REJECTION.” The prompt required a polished wooden gavel resting beside a closed grey folder on a wooden desk, but neither requested physical object is accurately depicted.",
+    "delivered_at":  "2026-12-17T15:22:26-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_3.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s4_3.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a stylized graphic featuring a white abstract object labeled “GAVEL,” a red question mark labeled “ORIGIN,” and an upright document labeled “REJECTION.” The prompt required a polished wooden gavel resting beside a closed grey folder on a wooden desk, but neither requested physical object is accurately depicted."
+}
