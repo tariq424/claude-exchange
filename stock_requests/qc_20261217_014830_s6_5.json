@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261217_014830_s6_5",
+ "created_at": "2026-12-17T15:49:09",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "qc_20261217_014830_s6_5",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_5.mp4",
+   "clip_kind": "ai",
+   "prompt": "A simple rope-and-pulley system attached to a wooden beam lifts a heavy, rough-hewn wooden crate off the ground toward the top of a high, old stone wall. The wall is made of large, irregular blocks with crumbling mortar, and the ground below is packed dirt with scattered rubble. The light is late afternoon, warm and low, casting long shadows from the crate and the rope. The camera is at a medium distance, slightly below the crate, capturing the strain on the rope and the weight of the crate. No people, no modern equipment, no writing. The mood is laborious and earthy.",
+   "narration": "The source is careful to distinguish this from solidarity. In this framework, Jews are instruments of God's plan, not agents of their own national liberation. Their return matters because of what it sets in motion, not because of what it achieves for them. That distinction shapes the relationship in practical ways. Christian Zionist organizations can",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_5.mp4"
+  }
+ ]
+}
