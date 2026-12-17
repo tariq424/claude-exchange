@@ -1,13 +1,13 @@
 {
     "schema":  "stock-result/1",
     "request_id":  "qc_20261217_014830_s6_3",
-    "status":  "error",
-    "verdict":  "",
-    "reason":  "clip attachment not seen after paste",
-    "reply":  "",
-    "delivered_at":  "2026-12-17T15:48:56-05:00",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a 3D timeline with a green checkmark, yellow location pin, purple question mark, and text reading \"Timeline to Return.\" The prompt required a single white chalk line on a blank dark slate wall, which is absent from the clip.",
+    "reply":  "s6_3 | REJECT | The clip shows a 3D timeline with a green checkmark, yellow location pin, purple question mark, and text reading \"Timeline to Return.\" The prompt required a single white chalk line on a blank dark slate wall, which is absent from the clip.",
+    "delivered_at":  "2026-12-17T15:51:45-05:00",
     "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_3.mp4",
     "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_3.mp4",
     "source":  "chatgpt-video-qc-via-helper",
-    "notes":  "D692 blocked: paste-upload not confirmed in 120s"
+    "notes":  "VERDICT: REJECT REASON: The clip shows a 3D timeline with a green checkmark, yellow location pin, purple question mark, and text reading \"Timeline to Return.\" The prompt required a single white chalk line on a blank dark slate wall, which is absent from the clip."
 }
