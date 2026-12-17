@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s8_4",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a stylized yellow polygon on a wooden surface, a glowing number “16,” and the title “A Torn Boundary.” The prompt required a photorealistic Middle Eastern map on aged, torn paper, but the clip instead presents an abstract graphic without recognizable geographical detail.",
+    "reply":  "s8_4 | REJECT | The clip shows a stylized yellow polygon on a wooden surface, a glowing number “16,” and the title “A Torn Boundary.” The prompt required a photorealistic Middle Eastern map on aged, torn paper, but the clip instead presents an abstract graphic without recognizable geographical detail.",
+    "delivered_at":  "2026-12-17T15:04:07-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s8_4.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s8_4.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a stylized yellow polygon on a wooden surface, a glowing number “16,” and the title “A Torn Boundary.” The prompt required a photorealistic Middle Eastern map on aged, torn paper, but the clip instead presents an abstract graphic without recognizable geographical detail."
+}
