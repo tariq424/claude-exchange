@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s2_8",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows an abstract 3D animation on a wooden surface, with a horizontal rod, a circular disc, a glowing number “19,” and the caption “A cart stuck in mud.” The prompt requires a photorealistic wagon wheel partially submerged in mud beside a rural road, but the actual wheel, muddy landscape, and realistic lantern are missing.",
+    "reply":  "s2_8 | REJECT | The clip shows an abstract 3D animation on a wooden surface, with a horizontal rod, a circular disc, a glowing number “19,” and the caption “A cart stuck in mud.” The prompt requires a photorealistic wagon wheel partially submerged in mud beside a rural road, but the actual wheel, muddy landscape, and realistic lantern are missing.",
+    "delivered_at":  "2026-12-17T17:00:21-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_8.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_8.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows an abstract 3D animation on a wooden surface, with a horizontal rod, a circular disc, a glowing number “19,” and the caption “A cart stuck in mud.” The prompt requires a photorealistic wagon wheel partially submerged in mud beside a rural road, but the actual wheel, muddy landscape, and realistic lantern are missing."
+}
