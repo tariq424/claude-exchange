@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261216_200457_s02",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a woman with a metallic strip on her forehead, a man in the background, and modern laboratory equipment with an illuminated screen. The prompt required Eugene Aserinsky observing an analog EEG machine beside his sleeping son in a 1950s laboratory. Both the principal subject and historical setting are missing.",
+    "reply":  "s02 | REJECT | The clip shows a woman with a metallic strip on her forehead, a man in the background, and modern laboratory equipment with an illuminated screen. The prompt required Eugene Aserinsky observing an analog EEG machine beside his sleeping son in a 1950s laboratory. Both the principal subject and historical setting are missing.",
+    "delivered_at":  "2026-12-16T20:32:01-05:00",
+    "clip_path":  "F:\\tmp\\fourpass_trial3\\video_qc\\20261216_200457\\scene_02.mp4",
+    "target_path":  "F:\\tmp\\fourpass_trial3\\video_qc\\20261216_200457\\scene_02.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a woman with a metallic strip on her forehead, a man in the background, and modern laboratory equipment with an illuminated screen. The prompt required Eugene Aserinsky observing an analog EEG machine beside his sleeping son in a 1950s laboratory. Both the principal subject and historical setting are missing."
+}
