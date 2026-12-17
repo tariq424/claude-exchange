@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s9_9",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:41:10-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s9_9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=old%20tree%20dry%20field",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-a-man-standing-in-a-field-9401/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11,
+    "bytes":  3432116,
+    "sha256":  "8957bb406e8d2099fe9f5a2fec4b47401615e1de5654e94388a26aaaccdccbe5",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D669 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-a-man-standing-in-a-field-9401"
+}

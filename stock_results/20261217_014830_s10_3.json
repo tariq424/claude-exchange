@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261217_014830_s10_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-17T02:41:49-05:00",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\assets\\s10_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=geometric%20tile%20pattern",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-trying-on-reptile-print-ankle-boots-4246/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  31.5,
+    "bytes":  9522948,
+    "sha256":  "64bffbe6eff5e932b13255993020e570007cab537a7fcaefadb79c59e34840b5",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D669 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-trying-on-reptile-print-ankle-boots-4246"
+}
