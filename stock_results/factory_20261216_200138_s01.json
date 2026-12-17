@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_200138_s01",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T20:08:47-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s01.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=sleeping%20woman%20bed",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-relaxing-on-her-bed-5442/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  6.6,
+    "bytes":  2062180,
+    "sha256":  "e010989a678355838833bdf3cf474a4c747e243ef082eff295be92cdb02dbe0d",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D614 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-woman-relaxing-on-her-bed-5442"
+}

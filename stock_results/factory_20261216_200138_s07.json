@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_200138_s07",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T20:13:24-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s07.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=man%20sleeping%20bed",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-guy-is-lying-on-a-bed-on-the-ground-in-the-middle-of-a-field-7538/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.8,
+    "bytes":  3212971,
+    "sha256":  "01603befb4ca36dbcc67f2eb2fee0e92ffa9ea55f073a6f34d2b16c5d7f5c2d2",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D614 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-a-guy-is-lying-on-a-bed-on-the-ground-in-the-middle-of-a-field-7538"
+}

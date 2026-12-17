@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261216_200138_s05",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-16T20:12:51-05:00",
+    "target_path":  "F:\\tmp\\fourpass_trial3\\topic_tmp\\koda\\koda_s05.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=sleep%20study%20patient",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-man-can-t-fall-asleep-on-a-bed-in-the-middle-of-a-field-9469/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.1,
+    "bytes":  3311295,
+    "sha256":  "37beb68cb7d2d3e3190651fc12f21b6806f5a8390b434747f4c469ecc29d33a1",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D614 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-a-man-can-t-fall-asleep-on-a-bed-in-the-middle-of-a-field-9469"
+}
