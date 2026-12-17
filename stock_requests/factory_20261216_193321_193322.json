@@ -1,0 +1,123 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261216_193321_193322",
+ "created_at": "2026-12-16T19:33:22",
+ "job_id": "factory_20261216_193321",
+ "requests": [
+  {
+   "request_id": "factory_20261216_193321_s01",
+   "beat": "s01",
+   "kind": "explainer",
+   "query": "polluted River Thames dead animals",
+   "shot": "A low-angle view across the River Thames in London, 1858, on a sweltering summer afternoon: the wide, calm river has turned opaque pale-brown, thick as ink, with dead animals and floating waste drifting on its surface. Heat haze shimmers above the water. Behind, gasworks and tall chimneys smoke agai",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of polluted River Thames dead animals that allows commercial use. If there is none, find a still of polluted River Thames dead animals by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of polluted River Thames dead animals. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s01.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s01.jpg"
+  },
+  {
+   "request_id": "factory_20261216_193321_s02",
+   "beat": "s02",
+   "kind": "explainer",
+   "query": "lime treated curtains gothic window",
+   "shot": "Interior of the Houses of Parliament's Commons committee room, London, 1858, in the suffocating haze of the Great Stink: tall Gothic windows draped with heavy white cloth soaked in chloride of lime, copper buckets and sacks of lime powder on the floorboards, dark wooden MPs' benches receding into sh",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of lime treated curtains gothic window that allows commercial use. If there is none, find a still of lime treated curtains gothic window by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of lime treated curtains gothic window. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s02.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s02.jpg"
+  },
+  {
+   "request_id": "factory_20261216_193321_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "Victorian workers building brick sewer tunnel",
+   "shot": "A grand Victorian engineering scene, London 1859, dusk: a cutaway view of a newly built egg-shaped brick sewer tunnel, three metres high, its curved brick courses lit by warm lantern light, a shallow stream of sewage running along the bottom. Five workers in Victorian caps and waistcoats stand insid",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of Victorian workers building brick sewer tunnel that allows commercial use. If there is none, find a still of Victorian workers building brick sewer tunnel by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of Victorian workers building brick sewer tunnel. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s03.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s03.jpg"
+  },
+  {
+   "request_id": "factory_20261216_193321_s04",
+   "beat": "s04",
+   "kind": "explainer",
+   "query": "Victorian beam engine pumping station interior",
+   "shot": "Interior of the Victorian Crossness Pumping Station engine house in Abbey Wood, London, 1865: a vast cathedral-like hall of painted cast-iron columns decorated with foliage, four great beam engines of polished metal rising through the space, with their beams and rods at work lifting sewage. Dramatic",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of Victorian beam engine pumping station interior that allows commercial use. If there is none, find a still of Victorian beam engine pumping station interior by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of Victorian beam engine pumping station interior. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s04.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s04.jpg"
+  },
+  {
+   "request_id": "factory_20261216_193321_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "Victorian water pump queue buckets",
+   "shot": "A narrow East London court in 1866 at overcast midday, seen from eye level on a 35mm lens: a communal iron water pump stands at the centre, with women in long dark skirts, shawls and bonnets and men in cloth caps, waistcoats and worn coats queueing with tin buckets and wooden pails, some leaning and",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of Victorian water pump queue buckets that allows commercial use. If there is none, find a still of Victorian water pump queue buckets by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of Victorian water pump queue buckets. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s05.mp4",
+   "target_image_path": "F:\\tmp\\fourpass_trial2\\topic_tmp\\koda\\koda_s05.jpg"
+  }
+ ]
+}
