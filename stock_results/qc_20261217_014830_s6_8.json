@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s6_8",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a downward-facing view of patterned cobblestone pavement with pedestrians\u0027 feet passing through the frame. The prompt required a narrow alley between towering ancient stone walls illuminated by a shaft of sunlight, but the walls and alley are entirely missing.",
+    "reply":  "s6_8 | REJECT | The clip shows a downward-facing view of patterned cobblestone pavement with pedestrians\u0027 feet passing through the frame. The prompt required a narrow alley between towering ancient stone walls illuminated by a shaft of sunlight, but the walls and alley are entirely missing.",
+    "delivered_at":  "2026-12-17T15:59:39-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_8.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_8.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a downward-facing view of patterned cobblestone pavement with pedestrians\u0027 feet passing through the frame. The prompt required a narrow alley between towering ancient stone walls illuminated by a shaft of sunlight, but the walls and alley are entirely missing."
+}
