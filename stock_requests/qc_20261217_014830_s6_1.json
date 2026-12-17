@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261217_014830_s6_1",
+ "created_at": "2026-12-17T15:37:40",
+ "job_id": "20261217_014830",
+ "requests": [
+  {
+   "request_id": "qc_20261217_014830_s6_1",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_1.mp4",
+   "clip_kind": "ai",
+   "prompt": "The interior of a large, contemporary church auditorium with rows of padded theatre-style seats arranged in a gentle curve facing a simple wooden stage. Tall, narrow windows along the side walls let in soft, diffused morning light, creating a calm, airy atmosphere. The seats are empty, their dark fabric absorbing light. The camera is at the back of the room, at eye level, using a wide establishing shot to show the scale of the space. No religious symbols, screens, or text are visible. The mood is peaceful and expectant, with dust motes floating in the slanted light.",
+   "narration": "Many of these believers also expect a massive Jewish death toll in the Battle of Armageddon, with only a remnant surviving to accept Jesus. Honestly, that's not just a theological footnote\u2014it makes the alliance a kind of divine hostage situation. For a significant bloc of evangelical Christians, support for Israel is not primarily geopolitical. It",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s6_1.mp4"
+  }
+ ]
+}
