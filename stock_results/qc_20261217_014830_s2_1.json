@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s2_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a stylized wooden tabletop with a yellow lamp, a glowing number “19,” a pamphlet, and a geometric human figure. The prompt requested a photorealistic portrait of a bearded Victorian German man wearing pince-nez glasses at a writing desk, but the main subject is missing.",
+    "reply":  "s2_1 | REJECT | The clip shows a stylized wooden tabletop with a yellow lamp, a glowing number “19,” a pamphlet, and a geometric human figure. The prompt requested a photorealistic portrait of a bearded Victorian German man wearing pince-nez glasses at a writing desk, but the main subject is missing.",
+    "delivered_at":  "2026-12-17T16:49:31-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_1.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s2_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a stylized wooden tabletop with a yellow lamp, a glowing number “19,” a pamphlet, and a geometric human figure. The prompt requested a photorealistic portrait of a bearded Victorian German man wearing pince-nez glasses at a writing desk, but the main subject is missing."
+}
