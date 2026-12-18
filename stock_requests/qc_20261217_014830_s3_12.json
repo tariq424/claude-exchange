@@ -1,7 +1,7 @@
 {
  "schema": "stock-request-batch/1",
  "batch_id": "qc_20261217_014830_s3_12",
- "created_at": "2026-12-18T11:26:49",
+ "created_at": "2026-12-18T13:13:46",
  "job_id": "20261217_014830",
  "requests": [
   {
