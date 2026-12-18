@@ -1,21 +1,21 @@
 {
  "schema": "stock-request-batch/1",
  "batch_id": "qc_20261217_014830_s7_5",
- "created_at": "2026-12-17T16:15:35",
+ "created_at": "2026-12-18T11:31:04",
  "job_id": "20261217_014830",
  "requests": [
   {
    "request_id": "qc_20261217_014830_s7_5",
    "kind": "video_qc",
    "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
-   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4",
+   "clip_path": "F:\\videos_test\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4",
    "clip_kind": "ai",
    "prompt": "A simple ceramic plate holding raw meat and a separate small clay bowl of dark liquid on a stone counter, bright overhead light, stark clean composition, close-up, 16:9, photorealistic, cinematic lighting",
    "narration": "built enormous bodies of legal reasoning on top of revealed text. On the Jewish side, Talmudic casuistry works through hypotheticals and edge cases with obsessive precision. On the Islamic side, fiqh does the same job, deriving rulings from scripture and transmitted practice. The concrete parallels get very specific. Both prohibit pork and blood.",
    "avoid": "",
    "people_named": "",
    "deliver": "the stock-result/1 JSON only (verdict + reason)",
-   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4"
+   "target_path": "F:\\videos_test\\jobs\\20261217_014830\\build\\video_qc\\s7_5.mp4"
   }
  ]
 }
