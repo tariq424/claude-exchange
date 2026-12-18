@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261218_015648_s0_0",
+ "created_at": "2026-12-18T09:25:15",
+ "job_id": "20261218_015648",
+ "requests": [
+  {
+   "request_id": "qc_20261218_015648_s0_0",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s0_0.mp4",
+   "clip_kind": "real",
+   "prompt": "Feral red junglefowl-type chickens foraging on a Bermuda roadside at golden hour, lush tropical vegetation behind them, shallow depth of field, cinematic warm light, low angle.",
+   "narration": "clean up the result. Tens of thousands of feral chickens overrun a tiny island with no predators to stop them. On a twenty-one-square-mile island in the Atlantic, the same species of chicken that fills supermarket shelves is running wild. Gallus domesticus, the ordinary farmyard bird, has gone feral",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s0_0.mp4"
+  }
+ ]
+}
