@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261218_015648_s7_1",
+    "status":  "error",
+    "verdict":  "",
+    "reason":  "ChatGPT shell not seen (signed out or page not loaded)",
+    "reply":  "",
+    "delivered_at":  "2026-12-18T09:18:20-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s7_1.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s7_1.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "D733 blocked: UIA gate, see screenshot F:\\downloads\\d733-chatgpt-window.png"
+}
