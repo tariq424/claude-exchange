@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s0_4",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:30:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s0_4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=feral%20chickens%20flock",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-flock-of-birds-in-the-sky-5742/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.1,
+    "bytes":  3338327,
+    "sha256":  "1a12df317e17a95e85a45b21906849428b9c08da2b19391acbede77a4427a6ab",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D726 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-flock-of-birds-in-the-sky-5742"
+}
