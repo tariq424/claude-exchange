@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s7_4",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:36:45-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s7_4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=golf%20course%20aerial%20ocean",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-calm-waves-in-an-ocean-gulf-4513/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.2,
+    "bytes":  4130435,
+    "sha256":  "31c5c12200b2882c2dcba08321cbc5424ab4723e3a551b4273ad65a0c3376b8c",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D728 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-calm-waves-in-an-ocean-gulf-4513"
+}
