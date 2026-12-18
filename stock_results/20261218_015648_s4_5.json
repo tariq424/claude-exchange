@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s4_5",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:34:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s4_5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=residential%20street%20dawn",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-evening-stroll-on-suburban-street/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  16.7,
+    "bytes":  5218556,
+    "sha256":  "55da1fa3e20bc4c0bf17bec845824fd990b0e7adb14b2bf9ef40b759b2e9181a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D727 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-evening-stroll-on-suburban-street"
+}

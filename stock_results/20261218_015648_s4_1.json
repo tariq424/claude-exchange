@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s4_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:33:25-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s4_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=rooster%20crowing%20fence%20sunrise",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-urban-roosters-on-the-loose/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.2,
+    "bytes":  4514149,
+    "sha256":  "8506887289eeef04434b2ff0f89690feb5292e52aa9842e61fa60278664529cb",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D727 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-urban-roosters-on-the-loose"
+}

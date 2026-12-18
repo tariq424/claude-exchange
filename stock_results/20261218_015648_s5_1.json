@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s5_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:34:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s5_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=water%20droplet%20leaf%20macro",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-pouring-water-into-a-glass-749/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.1,
+    "bytes":  4750150,
+    "sha256":  "a2185be17407b4c467a8bbc4d99defd2fb678a39f25de45fd16050ae43a91888",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D727 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-pouring-water-into-a-glass-749"
+}
