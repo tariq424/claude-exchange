@@ -1,21 +1,21 @@
 {
  "schema": "stock-request-batch/1",
  "batch_id": "qc_20261217_014830_s9_5",
- "created_at": "2026-12-17T16:33:18",
+ "created_at": "2026-12-18T11:32:47",
  "job_id": "20261217_014830",
  "requests": [
   {
    "request_id": "qc_20261217_014830_s9_5",
    "kind": "video_qc",
    "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
-   "clip_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_5.mp4",
+   "clip_path": "F:\\videos_test\\jobs\\20261217_014830\\build\\video_qc\\s9_5.mp4",
    "clip_kind": "real",
    "prompt": "A stone archway frames an ancient, empty courtyard bathed in the low gold light of late afternoon, symmetrical composition, wide shot, 16:9, photorealistic, cinematic lighting",
    "narration": "solvable problem. The state becomes a shelter from a permanent threat, so the threat must remain permanent, or the shelter loses its purpose. Our take: that's a grim real-estate pitch \u2014 'move in, the danger never ends.' The source says this is why the definitional work matters. Who counts as Jewish determines",
    "avoid": "",
    "people_named": "",
    "deliver": "the stock-result/1 JSON only (verdict + reason)",
-   "target_path": "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s9_5.mp4"
+   "target_path": "F:\\videos_test\\jobs\\20261217_014830\\build\\video_qc\\s9_5.mp4"
   }
  ]
 }
