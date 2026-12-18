@@ -1,0 +1,21 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261218_015648_s7_4",
+ "created_at": "2026-12-18T09:18:30",
+ "job_id": "20261218_015648",
+ "requests": [
+  {
+   "request_id": "qc_20261218_015648_s7_4",
+   "kind": "video_qc",
+   "ask": "VIDEO CHECK. Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s7_4.mp4",
+   "clip_kind": "ai",
+   "prompt": "Aerial view of a vivid green golf course on a small Bermudian island, the fairways and greens contrast with the deep turquoise ocean, dense white rooftops of houses are visible inland among tropical vegetation, noon sunlight casts short shadows and makes the colors pop, shot from a high drone perspective looking straight down, 16:9, photorealistic, cinematic lighting.",
+   "narration": "dense crystal formations. The islands hide this beneath a golf-course surface. So the feral chicken flock is not the first accidental feature of the terrain. But where the caves feel curated, the feral chicken problem is a mess. Bermuda never planned to host a huge self-sustaining population of jungle fowl. The population stems from an accidental release, not a deliberate introduction. No predators, no",
+   "avoid": "",
+   "people_named": "",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261218_015648\\build\\video_qc\\s7_4.mp4"
+  }
+ ]
+}
