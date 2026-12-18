@@ -1,0 +1,53 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261218_015648_062137_7",
+ "created_at": "2026-12-18T06:21:38",
+ "job_id": "20261218_015648",
+ "requests": [
+  {
+   "request_id": "20261218_015648_s0_0_gen",
+   "beat": "s0_0",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A feral red rooster standing on a weathered Bermuda stone wall",
+   "shot": "A feral red rooster standing on a weathered Bermuda stone wall at golden hour, dense tropical vegetation behind, low angle looking up, warm rim light",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A feral red rooster standing on a weathered Bermuda stone wall at golden hour, dense tropical vegetation behind, low angle looking up, warm rim light. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261218_015648\\assets\\s0_0_kodagen.jpg"
+  },
+  {
+   "request_id": "20261218_015648_s1_7_gen",
+   "beat": "s1_7",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A wide shot of quiet limestone coastline with low scrub",
+   "shot": "A wide shot of quiet limestone coastline with low scrub, no large animals visible, a few chickens foraging on a grassy verge, bright midday sun, aerial view looking down",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A wide shot of quiet limestone coastline with low scrub, no large animals visible, a few chickens foraging on a grassy verge, bright midday sun, aerial view looking down. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261218_015648\\assets\\s1_7_kodagen.jpg"
+  },
+  {
+   "request_id": "20261218_015648_s2_5_gen",
+   "beat": "s2_5",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A dense flock of mixed roosters and hens moving through",
+   "shot": "A dense flock of mixed roosters and hens moving through a shaded understory, dappled forest light, wide establishing shot",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A dense flock of mixed roosters and hens moving through a shaded understory, dappled forest light, wide establishing shot. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261218_015648\\assets\\s2_5_kodagen.jpg"
+  }
+ ]
+}
