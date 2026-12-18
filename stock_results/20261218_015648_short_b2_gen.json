@@ -1,0 +1,19 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_short_b2_gen",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-18T06:40:10-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\short_b2_kodagen.jpg",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "D730 image-gen request: no downloadable free still found at all for: collapsed chicken coop storm wet grass hens"
+}
