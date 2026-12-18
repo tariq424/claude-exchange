@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_short_b2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:28:50-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\short_b2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=destroyed%20chicken%20coop",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-chicken-running-1909/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  7.5,
+    "bytes":  2373780,
+    "sha256":  "f64d0b5ad9752af14c98a4b70dd2556aa32200ab65dcddc282c65355d86e6abe",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D725 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-chicken-running-1909"
+}

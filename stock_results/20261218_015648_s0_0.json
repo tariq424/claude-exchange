@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261218_015648_s0_0",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-18T06:29:45-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261218_015648\\assets\\s0_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=red%20rooster%20wall",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-decorated-wall-5670/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.6,
+    "bytes":  4299111,
+    "sha256":  "266d5f11dc552ce0f3190c822ff5667a3aab713e25b77a7d2f5510835fe223f8",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D725 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-decorated-wall-5670"
+}
