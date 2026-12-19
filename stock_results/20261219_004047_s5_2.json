@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s5_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:17:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s5_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=donkey",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-dog-walking-on-the-grass-4877/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  6,
+    "bytes":  1933882,
+    "sha256":  "468a03a78464787956fd8d468a205c3ea98f959ed8305b26cf683eedb786c9b0",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D750 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-dog-walking-on-the-grass-4877"
+}
