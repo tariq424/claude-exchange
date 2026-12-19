@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261219_131139_s0_0_yahoo_shadow",
+ "created_at": "2026-12-19T14:10:44",
+ "job_id": "20261219_131139",
+ "requests": [
+  {
+   "request_id": "qc_20261219_131139_s0_0_yahoo_shadow",
+   "kind": "video_qc",
+   "account": "yahoo_shadow",
+   "ask": "VIDEO CHECK (account=yahoo_shadow). Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT, Thomas Massie, Anthony Fauci, Donald Trump, Pete Hegseth, Hegseth, Massie, Fauci, Trump included (an AI likeness of a named person is not allowed); a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261219_131139\\build\\video_qc\\s0_0_stage.mp4",
+   "clip_kind": "ai",
+   "prompt": "A vast, dimly lit U.S. House of Representatives chamber seen from the rear gallery. Rows of empty wooden desks with green leather chairs stretch toward a distant dais. High on the front wall, a single glowing red vote indicator panel is lit, while the rest of the electronic tally board is dark. Dust motes drift through shafts of pale window light from tall arched windows. The chamber is quiet and empty, evoking a lone vote cast in an otherwise vacant room. , , . Keep strict demands: no on-screen text, no diagrams/infographics. AI-made: ANY recognisable real person is REJECT.",
+   "narration": "no on sanctions for Iran and North Korea, and no on a resolution denouncing antisemitism. That is not a list of fringe positions from different representatives. It is the voting record of a single sitting member of Congress. The person talking is Thomas Massie, a Republican from Kentucky who arrived",
+   "avoid": "",
+   "people_named": "Thomas Massie, Anthony Fauci, Donald Trump, Pete Hegseth, Hegseth, Massie, Fauci, Trump",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261219_131139\\build\\video_qc\\s0_0_stage.mp4"
+  }
+ ]
+}
