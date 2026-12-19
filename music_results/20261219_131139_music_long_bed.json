@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261219_131139_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-19T13:24:45-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162207,
+    "sha256":  "ef548d135a8a9235cc07209c88897cd3145d535b776ffd4548a3e36c2971ffec",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anguish.mp3 Title: Anguish by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Anguish Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: somber reflective ambient underscore, soft piano and pads, slow, loopable, choir pads and deep drums, quiet background under narrator, steady no sudden loud peaks (Long bed). Claude decides include/exclude."
+}
