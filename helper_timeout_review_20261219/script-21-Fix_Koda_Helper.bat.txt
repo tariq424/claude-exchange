@@ -1,0 +1,52 @@
+﻿@echo off
+title Fix Koda Helper - restart PC Helper + Doc Sync
+setlocal
+
+REM --- self-elevate if not running as admin ---
+net session >nul 2>&1
+if %errorlevel% neq 0 (
+  echo Requesting administrator rights...
+  powershell -NoProfile -Command "Start-Process -FilePath '%~f0' -Verb RunAs"
+  exit /b
+)
+
+echo ============================================================
+echo  FIX KODA HELPER - one-shot restart
+echo  Restarts: Scheduled Task "PC Helper" + Doc Sync
+echo ============================================================
+echo.
+
+echo [1/5] Stopping the PC Helper task...
+schtasks /End /TN "PC Helper" >nul 2>&1
+timeout /t 2 /nobreak >nul
+
+echo [2/5] Killing stuck helper / doc-sync processes (targeted only)...
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'pc-jobs|doc-sync|pc-helper' -and $_.ProcessId -ne $PID } | ForEach-Object { Write-Host ('  killing PID ' + $_.ProcessId + ' ' + $_.Name); Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }"
+timeout /t 2 /nobreak >nul
+
+echo [3/5] Starting the PC Helper task...
+schtasks /Run /TN "PC Helper"
+if %errorlevel% neq 0 echo   WARNING: could not start task "PC Helper" - tell Koda.
+
+echo [4/5] Starting Doc Sync from its Startup launcher...
+set "LAUNCHER=%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\PC Helper Doc Sync.cmd"
+if exist "%LAUNCHER%" (
+  start "PC Helper Doc Sync" /min "%LAUNCHER%"
+  echo   Doc Sync launcher started.
+) else (
+  echo   WARNING: launcher not found - tell Koda.
+  echo   Expected: %LAUNCHER%
+)
+
+echo [5/5] Verifying (waiting 15 sec)...
+timeout /t 15 /nobreak >nul
+schtasks /Query /TN "PC Helper" /FO LIST | findstr /I "Status"
+powershell -NoProfile -Command "$p = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'doc-sync' }; if ($p) { Write-Host '  Doc Sync: RUNNING' } else { Write-Host '  Doc Sync: NOT SEEN - tell Koda' }"
+echo.
+echo ============================================================
+echo  Done. A fresh heartbeat should reach Git within ~10 min.
+echo  Tell Koda "helper restarted" - Koda verifies the heartbeat
+echo  and the D148 result from Git.
+echo ============================================================
+echo.
+pause

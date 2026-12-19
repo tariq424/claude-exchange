@@ -1,0 +1,2 @@
+﻿@echo off
+start /min powershell -ExecutionPolicy Bypass -WindowStyle Hidden -File "F:\scripts\meta-ai-jobs\Launch_DocLoop.ps1"

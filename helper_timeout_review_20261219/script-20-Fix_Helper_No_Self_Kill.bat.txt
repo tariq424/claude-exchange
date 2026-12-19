@@ -1,0 +1,50 @@
+﻿@echo off
+title Fix Helper - Exclude Self PID - Will NOT Close
+echo Fixing helper to NOT kill itself - excludes $PID
+echo.
+
+echo [1] Checking helper file...
+if exist "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" (
+  echo Found helper
+) else (
+  echo Helper not found at F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1
+  goto END
+)
+
+echo [2] Patching helper - adding $myPid exclusion...
+powershell -ExecutionPolicy Bypass -Command "
+$path='F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1'
+$content=Get-Content $path -Raw
+if($content -like '*`$myPid*'){
+  Write-Host 'Already patched - contains myPid exclusion'
+} else {
+  # Add at top after param: $myPid = $PID and filter
+  $patched = $content -replace 'Get-Process powershell,cmd,node,conhost', 'Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Where-Object { $_.Id -ne $PID -and $_.Id -ne $myPid } | ForEach-Object { Get-Process -Id $_.Id -ErrorAction SilentlyContinue } | Where-Object { $_ } | ForEach-Object { $_ } ; $procs = Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Where-Object { $_.Id -ne $PID }'
+  # Simpler: just prepend exclusion variable and replace kill line
+  $header = \"\$myPid = `$PID`n\$parentPid = (Get-CimInstance Win32_Process -Filter \\\"ProcessId=`$PID\\\" -ErrorAction SilentlyContinue).ParentProcessId`n\"
+  $content2 = $content -replace 'Get-Process powershell,cmd,node,conhost', \"Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Where-Object { `$_.Id -ne `$PID -and `$_.Id -ne `$myPid -and `$_.Id -ne `$parentPid }\"
+  $content2 = $header + $content2
+  Set-Content -Path $path -Value $content2 -Encoding utf8
+  Write-Host 'Patched helper to exclude $PID and parent PID - will NOT kill itself anymore'
+}
+"
+
+echo [3] Also patch doc-sync...
+if exist "F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY.ps1" (
+  echo Found doc-sync - patching similarly...
+  powershell -ExecutionPolicy Bypass -Command "
+  $path='F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY.ps1'
+  $c=Get-Content $path -Raw
+  if($c -notlike '*myPid*'){
+    \$header=\"`\$myPid = `$PID`n\"
+    $c2=$c -replace 'Get-Process powershell,cmd,node,conhost', \"Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Where-Object { `$_.Id -ne `$PID }\"
+    Set-Content -Path $path -Value ($header+$c2) -Encoding utf8
+    Write-Host 'Patched doc-sync'
+  }
+  "
+)
+
+echo.
+echo Done - helpers will no longer kill themselves
+:END
+pause

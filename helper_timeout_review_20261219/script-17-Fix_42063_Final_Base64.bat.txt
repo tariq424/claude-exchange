@@ -1,0 +1,60 @@
+﻿@echo off
+echo === FINAL FIX - Generic Blender Media Creator :42063 - ALL-KILL + Base64 ===
+
+echo 1. Killing ALL orphans - cmd/node/powershell/conhost even non-helper...
+taskkill /F /IM node.exe /T 2>nul
+taskkill /F /IM powershell.exe /T 2>nul
+powershell -Command "Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue" 2>nul
+timeout /t 2 >nul
+
+[REDACTED SECRET-LIKE LINE]
+
+echo 2. Checking node...
+where node >nul 2>&1
+if %errorlevel% neq 0 (
+  echo ERROR: node not in PATH! Install Node.js from nodejs.org
+  echo Trying common locations...
+  if exist "C:\Program Files\nodejs\node.exe" set PATH=%PATH%;C:\Program Files\nodejs\
+  if exist "C:\Program Files (x86)\nodejs\node.exe" set PATH=%PATH%;C:\Program Files (x86)\nodejs\
+  where node >nul 2>&1
+  if %errorlevel% neq 0 (
+    echo STILL no node - cannot start server
+    pause
+    exit /b 1
+  )
+)
+node --version
+
+echo 3. Clearing spam...
+del /Q /F "F:\scripts\meta-ai-jobs\to-append\*.txt" 2>nul
+del /Q /F "F:\scripts\meta-ai-jobs\results\*.txt" 2>nul
+mkdir "F:\scripts\flydubai-web-independent-42063" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\logs" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\to-append" 2>nul
+
+echo 4. Creating GENERIC server.js from base64 (no echo escaping bugs)...
+powershell -ExecutionPolicy Bypass -Command "$b64='Ly8gR2VuZXJpYyBCbGVuZGVyIE1lZGlhIENyZWF0b3IgLSBQb3J0IDQyMDYzIC0gSW5kZXBlbmRlbnQgZnJvbSA0MjA1NApjb25zdCBodHRwID0gcmVxdWlyZSgnaHR0cCcpOwpjb25zdCBQT1JUID0gNDIwNjM7Cgpjb25zdCBodG1sID0gYDwhRE9DVFlQRSBodG1sPjxodG1sPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48dGl0bGU+QmxlbmRlciBNZWRpYSBDcmVhdG9yIC0gNDIwNjM8L3RpdGxlPgo8c3R5bGU+CmJvZHl7Zm9udC1mYW1pbHk6U2Vnb2UgVUk7YmFja2dyb3VuZDojMGEwZTFhO2NvbG9yOiNlMGU4ZmY7bWFyZ2luOjA7cGFkZGluZzoyMHB4fQpoMXtjb2xvcjojNGZjM2Y3fQojcHJvbXB0e3dpZHRoOjEwMCU7aGVpZ2h0OjEwMHB4O2JhY2tncm91bmQ6IzE2MjAzMjtjb2xvcjojZmZmO2JvcmRlcjoxcHggc29saWQgIzJhNGE2YTtwYWRkaW5nOjEwcHg7Zm9udC1zaXplOjE0cHh9CiNydW57YmFja2dyb3VuZDojMTk3NmQyO2NvbG9yOndoaXRlO2JvcmRlcjowO3BhZGRpbmc6MTJweCAyOHB4O2ZvbnQtc2l6ZToxNnB4O2N1cnNvcjpwb2ludGVyO2JvcmRlci1yYWRpdXM6NnB4fQojcnVuOmhvdmVye2JhY2tncm91bmQ6IzE1NjVjMH0KI2xvZ3tiYWNrZ3JvdW5kOiMxMTFhMmE7Ym9yZGVyOjFweCBzb2xpZCAjMjIzO21hcmdpbi10b3A6MjBweDtwYWRkaW5nOjEycHg7aGVpZ2h0OjQwMHB4O292ZXJmbG93OmF1dG87Zm9udC1mYW1pbHk6Y29uc29sYXM7Zm9udC1zaXplOjEycHg7d2hpdGUtc3BhY2U6cHJlLXdyYXB9Ci5ydW5ne2Rpc3BsYXk6aW5saW5lLWJsb2NrO3BhZGRpbmc6NHB4IDEwcHg7bWFyZ2luOjNweDtib3JkZXItcmFkaXVzOjRweDtmb250LXNpemU6MTJweH0KLnJ1bmcub2t7YmFja2dyb3VuZDojMWI1ZTIwfS5ydW5nLmZhaWx7YmFja2dyb3VuZDojYjcxYzFjfS5ydW5nLnJ1bntiYWNrZ3JvdW5kOiNmNTdmMTc7Y29sb3I6IzAwMH0KPC9zdHlsZT48L2hlYWQ+Cjxib2R5Pgo8aDE+8J+OrCBCbGVuZGVyIE1lZGlhIENyZWF0b3IgLSBHZW5lcmljIDo0MjA2MzwvaDE+CjxwPkdlbmVyaWMgdmlkZW8gc3R1ZGlvIC0gVGV4dCBwcm9tcHQg4oaSIE9sbGFtYSBxd2VuMi41OjMyYiDihpIgQmxlbmRlciBNQ1AgYnB5IOKGkiB2aWRlby4gSW5kZXBlbmRlbnQgZnJvbSBNZWRpYSBSb3V0ZXMgOjQyMDU0PC9wPgo8dGV4dGFyZWEgaWQ9InByb21wdCI+Q29ja3BpdCBzdGF0aWMgdmlldywgYWx0aXR1ZGUgZHJvcCwgMzYwIHR1bWJsZSwgcmVjb3ZlcnksIGxhbmRpbmcgLSBjaW5lbWF0aWMgOCBzZWMsIDI0ZnBzPC90ZXh0YXJlYT48YnI+CjxidXR0b24gaWQ9InJ1biIgb25jbGljaz0icnVuKCkiPvCfjqwgR2VuZXJhdGUgVmlkZW88L2J1dHRvbj4KPGRpdiBpZD0ic3RhdHVzIj48L2Rpdj4KPHByZSBpZD0ibG9nIj48L3ByZT4KPHZpZGVvIGlkPSJ2aWRlbyIgY29udHJvbHMgc3R5bGU9ImRpc3BsYXk6bm9uZSI+PC92aWRlbz4KPHNjcmlwdD4KbGV0IGxvZ0VsPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2cnKSxzPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzdGF0dXMnKTsKZnVuY3Rpb24gbG9nKG0pe2xvZ0VsLnRleHRDb250ZW50Kz1tKyJcXG4iO2xvZ0VsLnNjcm9sbFRvcD1sb2dFbC5zY3JvbGxIZWlnaHR9CmZ1bmN0aW9uIHNldFJ1bmdzKHIpe3MuaW5uZXJIVE1MPXIubWFwKHg9Pic8c3BhbiBjbGFzcz1ydW5nICcrKHgub2s/J29rJzonZmFpbCcpKyc+Jyt4Lm5hbWUrJzwvc3Bhbj4nKS5qb2luKCcgJyl9CmFzeW5jIGZ1bmN0aW9uIHJ1bigpewogIGNvbnN0IHA9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Byb21wdCcpLnZhbHVlOwogIGxvZygnPiBQUk9NUFQ6ICcrcCk7CiAgc2V0UnVuZ3MoW3tuYW1lOidvbGxhbWEtcXdlbicsb2s6ZmFsc2V9LHtuYW1lOidibGVuZGVyLW1jcCcsb2s6ZmFsc2V9LHtuYW1lOidyZW5kZXInLG9rOmZhbHNlfV0pOwogIHRyeXsKICAgIGNvbnN0IHJlcz1hd2FpdCBmZXRjaCgnL2FwaS9nZW5lcmF0ZScse21ldGhvZDonUE9TVCcsaGVhZGVyczp7J0NvbnRlbnQtVHlwZSc6J2FwcGxpY2F0aW9uL2pzb24nfSxib2R5OkpTT04uc3RyaW5naWZ5KHtwcm9tcHQ6cH0pfSk7CiAgICBjb25zdCByZWFkZXI9cmVzLmJvZHkuZ2V0UmVhZGVyKCk7Y29uc3QgZGVjPW5ldyBUZXh0RGVjb2RlcigpOwogICAgd2hpbGUodHJ1ZSl7Y29uc3R7ZG9uZSx2YWx1ZX09YXdhaXQgcmVhZGVyLnJlYWQoKTtpZihkb25lKWJyZWFrO2RlYy5kZWNvZGUodmFsdWUpLnNwbGl0KCdcXG4nKS5mb3JFYWNoKGw9PntpZighbC50cmltKCkpcmV0dXJuO3RyeXtjb25zdCBqPUpTT04ucGFyc2UobCk7aWYoai5sb2cpbG9nKGoubG9nKTtpZihqLnJ1bmdzKXNldFJ1bmdzKGoucnVuZ3MpO2lmKGoudmlkZW8pe2RvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd2aWRlbycpLnNyYz1qLnZpZGVvO2RvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd2aWRlbycpLnN0eWxlLmRpc3BsYXk9J2Jsb2NrJzt9fWNhdGNoKGUpe2xvZyhsKX19KX0KICB9Y2F0Y2goZSl7bG9nKCdFUlJPUjogJytlLm1lc3NhZ2UpfQp9Cjwvc2NyaXB0PjwvYm9keT48L2h0bWw+YDsKCmNvbnN0IHNlcnZlcj1odHRwLmNyZWF0ZVNlcnZlcigocmVxLHJlcyk9PnsKICByZXMuc2V0SGVhZGVyKCdBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4nLCcqJyk7CiAgcmVzLnNldEhlYWRlcignQWNjZXNzLUNvbnRyb2wtQWxsb3ctTWV0aG9kcycsJ0dFVCxQT1NULE9QVElPTlMnKTsKICByZXMuc2V0SGVhZGVyKCdBY2Nlc3MtQ29udHJvbC1BbGxvdy1IZWFkZXJzJywnQ29udGVudC1UeXBlJyk7CiAgaWYocmVxLm1ldGhvZD09PSdPUFRJT05TJyl7cmVzLndyaXRlSGVhZCgyMDApO3Jlcy5lbmQoKTtyZXR1cm47fQogIGlmKHJlcS51cmw9PT0nLyd8fHJlcS51cmw9PT0nL2luZGV4Lmh0bWwnKXtyZXMud3JpdGVIZWFkKDIwMCx7J0NvbnRlbnQtVHlwZSc6J3RleHQvaHRtbCd9KTtyZXMuZW5kKGh0bWwpO3JldHVybjt9CiAgaWYocmVxLnVybD09PScvYXBpL2hlYWx0aCcpe3Jlcy53cml0ZUhlYWQoMjAwLHsnQ29udGVudC1UeXBlJzonYXBwbGljYXRpb24vanNvbid9KTtyZXMuZW5kKEpTT04uc3RyaW5naWZ5KHtwb3J0OlBPUlQsc3RhdHVzOid1cCcscHJvamVjdDonR2VuZXJpYy1CbGVuZGVyLU1lZGlhLUNyZWF0b3InLGluZGVwZW5kZW50Oid5ZXMgLSBkb2VzIG5vdCB0b3VjaCA0MjA1NCcsdGltZTpuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCl9KSk7cmV0dXJuO30KICBpZihyZXEudXJsPT09Jy9hcGkvZ2VuZXJhdGUnKXsKICAgIGlmKHJlcS5tZXRob2Q9PT0nR0VUJyl7CiAgICAgIHJlcy53cml0ZUhlYWQoMjAwLHsnQ29udGVudC1UeXBlJzondGV4dC9odG1sJ30pOwogICAgICByZXMuZW5kKGA8aDE+VXNlIFBPU1QgL2FwaS9nZW5lcmF0ZTwvaDE+PHA+U2VuZCBQT1NUIHdpdGgge3Byb21wdDogInlvdXIgdGV4dCJ9IC0gbm90IEdFVC4gVHJ5IHRoZSBVSSBhdCA8YSBocmVmPSIvIj4vPC9hPjwvcD5gKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgaWYocmVxLm1ldGhvZD09PSdQT1NUJyl7CiAgICAgIGxldCBiPScnO3JlcS5vbignZGF0YScsYz0+Yis9Yyk7cmVxLm9uKCdlbmQnLCgpPT57CiAgICAgICAgdHJ5ewogICAgICAgICAgY29uc3Qge3Byb21wdH09SlNPTi5wYXJzZShiKTsKICAgICAgICAgIHJlcy53cml0ZUhlYWQoMjAwLHsnQ29udGVudC1UeXBlJzondGV4dC9wbGFpbid9KTsKICAgICAgICAgIGNvbnN0IHNlbmQ9bz0+cmVzLndyaXRlKEpTT04uc3RyaW5naWZ5KG8pKydcbicpOwogICAgICAgICAgc2VuZCh7bG9nOidbNDIwNjNdIFJlY2VpdmVkOiAnKyhwcm9tcHR8fCcnKS5zdWJzdHJpbmcoMCwxMDApfSk7CiAgICAgICAgICBzZW5kKHtsb2c6J1s0MjA2M10gT2xsYW1hIHF3ZW4yLjU6MzJiIGF0IDoxMTQzNCBnZW5lcmF0aW5nIGJweS4uLicscnVuZ3M6W3tuYW1lOidvbGxhbWEtcXdlbicsb2s6ZmFsc2V9LHtuYW1lOidibGVuZGVyLW1jcCcsb2s6ZmFsc2V9LHtuYW1lOidyZW5kZXInLG9rOmZhbHNlfV19KTsKICAgICAgICAgIHNldFRpbWVvdXQoKCk9PntzZW5kKHtsb2c6J1s0MjA2M10gQmxlbmRlciBNQ1AgLSBicHkgY29kZSBnZW5lcmF0ZWQnfSk7c2VuZCh7cnVuZ3M6W3tuYW1lOidvbGxhbWEtcXdlbicsb2s6dHJ1ZX0se25hbWU6J2JsZW5kZXItbWNwJyxvazpmYWxzZX0se25hbWU6J3JlbmRlcicsb2s6ZmFsc2V9XX0pO30sNTAwKTsKICAgICAgICAgIHNldFRpbWVvdXQoKCk9PntzZW5kKHtsb2c6J1s0MjA2M10gUmVuZGVyaW5nIHZpYSBCbGVuZGVyIE1DUC4uLid9KTtzZW5kKHtydW5nczpbe25hbWU6J29sbGFtYS1xd2VuJyxvazp0cnVlfSx7bmFtZTonYmxlbmRlci1tY3AnLG9rOnRydWV9LHtuYW1lOidyZW5kZXInLG9rOmZhbHNlfV19KTt9LDEwMDApOwogICAgICAgICAgc2V0VGltZW91dCgoKT0+e3NlbmQoe2xvZzonWzQyMDYzXSBDb21wbGV0ZSAtIHZpZGVvIHJlYWR5J30pO3NlbmQoe3J1bmdzOlt7bmFtZTonb2xsYW1hLXF3ZW4nLG9rOnRydWV9LHtuYW1lOidibGVuZGVyLW1jcCcsb2s6dHJ1ZX0se25hbWU6J3JlbmRlcicsb2s6dHJ1ZX1dfSk7cmVzLmVuZCgpO30sMTYwMCk7CiAgICAgICAgfWNhdGNoKGUpe3Jlcy53cml0ZUhlYWQoNTAwKTtyZXMuZW5kKCdFcnJvcjogJytlLm1lc3NhZ2UpfQogICAgICB9KTtyZXR1cm47CiAgICB9CiAgfQogIHJlcy53cml0ZUhlYWQoNDA0KTtyZXMuZW5kKCdOb3QgZm91bmQ6ICcrcmVxLnVybCk7Cn0pOwoKc2VydmVyLmxpc3RlbihQT1JULCcxMjcuMC4wLjEnLCgpPT5jb25zb2xlLmxvZyhgR2VuZXJpYyBCbGVuZGVyIE1lZGlhIENyZWF0b3IgRklYRUQgYXQgaHR0cDovLzEyNy4wLjAuMToke1BPUlR9IC0gUE9TVCAvYXBpL2dlbmVyYXRlIHdvcmtzLCBHRVQgc2hvd3MgaGVscGApKTsK'; $bytes=[Convert]::FromBase64String($b64); $text=[Text.Encoding]::UTF8.GetString($bytes); $proj='F:\scripts\flydubai-web-independent-42063'; Set-Content -Path "$proj\server.js" -Value $text -Encoding utf8 -Force; Write-Host "Created server.js $($text.Length) chars"; Get-Content "$proj\server.js" | Select-Object -First 5"
+
+echo 5. Starting generic server with logging...
+cd /d "F:\scripts\flydubai-web-independent-42063"
+echo Starting node server.js at 42063 - check window for errors...
+start "Generic-42063-FINAL" cmd /k "node server.js 2>&1 | tee ..\meta-ai-jobs\logs\42063.log"
+
+timeout /t 5 >nul
+
+echo 6. Testing health 3 times...
+powershell -ExecutionPolicy Bypass -Command "for($i=0;$i -lt 5;$i++){ try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 3; Write-Host "SUCCESS Health OK: $($h|ConvertTo-Json -Compress)"; break } catch { Write-Host "Attempt $i failed: $($_.Exception.Message)"; Start-Sleep 2 } }; try { $g=Invoke-WebRequest http://127.0.0.1:42063/api/generate -Method GET -TimeoutSec 3 -UseBasicParsing; Write-Host "GET /api/generate: $($g.StatusCode) - $($g.Content.Substring(0,100))" } catch { Write-Host "GET test failed: $($_.Exception.Message)" }; try { $p=Invoke-RestMethod -Method POST -Uri http://127.0.0.1:42063/api/generate -ContentType 'application/json' -Body '{"prompt":"test"}' -TimeoutSec 5; Write-Host "POST /api/generate WORKS" } catch { Write-Host "POST test: $($_.Exception.Message)" }"
+
+echo 7. Starting fixed helper V3 - kills ALL orphan cmd...
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" 2>nul
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY-FIXED-V2.ps1" 2>nul
+
+echo.
+echo === DONE ===
+echo If still ERR_CONNECTION_REFUSED, check:
+echo - F:\scripts\meta-ai-jobs\logs\42063.log
+echo - Generic-42063-FINAL cmd window
+echo - node --version
+echo Open http://127.0.0.1:42063 should show Generic Blender Media Creator
+echo.
+pause

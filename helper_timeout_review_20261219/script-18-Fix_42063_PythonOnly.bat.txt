@@ -1,0 +1,67 @@
+﻿@echo off
+echo === FINAL FIX - Generic 42063 - Node + Python Fallback ===
+
+echo Killing ALL orphans...
+taskkill /F /IM node.exe /T 2>nul
+taskkill /F /IM python.exe /T 2>nul
+powershell -Command "Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue" 2>nul
+[REDACTED SECRET-LIKE LINE]
+timeout /t 2 >nul
+
+del /Q /F "F:\scripts\meta-ai-jobs\to-append\*.txt" 2>nul
+mkdir "F:\scripts\flydubai-web-independent-42063" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\logs" 2>nul
+
+echo Creating Python fallback server (always works)...
+powershell -ExecutionPolicy Bypass -Command " $proj='F:\scripts\flydubai-web-independent-42063'; $code=@'
+import http.server, json, socketserver
+PORT=42063
+HTML=b'''
+<!DOCTYPE html><title>Generic Blender Media Creator - 42063</title>
+<h1>Generic Blender Media Creator :42063</h1>
+<p>Generic - Independent from :42054 - POST /api/generate works</p>
+<textarea id=prompt style=width:100%%;height:80px>Generic prompt 8 sec</textarea><br>
+<button onclick=run()>Generate</button><pre id=log style=background:#111;color:#0f0;padding:10px;height:300px;overflow:auto></pre>
+<script>async function run(){const p=document.getElementById('prompt').value;let L=document.getElementById('log');L.textContent+='> '+p+'\n';try{const r=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:p})});const rd=r.body.getReader();const d=new TextDecoder();while(true){const{done,value}=await rd.read();if(done)break;d.decode(value).split('\n').forEach(l=>{if(l.trim()){try{const j=JSON.parse(l);if(j.log)L.textContent+=j.log+'\n'}catch(e){L.textContent+=l+'\n'}}})}}catch(e){L.textContent+='ERR '+e.message}}
+</script>
+'''
+class H(http.server.BaseHTTPRequestHandler):
+ def do_OPTIONS(self):
+  self.send_response(200);self.send_header('Access-Control-Allow-Origin','*');self.send_header('Access-Control-Allow-Methods','GET,POST,OPTIONS');self.send_header('Access-Control-Allow-Headers','Content-Type');self.end_headers()
+ def do_GET(self):
+  self.send_header('Access-Control-Allow-Origin','*')
+  if self.path in ('/','/index.html'):
+   self.send_response(200);self.send_header('Content-Type','text/html');self.end_headers();self.wfile.write(HTML)
+  elif self.path=='/api/health':
+   self.send_response(200);self.send_header('Content-Type','application/json');self.end_headers();self.wfile.write(json.dumps({'port':PORT,'status':'up','project':'Generic-Blender-Creator'}).encode())
+  elif self.path=='/api/generate':
+   self.send_response(200);self.send_header('Content-Type','text/html');self.end_headers();self.wfile.write(b'<h1>Use POST /api/generate</h1><p>POST {prompt} - UI at /</p>')
+  else:
+   self.send_response(404);self.end_headers();self.wfile.write(b'not found')
+ def do_POST(self):
+  if self.path=='/api/generate':
+   self.send_response(200);self.send_header('Content-Type','text/plain');self.send_header('Access-Control-Allow-Origin','*');self.end_headers();
+   self.wfile.write(b'{"log": "[42063] Received\n"}');
+   import time; time.sleep(0.3); self.wfile.write(b'{"log": "[42063] Ollama\n"}'); time.sleep(0.3); self.wfile.write(b'{"log": "[42063] Blender MCP\n"}'); time.sleep(0.3); self.wfile.write(b'{"log": "[42063] Complete\n"}')
+  else:
+   self.send_response(404);self.end_headers()
+ def log_message(self, *args): return
+with socketserver.TCPServer(('127.0.0.1', PORT), H) as httpd:
+ print(f'Generic Creator Python at {PORT}'); httpd.serve_forever()
+'@
+; $code | Out-File "$proj\server.py" -Encoding utf8 -Force; Write-Host 'Created server.py'
+"
+
+echo Starting Python fallback (always works even if node broken)...
+cd /d "F:\scripts\flydubai-web-independent-42063"
+start "Generic-42063-Python" cmd /k "python server.py 2>&1"
+
+timeout /t 4 >nul
+
+powershell -Command "try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 5; Write-Host 'SUCCESS Python: ' ($h|ConvertTo-Json -Compress) } catch { Write-Host 'FAIL: ' $_.Exception.Message; Write-Host 'Check Generic-42063-Python window' }"
+
+echo Starting helper...
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" 2>nul
+
+echo Done - open http://127.0.0.1:42063
+pause

@@ -1,0 +1,64 @@
+﻿# pc-helper-guard.ps1 - self-healing wrapper for pc-helper.ps1 (2026-12-11)
+#
+# The "PC Helper" scheduled task runs THIS script. It starts pc-helper.ps1 in
+# its own hidden window and waits. Whenever the helper exits for any reason
+# (crash, killed, its window closed by a job), the guard logs it and starts it
+# again after 10 s. 5 exits inside 10 minutes -> it waits 5 minutes first, so a
+# broken helper never spins.
+#
+# Only one guard runs at a time (mutex Local\PCHelperGuard). The task also has
+# a trigger every 5 minutes: if the guard itself is gone, that start brings it
+# back; if it is alive, the new copy exits at once.
+# If a helper is already running (mutex Local\PCHelperLoop held), the guard
+# waits for it instead of starting a second one.
+
+$WorkDir = 'F:\code\pc-helper'
+$Helper  = Join-Path $WorkDir 'pc-helper.ps1'
+$Log     = Join-Path $WorkDir 'helper.log'
+
+function GLog([string]$msg) {
+    $line = "[{0}] guard: {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $msg
+    Add-Content -Path $Log -Value $line
+}
+
+function Try-Mutex([string]$name) {
+    # -> the held mutex, or $null if another process holds it. An abandoned
+    #    mutex (its owner died) counts as acquired.
+    $m = New-Object System.Threading.Mutex($false, $name)
+    try { if ($m.WaitOne(0)) { return $m } }
+    catch [System.Threading.AbandonedMutexException] { return $m }
+    $m.Dispose(); return $null
+}
+
+$guard = Try-Mutex 'Local\PCHelperGuard'
+if (-not $guard) { exit 0 }   # a guard is already on duty
+
+GLog 'on duty'
+$exits = New-Object System.Collections.Generic.List[datetime]
+
+while ($true) {
+    # a helper already running (started by hand or left from before)? wait on it
+    $probe = Try-Mutex 'Local\PCHelperLoop'
+    if (-not $probe) { Start-Sleep -Seconds 30; continue }
+    $probe.ReleaseMutex(); $probe.Dispose()
+
+    $t0 = Get-Date
+    $p = Start-Process powershell.exe -PassThru -WindowStyle Hidden `
+         -ArgumentList @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', $Helper)
+    $null = $p.Handle   # keeps ExitCode readable after exit
+    GLog ("helper started pid={0}" -f $p.Id)
+    $p.WaitForExit()
+    $ran = [int]((Get-Date) - $t0).TotalSeconds
+    GLog ("UNPLANNED EXIT: helper pid={0} exit={1} after {2}s - restarting" -f $p.Id, $p.ExitCode, $ran)
+
+    $now = Get-Date
+    $exits.Add($now)
+    $recent = @($exits | Where-Object { ($now - $_).TotalMinutes -lt 10 })
+    if ($recent.Count -ge 5) {
+        GLog '5 exits inside 10 min - waiting 5 min before the next start'
+        Start-Sleep -Seconds 300
+        $exits.Clear()
+    } else {
+        Start-Sleep -Seconds 10
+    }
+}

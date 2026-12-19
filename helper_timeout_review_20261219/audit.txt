@@ -1,0 +1,265 @@
+﻿D818 helper timeout review 2026-12-19T18:43:55.3966032-05:00
+
+SCHEDULED TASK PC Helper
+State: Running
+LastRunTime: 12/19/2026 18:39:59
+LastTaskResult: 2147946720
+NextRunTime: 12/19/2026 18:44:58
+NumberOfMissedRuns: 0
+ExecutionTimeLimit: PT0S
+RestartCount: 999
+RestartInterval: PT1M
+MultipleInstances: IgnoreNew
+StartWhenAvailable: True
+AllowStartIfOnBatteries: 
+DontStopIfGoingOnBatteries: 
+DisallowStartIfOnBatteries: False
+StopIfGoingOnBatteries: False
+RunOnlyIfNetworkAvailable: False
+WakeToRun: False
+Enabled: True
+Hidden: False
+Priority: 7
+Action Execute: powershell.exe
+Action Arguments: -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "F:\code\pc-helper\pc-helper-guard.ps1"
+Action WorkingDirectory: 
+Trigger: MSFT_TaskLogonTrigger Enabled=True StartBoundary= EndBoundary= ExecutionTimeLimit=
+Trigger: MSFT_TaskTimeTrigger Enabled=True StartBoundary=2026-12-11T19:39:58-05:00 EndBoundary= ExecutionTimeLimit=
+
+STARTUP LAUNCHERS
+Startup folder: C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+Startup file: C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Gemini Doc Sync.cmd modified 2026-11-25T21:09:25.9689002-05:00
+SCRIPT C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Gemini Doc Sync.cmd bytes 142 modified 2026-11-25T21:09:25.9689002-05:00 sha256 6821B4CA274B81E066C688FA4C1A510AB8AEB2CE316D0BEB3E8B6CC7299EC970 copied_as startup-Gemini Doc Sync.cmd.txt
+Startup file: C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Gemini Helper.cmd modified 2026-11-25T21:09:25.9699010-05:00
+SCRIPT C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Gemini Helper.cmd bytes 140 modified 2026-11-25T21:09:25.9699010-05:00 sha256 B13F6CF747BF8DD84E71F7CCD17F31F6CF4025F9F78BC9D2175A09EEB79FC23E copied_as startup-Gemini Helper.cmd.txt
+Startup file: C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\MetaAI DocLoop.cmd modified 2026-11-05T09:31:40.2275537-05:00
+SCRIPT C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\MetaAI DocLoop.cmd bytes 129 modified 2026-11-05T09:31:40.2275537-05:00 sha256 9ACAA8F9AEEE026FDC2D5115EDD84A8BA62CC519313A77B3F36BB9C3D0869FC6 copied_as startup-MetaAI DocLoop.cmd.txt
+Startup file: C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\PC Helper Doc Sync.cmd modified 2026-10-31T18:15:58.2643525-04:00
+SCRIPT C:\Users\Tarri\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\PC Helper Doc Sync.cmd bytes 135 modified 2026-10-31T18:15:58.2643525-04:00 sha256 A4C273FCF71D78922D6CFFCE758B93FA23594626D843D64B5DE1259E8DB44627 copied_as startup-PC Helper Doc Sync.cmd.txt
+
+CANDIDATE SCRIPTS
+Root not found: F:\code\pc-jobs
+SCRIPT F:\code\pc-helper\claude-runner\inbox\start-helper.ps1 bytes 1154 modified 2026-11-25T09:02:25.6844679-05:00 sha256 9785ED222A60C13B5A0708C849531C712ADD74238700CB29849127E57E8B55A3 copied_as script-1-start-helper.ps1.txt
+SCRIPT F:\code\pc-helper\doc-sync.ps1 bytes 5189 modified 2026-10-31T18:34:48.5586622-04:00 sha256 65CB551FB7F4D060E8354CBA18E04CD78EBD4B690DACD60F6A5C00B875283B31 copied_as script-2-doc-sync.ps1.txt
+SCRIPT F:\code\pc-helper\jarvis-start-services.ps1 bytes 3727 modified 2026-12-11T02:14:47.1185265-05:00 sha256 83EAB9CB054E249A6B2866A8FA942C70FF211F44956672761DE3BD64E75EE446 copied_as script-3-jarvis-start-services.ps1.txt
+SCRIPT F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1 bytes 7816 modified 2026-12-11T19:43:49.0169767-05:00 sha256 142E09B98EE97372CC30D2487FFC3BD23284D4076840660D6A700465C8A04DD0 copied_as script-4-pc-helper.ps1.txt
+SCRIPT F:\code\pc-helper\jobs-repo\helper\pc-helper-guard.ps1 bytes 2613 modified 2026-12-11T19:43:49.2001509-05:00 sha256 C2096EC1BC49A16D58C88E8DE88C5E8775F7A3568C322B357F341E10D3A24C22 copied_as script-5-pc-helper-guard.ps1.txt
+SCRIPT F:\code\pc-helper\pc-helper.ps1 bytes 7816 modified 2026-12-11T19:37:51.5264287-05:00 sha256 142E09B98EE97372CC30D2487FFC3BD23284D4076840660D6A700465C8A04DD0 copied_as script-6-pc-helper.ps1.txt
+SCRIPT F:\code\pc-helper\pc-helper-guard.ps1 bytes 2613 modified 2026-12-11T19:37:35.2258055-05:00 sha256 C2096EC1BC49A16D58C88E8DE88C5E8775F7A3568C322B357F341E10D3A24C22 copied_as script-7-pc-helper-guard.ps1.txt
+SCRIPT F:\code\pc-helper\pc-helper-task-backup-20261211.xml bytes 1392 modified 2026-12-11T19:37:23.8280694-05:00 sha256 68CBD7192A59D13B7D87A402F687D4310B5F1A6625428CDD62753343364E92B4 copied_as script-8-pc-helper-task-backup-20261211.xml.txt
+SCRIPT F:\scripts\Check_After_Fix.bat bytes 1460 modified 2026-11-05T09:48:27.9017890-05:00 sha256 0AF8F586F27CAD2410E2D1C167EFF2B74B47A8604358B6E7AB61045446407BAB copied_as script-9-Check_After_Fix.bat.txt
+SCRIPT F:\scripts\Clean_Restart_42063.bat bytes 2146 modified 2026-11-05T12:56:32.9855222-05:00 sha256 598E0ADF5E7ED6C53F50A1860828BBE62D3625B20FF47496A7A8FE6BD3623A88 copied_as script-10-Clean_Restart_42063.bat.txt
+SCRIPT F:\scripts\D136-fixed.ps1 bytes 1872 modified 2026-11-03T22:47:19.7167730-05:00 sha256 D711EC75BA41BF19A811FC79780E82C6B7FAB19A10489FA213581A3CFBFD9A28 copied_as script-11-D136-fixed.ps1.txt
+SCRIPT F:\scripts\D137-fix.ps1 bytes 582 modified 2026-11-03T22:52:14.7760052-05:00 sha256 C6349B5C49837EDD3009477AB0ABD3C4E3B811E90D6F884E69E8BA8E084D89DE copied_as script-12-D137-fix.ps1.txt
+SCRIPT F:\scripts\D138-fix.ps1 bytes 582 modified 2026-11-03T22:53:59.2107763-05:00 sha256 C6349B5C49837EDD3009477AB0ABD3C4E3B811E90D6F884E69E8BA8E084D89DE copied_as script-13-D138-fix.ps1.txt
+SCRIPT F:\scripts\D138-fixed.ps1 bytes 582 modified 2026-11-03T22:52:14.7760052-05:00 sha256 C6349B5C49837EDD3009477AB0ABD3C4E3B811E90D6F884E69E8BA8E084D89DE copied_as script-14-D138-fixed.ps1.txt
+SCRIPT F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1 bytes 3806 modified 2026-11-05T09:41:25.4330186-05:00 sha256 EA2641D365BED149E0F3EAAEBBEB260BC1D497EB5D085DA7F81709369F880D14 copied_as script-15-doc-sync-meta-ai-DOC_ONLY-FIXED.ps1.txt
+SCRIPT F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED-V2.ps1 bytes 5413 modified 2026-11-05T09:50:51.3093159-05:00 sha256 5508512562660E55B99CA428FA9A5A4480D5D587F500AB2CDBDF2E007B0A2705 copied_as script-16-doc-sync-meta-ai-DOC_ONLY-FIXED-V2.ps1.txt
+SCRIPT F:\scripts\Fix_42063_Final_Base64.bat bytes 9942 modified 2026-11-05T14:34:35.9558283-05:00 sha256 6908A246808A24B1A257A06C351EF4E21BBD639CFB42454406A7B3FE42D0F4E3 copied_as script-17-Fix_42063_Final_Base64.bat.txt
+SCRIPT F:\scripts\Fix_42063_PythonOnly.bat bytes 4334 modified 2026-11-05T14:39:53.5938707-05:00 sha256 7B0F2CA04C2ABE267C90612D89B93B61E0607BD75E9D8C6C5E5BFE0DFB9C3D2E copied_as script-18-Fix_42063_PythonOnly.bat.txt
+SCRIPT F:\scripts\Fix_And_Restart.bat bytes 1691 modified 2026-11-05T09:46:08.6065445-05:00 sha256 52665757D6C3F9D2EC4201D7D8F60F0A0DBB711132EB3C192EB55DB75E02DA3B copied_as script-19-Fix_And_Restart.bat.txt
+SCRIPT F:\scripts\Fix_Helper_No_Self_Kill.bat bytes 2485 modified 2026-11-05T14:58:35.9562549-05:00 sha256 775906F0F14CDB467C59E82253A5202044AADD8B8638A151FA2BF338FEDD3E16 copied_as script-20-Fix_Helper_No_Self_Kill.bat.txt
+SCRIPT F:\scripts\Fix_Koda_Helper.bat bytes 2306 modified 2026-11-05T15:58:34.7579680-05:00 sha256 B3BCF835BC8F4873F434DD93A989F00FC1F7E0386B7792354ACE1B30D134297F copied_as script-21-Fix_Koda_Helper.bat.txt
+SCRIPT F:\scripts\Fix_v2_VPN_Safe.bat bytes 2240 modified 2026-11-05T15:19:35.5082364-05:00 sha256 689595AD4686A7B64AC6DCE4A07EE892D2F4482C3999BFE0D2B0A18FA6FE6584 copied_as script-22-Fix_v2_VPN_Safe.bat.txt
+SCRIPT F:\scripts\Fix_V3_AllKill.bat bytes 9185 modified 2026-11-05T12:31:15.2090557-05:00 sha256 B987245BAA89E519B4F8C9F7688301876ABAA16D2512C83BB801870C06FEDD9E copied_as script-23-Fix_V3_AllKill.bat.txt
+SCRIPT F:\scripts\FlyDubai_Web_Independent_Fixed_42063.ps1 bytes 19980 modified 2026-11-04T22:23:18.4931599-05:00 sha256 BB36110CAC56B5EBAD70DBDB9A2075C13CF485F3A98BB9368AC44E67753310B0 copied_as script-24-FlyDubai_Web_Independent_Fixed_42063.ps1.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py bytes 112180 modified 2026-11-04T21:44:50.0540375-05:00 sha256 B8A895E8B5F53777AB174C8EC6FAEC328FD56A278B7CE78CEE2FDF27727A9BB7 copied_as script-25-_asyncio.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_core\_asyncio_selector_thread.py bytes 5626 modified 2026-11-04T21:44:50.0595894-05:00 sha256 D8F77114CDDCB34D8AA7A052A696EF9914FBABB6ACADE4D6E45801C44B1F941A copied_as script-26-_asyncio_selector_thread.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_core\_synchronization.py bytes 21656 modified 2026-11-04T21:44:50.1255436-05:00 sha256 814B478ED64C7FF4C13F23767E5F3B3977E676B31F6B1F0AE31AB36B06C9FB4E copied_as script-27-_synchronization.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\certifi\__main__.py bytes 243 modified 2026-11-04T21:44:32.6821502-05:00 sha256 C410688FDD394D45812D118034E71FEE88BA7BEDDD30FE1C1281BD3B232CD758 copied_as script-28-__main__.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\charset_normalizer\__main__.py bytes 115 modified 2026-11-04T21:44:31.3499250-05:00 sha256 DAC8FF052E87D2C536E42D5B32ACFD0D5C1AEA438AF657214846D253EFE2BBB3 copied_as script-29-__main__.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\charset_normalizer\cli\__main__.py bytes 12312 modified 2026-11-04T21:44:31.9210372-05:00 sha256 1A29E6B4A0D8D75B16F4FE7DDA781CFE0F8C159E76008481655348F693551887 copied_as script-30-__main__.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\dotenv\__main__.py bytes 129 modified 2026-11-04T21:44:25.1491428-05:00 sha256 3744612C6EE71C8AAD9491F0C1EA48A3ECDB24F371F6C7B0082446639DBC87FE copied_as script-31-__main__.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\dotenv\main.py bytes 15179 modified 2026-11-04T21:44:25.1975047-05:00 sha256 697EB33EEE75D78B73DB61EAF96BF9A6547548C1811C93501B67E056E5470DEA copied_as script-32-main.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\__main__.py bytes 30 modified 2026-11-04T21:45:03.6813679-05:00 sha256 6D8B7D7846A845059D7A3107143F11131F63C5511D669B44085B15EC5E3D2279 copied_as script-33-__main__.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\debughelpers.py bytes 6080 modified 2026-11-04T21:45:04.0695282-05:00 sha256 3C6203852B56FDE7D18E969ADF31C8A68FA1B52B49391E35229DCE2563D8070A copied_as script-34-debughelpers.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\helpers.py bytes 23517 modified 2026-11-04T21:45:04.0725278-05:00 sha256 AC96607BBFC9DBCF09D5442FE7E90D7F8A046B0DF7D8F3FC3535B44112016D71 copied_as script-35-helpers.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py bytes 7977 modified 2026-11-04T21:45:30.9312977-05:00 sha256 6E113877D88AF549B176C76C826D847CA9D76819ACD9682019853EEE3994BA35 copied_as script-36-sync.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py bytes 9434 modified 2026-11-04T21:45:30.9006233-05:00 sha256 CD28B5DE6002A250679278D90649D40BA84A343413E02EA28E77B367EAF44F6B copied_as script-37-_synchronization.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py bytes 7959 modified 2026-11-04T21:44:47.5273237-05:00 sha256 B05A7E52C627C7B8B8A8B4159CFA7520FBE39F765E34EE8EE6D009F4EB7658D3 copied_as script-38-sync.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py bytes 10288 modified 2026-11-04T21:44:47.4545287-05:00 sha256 F2C30B571DD5A0D9DB3A07F57A489FD097326BA67998140994B15DCB49252394 copied_as script-39-_synchronization.py.txt
+SCRIPT F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py bytes 15626 modified 2026-11-04T21:45:33.2631635-05:00 sha256 0A0F4631A6E24D3FECC1A0DF5202118AD4B0C4B44C4B05033A6ECB7521AA940E copied_as script-40-_main.py.txt
+
+TIMEOUT / GIT / WAIT GREP
+F:\code\pc-helper\claude-runner\inbox\start-helper.ps1:18: Start-Process $launcher
+F:\code\pc-helper\doc-sync.ps1:8: # result push, heartbeats) can sweep the script in early. When the job's
+F:\code\pc-helper\doc-sync.ps1:9: # result log appears and it is NOT a BLOCKED / TIMEOUT result, the sync
+F:\code\pc-helper\doc-sync.ps1:60: $txt = (Invoke-WebRequest -UseBasicParsing -Uri $DocExportUrl -TimeoutSec 30).Content
+F:\code\pc-helper\doc-sync.ps1:91: if ($logText -match 'BLOCKED by helper guard' -or $logText -match 'TIMEOUT after') {
+F:\code\pc-helper\doc-sync.ps1:93: SLog ("JOB {0}: result was BLOCKED/TIMEOUT - script NOT archived" -f $id)
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:7: # Tariq is involved only if the helper itself dies (heartbeat goes stale).
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:12: #   heartbeat.txt                <- helper rewrites it; proves it is alive
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:21: $JobTimeoutSec = 1800                                         # a job may run at most 30 min
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:22: $HeartbeatPushEvery = 10                                      # push heartbeat every ~10 loops
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:97: # heartbeat: Koda watches this file's age in the repo
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:98: $hbPath = Join-Path $RepoDir 'heartbeat.txt'
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:100: if ($loopCount % $HeartbeatPushEvery -eq 0) { Push-Back 'heartbeat' }
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:127: # --- run it, capture everything, enforce the timeout ---
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:129: $proc = Start-Process powershell -PassThru -NoNewWindow `
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:132: if (-not $proc.WaitForExit($JobTimeoutSec * 1000)) {
+F:\code\pc-helper\jobs-repo\helper\pc-helper.ps1:134: Add-Content "$outFile.err" "`nTIMEOUT after $JobTimeoutSec seconds - job killed by helper."
+F:\code\pc-helper\jobs-repo\helper\pc-helper-guard.ps1:46: $p = Start-Process powershell.exe -PassThru -WindowStyle Hidden `
+F:\code\pc-helper\jobs-repo\helper\pc-helper-guard.ps1:50: $p.WaitForExit()
+F:\code\pc-helper\pc-helper.ps1:7: # Tariq is involved only if the helper itself dies (heartbeat goes stale).
+F:\code\pc-helper\pc-helper.ps1:12: #   heartbeat.txt                <- helper rewrites it; proves it is alive
+F:\code\pc-helper\pc-helper.ps1:21: $JobTimeoutSec = 1800                                         # a job may run at most 30 min
+F:\code\pc-helper\pc-helper.ps1:22: $HeartbeatPushEvery = 10                                      # push heartbeat every ~10 loops
+F:\code\pc-helper\pc-helper.ps1:97: # heartbeat: Koda watches this file's age in the repo
+F:\code\pc-helper\pc-helper.ps1:98: $hbPath = Join-Path $RepoDir 'heartbeat.txt'
+F:\code\pc-helper\pc-helper.ps1:100: if ($loopCount % $HeartbeatPushEvery -eq 0) { Push-Back 'heartbeat' }
+F:\code\pc-helper\pc-helper.ps1:127: # --- run it, capture everything, enforce the timeout ---
+F:\code\pc-helper\pc-helper.ps1:129: $proc = Start-Process powershell -PassThru -NoNewWindow `
+F:\code\pc-helper\pc-helper.ps1:132: if (-not $proc.WaitForExit($JobTimeoutSec * 1000)) {
+F:\code\pc-helper\pc-helper.ps1:134: Add-Content "$outFile.err" "`nTIMEOUT after $JobTimeoutSec seconds - job killed by helper."
+F:\code\pc-helper\pc-helper-guard.ps1:46: $p = Start-Process powershell.exe -PassThru -WindowStyle Hidden `
+F:\code\pc-helper\pc-helper-guard.ps1:50: $p.WaitForExit()
+F:\code\pc-helper\pc-helper-task-backup-20261211.xml:23: <WaitTimeout>PT1H</WaitTimeout>
+F:\scripts\Clean_Restart_42063.bat:8: timeout /t 2 >nul
+F:\scripts\Clean_Restart_42063.bat:39: timeout /t 5 >nul
+F:\scripts\Clean_Restart_42063.bat:42: powershell -Command "$ok=$false; for($i=0;$i -lt 3;$i++){ try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 3; Write-Host \"Health OK: $($h|ConvertTo-Json -Compress)\"; $ok=$true; break } catch { Write-Host \"Retry $i...\"; Start-Sleep 2 } } if(-not $ok){ Write-Host \"FAILED to start - check node server window for error\" }"
+F:\scripts\D136-fixed.ps1:47: # 4. Shell timeout / output limit
+F:\scripts\D136-fixed.ps1:48: Write-Host "`n--- 4. Shell timeout / output ---"
+F:\scripts\D136-fixed.ps1:52: if ($content -match "shell|timeout|output") {
+F:\scripts\D137-fix.ps1:2: Write-Host "=== 1. Dump full config (timeout/output + web provider) ==="
+F:\scripts\D137-fix.ps1:4: Get-Content "F:\scripts\d136_dump.json" | Select-String -Pattern "shell|timeout|output|max|web|search|provider|schedule" -Context 0,8
+F:\scripts\D138-fix.ps1:2: Write-Host "=== 1. Dump full config (timeout/output + web provider) ==="
+F:\scripts\D138-fix.ps1:4: Get-Content "F:\scripts\d136_dump.json" | Select-String -Pattern "shell|timeout|output|max|web|search|provider|schedule" -Context 0,8
+F:\scripts\D138-fixed.ps1:2: Write-Host "=== 1. Dump full config (timeout/output + web provider) ==="
+F:\scripts\D138-fixed.ps1:4: Get-Content "F:\scripts\d136_dump.json" | Select-String -Pattern "shell|timeout|output|max|web|search|provider|schedule" -Context 0,8
+F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1:27: try { Start-Process $browser -ArgumentList "--new-window `"$docUrl`"" -WindowStyle Minimized -ErrorAction Stop; Log "Browser launched" } catch { Log "Failed to launch browser: $_" }
+F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED-V2.ps1:24: if($browser){ Log "Browser $browser"; try{ Start-Process $browser -ArgumentList "--new-window `"$docUrl`"" -WindowStyle Normal; Log "Launched normal window (not minimized) for focus" } catch{} }
+F:\scripts\Fix_42063_Final_Base64.bat:8: timeout /t 2 >nul
+F:\scripts\Fix_42063_Final_Base64.bat:43: timeout /t 5 >nul
+F:\scripts\Fix_42063_Final_Base64.bat:46: powershell -ExecutionPolicy Bypass -Command "for($i=0;$i -lt 5;$i++){ try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 3; Write-Host "SUCCESS Health OK: $($h|ConvertTo-Json -Compress)"; break } catch { Write-Host "Attempt $i failed: $($_.Exception.Message)"; Start-Sleep 2 } }; try { $g=Invoke-WebRequest http://127.0.0.1:42063/api/generate -Method GET -TimeoutSec 3 -UseBasicParsing; Write-Host "GET /api/generate: $($g.StatusCode) - $($g.Content.Substring(0,100))" } catch { Write-Host "GET test failed: $($_.Exception.Message)" }; try { $p=Invoke-RestMethod -Method POST -Uri http://127.0.0.1:42063/api/generate -ContentType 'application/json' -Body '{"prompt":"test"}' -TimeoutSec 5; Write-Host "POST /api/generate WORKS" } catch { Write-Host "POST test: $($_.Exception.Message)" }"
+F:\scripts\Fix_42063_PythonOnly.bat:9: timeout /t 2 >nul
+F:\scripts\Fix_42063_PythonOnly.bat:59: timeout /t 4 >nul
+F:\scripts\Fix_42063_PythonOnly.bat:61: powershell -Command "try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 5; Write-Host 'SUCCESS Python: ' ($h|ConvertTo-Json -Compress) } catch { Write-Host 'FAIL: ' $_.Exception.Message; Write-Host 'Check Generic-42063-Python window' }"
+F:\scripts\Fix_And_Restart.bat:24: timeout /t 3 >nul
+F:\scripts\Fix_And_Restart.bat:31: timeout /t 10 >nul
+F:\scripts\Fix_Koda_Helper.bat:9: powershell -NoProfile -Command "Start-Process -FilePath '%~f0' -Verb RunAs"
+F:\scripts\Fix_Koda_Helper.bat:21: timeout /t 2 /nobreak >nul
+F:\scripts\Fix_Koda_Helper.bat:25: timeout /t 2 /nobreak >nul
+F:\scripts\Fix_Koda_Helper.bat:42: timeout /t 15 /nobreak >nul
+F:\scripts\Fix_Koda_Helper.bat:47: echo  Done. A fresh heartbeat should reach Git within ~10 min.
+F:\scripts\Fix_Koda_Helper.bat:48: echo  Tell Koda "helper restarted" - Koda verifies the heartbeat
+F:\scripts\Fix_v2_VPN_Safe.bat:13: timeout /t 2 >nul
+F:\scripts\Fix_v2_VPN_Safe.bat:30: timeout /t 4 >nul
+F:\scripts\Fix_v2_VPN_Safe.bat:40: powershell -Command "try { $r=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 5; Write-Host ('SUCCESS: '+($r | ConvertTo-Json -Compress)) -ForegroundColor Green } catch { Write-Host ('Note: '+$_.Exception.Message) -ForegroundColor Yellow; Write-Host 'Server may still be running - check browser directly' }"
+F:\scripts\Fix_V3_AllKill.bat:9: timeout /t 3 >nul
+F:\scripts\Fix_V3_AllKill.bat:16: timeout /t 2 >nul
+F:\scripts\Fix_V3_AllKill.bat:39: >> "F:\scripts\flydubai-web-independent-42063\server.js" echo if(req.url==='/api/generate'){if(req.method==='GET'){res.writeHead(200,{'Content-Type':'text/html'});res.end('<h1>Use POST /api/generate</h1><p>POST {prompt} - UI at <a href=/>/</a></p>');return;}if(req.method==='POST'){let b='';req.on('data',c=>b+=c);req.on('end',()=>{res.writeHead(200,{'Content-Type':'text/plain'});const send=o=>res.write(JSON.stringify(o)+'\n');send({log:'[42063] Received'});setTimeout(()=>send({log:'[42063] Ollama qwen'}),300);setTimeout(()=>{send({log:'[42063] Blender MCP'});send({log:'[42063] Complete'});res.end()},800);});return;}}
+F:\scripts\Fix_V3_AllKill.bat:54: >> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function StartS(){try{Get-NetTCPConnection -LocalPort $Port -ErrorAction SilentlyContinue ^| ForEach-Object {Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue};Start-Sleep 1;KillOrphans;Start-Process node -ArgumentList 'server.js' -WorkingDirectory $Proj -WindowStyle Minimized;Log 'Started server';return $true}catch{Log "Start fail $_";return $false}}
+F:\scripts\Fix_V3_AllKill.bat:65: timeout /t 4 >nul
+F:\scripts\Fix_V3_AllKill.bat:73: timeout /t 5 >nul
+F:\scripts\Fix_V3_AllKill.bat:76: powershell -Command "try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 5; Write-Host 'Health OK:' ($h|ConvertTo-Json -Compress) } catch { Write-Host 'Health FAIL:' $_.Exception.Message }; try { $g=Invoke-WebRequest http://127.0.0.1:42063/api/generate -Method GET -TimeoutSec 5 -UseBasicParsing; Write-Host 'GET /api/generate:' $g.StatusCode $g.Content.Substring(0,80) } catch { Write-Host 'GET test:' $_.Exception.Message }; try { $p=Invoke-RestMethod -Method POST -Uri http://127.0.0.1:42063/api/generate -ContentType 'application/json' -Body '{\"prompt\":\"test\"}' -TimeoutSec 5; Write-Host 'POST /api/generate works!' } catch { Write-Host 'POST test:' $_.Exception.Message }"
+F:\scripts\FlyDubai_Web_Independent_Fixed_42063.ps1:152: r = requests.get(url, timeout=10)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:253: # wakeup loop if it is blocked by select() with long timeout
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:361: # Timeouts and cancellation
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:399: "_timeout_handle",
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:417: self._timeout_handle: asyncio.TimerHandle | None = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:450: self._timeout()
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:487: if self._timeout_handle:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:488: self._timeout_handle.cancel()
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:489: self._timeout_handle = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:593: def _timeout(self) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:599: self._timeout_handle = loop.call_at(self._deadline, self._timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:692: if self._timeout_handle:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:693: self._timeout_handle.cancel()
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:694: self._timeout_handle = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:718: if self._timeout_handle is not None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:719: self._timeout_handle.cancel()
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:720: self._timeout_handle = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\anyio\_backends\_asyncio.py:723: self._timeout()
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\helpers.py:463: ``max_age`` replaces the ``cache_timeout`` parameter.
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\helpers.py:504: ``cache_timeout`` defaults to
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\flask\helpers.py:513: The ``add_etags``, ``cache_timeout`` and ``conditional``
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:11: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:14: ReadTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:16: WriteTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:39: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:51: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:79: def read(self, max_bytes: int, timeout: float | None = None) -> bytes:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:80: exc_map: ExceptionMapping = {socket.timeout: ReadTimeout, OSError: ReadError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:82: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:87: def write(self, buffer: bytes, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:88: exc_map: ExceptionMapping = {socket.timeout: WriteTimeout, OSError: WriteError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:90: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:102: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:124: def read(self, max_bytes: int, timeout: float | None = None) -> bytes:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:125: exc_map: ExceptionMapping = {socket.timeout: ReadTimeout, OSError: ReadError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:127: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:130: def write(self, buffer: bytes, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:134: exc_map: ExceptionMapping = {socket.timeout: WriteTimeout, OSError: WriteError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:137: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:148: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:151: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:161: self._sock, ssl_context, server_hostname, timeout
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:164: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:192: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:203: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:210: timeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:221: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:232: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_backends\sync.py:239: sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:6: from ._exceptions import ExceptionMapping, PoolTimeout, map_exceptions
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:137: async def wait(self, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:142: trio_exc_map: ExceptionMapping = {trio.TooSlowError: PoolTimeout}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:143: timeout_or_inf = float("inf") if timeout is None else timeout
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:145: with trio.fail_after(timeout_or_inf):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:148: anyio_exc_map: ExceptionMapping = {TimeoutError: PoolTimeout}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:150: with anyio.fail_after(timeout):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:287: def wait(self, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:288: if timeout == float("inf"):  # pragma: no cover
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:289: timeout = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:290: if not self._event.wait(timeout=timeout):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore\_synchronization.py:291: raise PoolTimeout()  # pragma: nocover
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:11: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:14: ReadTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:16: WriteTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:39: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:51: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:79: def read(self, max_bytes: int, timeout: float | None = None) -> bytes:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:80: exc_map: ExceptionMapping = {socket.timeout: ReadTimeout, OSError: ReadError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:82: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:85: def write(self, buffer: bytes, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:86: exc_map: ExceptionMapping = {socket.timeout: WriteTimeout, OSError: WriteError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:88: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:101: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:123: def read(self, max_bytes: int, timeout: float | None = None) -> bytes:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:124: exc_map: ExceptionMapping = {socket.timeout: ReadTimeout, OSError: ReadError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:126: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:129: def write(self, buffer: bytes, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:133: exc_map: ExceptionMapping = {socket.timeout: WriteTimeout, OSError: WriteError}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:137: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:148: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:151: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:160: return TLSinTLSStream(self._sock, ssl_context, server_hostname, timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:162: self._sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:188: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:199: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:206: timeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:217: timeout: float | None = None,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:226: socket.timeout: ConnectTimeout,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_backends\sync.py:233: sock.settimeout(timeout)
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:6: from ._exceptions import ExceptionMapping, PoolTimeout, map_exceptions
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:136: async def wait(self, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:141: trio_exc_map: ExceptionMapping = {trio.TooSlowError: PoolTimeout}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:142: timeout_or_inf = float("inf") if timeout is None else timeout
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:144: with trio.fail_after(timeout_or_inf):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:147: anyio_exc_map: ExceptionMapping = {TimeoutError: PoolTimeout}
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:149: with anyio.fail_after(timeout):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:304: def wait(self, timeout: float | None = None) -> None:
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:305: if timeout == float("inf"):  # pragma: no cover
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:306: timeout = None
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:307: if not self._event.wait(timeout=timeout):
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpcore2\_synchronization.py:308: raise PoolTimeout()  # pragma: no cover
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:82: "--timeout [cyan]FLOAT",
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:83: "Timeout value to use for network operations, such as establishing the"
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:400: "--timeout",
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:401: "timeout",
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:405: "Timeout value to use for network operations, such as establishing the "
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:464: timeout: float,
+F:\scripts\flydubai-independent-mcp-42063\.venv\Lib\site-packages\httpx\_main.py:479: with Client(proxy=proxy, timeout=timeout, http2=http2, verify=verify) as client:
+Grep hit lines: 179
+
+GIT LOG TIMEOUT SEARCH

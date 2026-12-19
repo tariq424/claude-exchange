@@ -1,0 +1,84 @@
+﻿
+# doc-sync-meta-ai-DOC_ONLY-FIXED.ps1 - Works with Opera/Chrome/Edge - Logs + Fallback
+param([string]$DocId="1wuvAfwsfYJKIYUhlXTacVuMs0fN6rwHObkh6-5N8zK8",[string]$WorkRoot="F:\scripts\meta-ai-jobs")
+Add-Type -AssemblyName System.Windows.Forms,UIAutomationClient,UIAutomationTypes
+function Log($m){ $ts=Get-Date -Format "HH:mm:ss"; $line="[$ts] $m"; Write-Host $line -ForegroundColor Cyan; $line | Out-File "$WorkRoot\logs\doc-sync.log" -Append -Encoding utf8 }
+
+Log "=== DocSync FIXED starting ==="
+Log "DocId: $DocId"
+New-Item -Path "$WorkRoot\logs" -ItemType Directory -Force | Out-Null
+
+# Find browser exe - try multiple paths
+$browserPaths = @(
+    "$env:LOCALAPPDATA\Programs\Opera\opera.exe",
+    "C:\Program Files\Opera\opera.exe",
+    "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe",
+    "C:\Program Files\Google\Chrome\Application\chrome.exe",
+    "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    "$env:LOCALAPPDATA\Microsoft\Edge\Application\msedge.exe",
+    "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+)
+$browser = $null
+foreach($p in $browserPaths){ if(Test-Path $p){ $browser=$p; Log "Found browser: $p"; break } }
+if(-not $browser){ Log "No browser found, trying default"; $browser="chrome.exe" }
+
+$docUrl="https://docs.google.com/document/d/$DocId/edit"
+Log "Opening own browser window: $docUrl"
+try { Start-Process $browser -ArgumentList "--new-window `"$docUrl`"" -WindowStyle Minimized -ErrorAction Stop; Log "Browser launched" } catch { Log "Failed to launch browser: $_" }
+
+Start-Sleep -Seconds 8
+
+# Fallback cache creation - create empty cache so helper can start
+$cache="$WorkRoot\exchange-cache.txt"
+if(-not (Test-Path $cache)){ 
+    "Initial cache - waiting for doc read" | Out-File $cache -Encoding utf8
+    Log "Created initial empty cache at $cache"
+}
+
+$readCount=0
+while($true){
+  try{
+    $root=[System.Windows.Automation.AutomationElement]::RootElement
+    # Try to find any window with our doc title
+    $wins=$root.FindAll([System.Windows.Automation.TreeScope]::Children, [System.Windows.Automation.Condition]::TrueCondition)
+    $found=$false
+    foreach($win in $wins){
+        try{
+            $name=$win.Current.Name
+            if($name -like "*Meta AI*Exchange*" -or $name -like "*Exchange*"){
+                $found=$true
+                Log "Found doc window: $name"
+                # Try clipboard read
+                try{
+                    $win.SetFocus()
+                    Start-Sleep -Milliseconds 300
+                    [System.Windows.Forms.SendKeys]::SendWait("^a")
+                    Start-Sleep -Milliseconds 300
+                    [System.Windows.Forms.SendKeys]::SendWait("^c")
+                    Start-Sleep -Milliseconds 800
+                    $txt=[System.Windows.Forms.Clipboard]::GetText()
+                    if($txt -and $txt.Length -gt 50){
+                        $txt | Out-File $cache -Encoding utf8 -Force
+                        $readCount++
+                        Log "Read $readCount - Cached $($txt.Length) chars"
+                    }
+                } catch { Log "Clipboard read failed: $_" }
+                break
+            }
+        } catch {}
+    }
+    if(-not $found -and $readCount -eq 0){ Log "Doc window not found yet, waiting..." }
+
+    # Push pending results to doc - for now just log, actual paste needs focus
+    $appendDir="$WorkRoot\to-append"
+    if(Test-Path $appendDir){
+        $files=Get-ChildItem $appendDir -File -ErrorAction SilentlyContinue | Sort-Object CreationTime
+        foreach($f in $files){
+            Log "Pending RESULT file: $($f.Name) - $( (Get-Content $f.FullName -Raw).Substring(0,80) )"
+            # Don't delete yet - wait for manual push or next version
+        }
+    }
+
+  } catch { Log "Loop error: $_" }
+  Start-Sleep -Seconds 15
+}

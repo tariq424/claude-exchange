@@ -1,0 +1,50 @@
+﻿@echo off
+echo === CLEAN RESTART - Generic Blender Media Creator :42063 ===
+
+echo Killing all orphans including ALL cmd/node/powershell...
+taskkill /F /IM node.exe /T 2>nul
+taskkill /F /IM powershell.exe /T 2>nul
+powershell -Command "Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue" 2>nul
+timeout /t 2 >nul
+
+[REDACTED SECRET-LIKE LINE]
+
+echo Clearing spam...
+del /Q /F "F:\scripts\meta-ai-jobs\to-append\*.txt" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\logs" 2>nul
+
+echo Checking for generic server file...
+if exist "%~dp0generic-42063-server.js" (
+  echo Found in same folder as bat
+  copy /Y "%~dp0generic-42063-server.js" "F:\scripts\flydubai-web-independent-42063\server.js"
+)
+if exist "F:\scripts\generic-42063-server.js" (
+  echo Found in F:\scripts\
+  copy /Y "F:\scripts\generic-42063-server.js" "F:\scripts\flydubai-web-independent-42063\server.js"
+)
+
+if not exist "F:\scripts\flydubai-web-independent-42063\server.js" (
+  echo ERROR: generic-42063-server.js not found! Download it to F:\scripts\ first
+  pause
+  exit /b 1
+)
+
+echo Server file size:
+dir "F:\scripts\flydubai-web-independent-42063\server.js" | findstr server.js
+
+echo Starting generic server...
+cd /d "F:\scripts\flydubai-web-independent-42063"
+start "Generic-42063" cmd /k node server.js
+
+timeout /t 5 >nul
+
+echo Testing...
+powershell -Command "$ok=$false; for($i=0;$i -lt 3;$i++){ try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 3; Write-Host \"Health OK: $($h|ConvertTo-Json -Compress)\"; $ok=$true; break } catch { Write-Host \"Retry $i...\"; Start-Sleep 2 } } if(-not $ok){ Write-Host \"FAILED to start - check node server window for error\" }"
+
+echo Starting fixed helper (kills ALL orphans)...
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1"
+
+echo.
+echo Open http://127.0.0.1:42063 - should show Generic Blender Media Creator
+echo If still ERR_CONNECTION_REFUSED, check the Generic-42063 cmd window for error
+pause

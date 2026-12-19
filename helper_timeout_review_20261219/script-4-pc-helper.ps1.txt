@@ -1,0 +1,153 @@
+﻿# pc-helper.ps1 â€” DRAFT v0.1 (Koda, 2026-10-31) â€” NOT yet installed on the PC.
+#
+# Tariq's design: ONE small helper lives on the PC and almost never changes.
+# It loops forever with a wait: sync the private jobs repo, look for a new
+# dynamic script from Koda, run it, send the output back through the repo.
+# The dynamic scripts do the actual work and change every time.
+# Tariq is involved only if the helper itself dies (heartbeat goes stale).
+#
+# Layout inside the jobs repo:
+#   jobs/<job-id>/run.ps1        <- dynamic script written by Koda
+#   results/<job-id>.log         <- written by this helper, pushed back
+#   heartbeat.txt                <- helper rewrites it; proves it is alive
+# PC-side ledger (NOT in the repo): done.txt next to this script, one
+# job-id per line, so a finished job never runs twice.
+
+# ---------------- config (edit once, at install) ----------------
+$RepoUrl       = 'https://github.com/tariq424/pc-jobs.git'   # PRIVATE repo, create before install
+$WorkDir       = 'F:\code\pc-helper'                          # helper's own clean folder
+$RepoDir       = Join-Path $WorkDir 'jobs-repo'
+$PollSeconds   = 60                                           # the loop's wait
+$JobTimeoutSec = 1800                                         # a job may run at most 30 min
+$HeartbeatPushEvery = 10                                      # push heartbeat every ~10 loops
+
+# Commands a dynamic script may never contain. If one appears, the job is
+# refused, logged as BLOCKED, and never executed. Non-destructive only.
+$BlockPatterns = @(
+    'Remove-Item\s+.*-Recurse', 'Remove-Item\s+.*-Force', 'rmdir\s+/s', 'del\s+/[fq]',
+    '\bDROP\s+(TABLE|DATABASE)\b', '\bDELETE\s+FROM\b', 'git\s+reset\s+--hard',
+    'git\s+push\s+.*--force', 'Stop-Computer', 'Restart-Computer', 'Format-Volume',
+    'Remove-D1Database', 'd1\s+delete', '--yes.*delete'
+)
+
+$LedgerFile = Join-Path $WorkDir 'done.txt'
+$LocalLog   = Join-Path $WorkDir 'helper.log'
+if (-not (Test-Path $WorkDir)) { New-Item -ItemType Directory -Path $WorkDir | Out-Null }
+if (-not (Test-Path $LedgerFile)) { New-Item -ItemType File -Path $LedgerFile | Out-Null }
+
+function HLog([string]$msg) {
+    $line = "[{0}] {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $msg
+    Add-Content -Path $LocalLog -Value $line
+    Write-Host $line
+}
+
+function Git-In-Repo([string[]]$GitArgs) {
+    & git -C $RepoDir @GitArgs 2>&1 | Out-String
+}
+
+function Push-Back([string]$message) {
+    Git-In-Repo @('add', '-A') | Out-Null
+    $dirty = Git-In-Repo @('status', '--porcelain')
+    if ($dirty.Trim().Length -gt 0) {
+        Git-In-Repo @('commit', '-m', $message) | Out-Null
+        Git-In-Repo @('push') | Out-Null
+    }
+}
+
+# ---------------- first run: get the repo ----------------
+if (-not (Test-Path $RepoDir)) {
+    HLog "Cloning jobs repo..."
+    & git clone $RepoUrl $RepoDir
+    if ($LASTEXITCODE -ne 0) { HLog 'FATAL: clone failed. Helper cannot start.'; exit 1 }
+}
+
+# one helper at a time (2026-12-11): pc-helper-guard.ps1 restarts this script
+# whenever it exits; a second copy started by hand exits here.
+$loopMutex = New-Object System.Threading.Mutex($false, 'Local\PCHelperLoop')
+$gotLoop = $false
+try { $gotLoop = $loopMutex.WaitOne(0) } catch [System.Threading.AbandonedMutexException] { $gotLoop = $true }
+if (-not $gotLoop) { HLog 'Another helper is already running - this copy exits.'; exit 0 }
+
+# a job that was running when the helper died (2026-12-11, D412 closed the
+# helper's own window and re-ran after every restart): never run it again.
+$RunningFile = Join-Path $WorkDir 'running.txt'
+if (Test-Path $RunningFile) {
+    $dead = (Get-Content $RunningFile -Raw).Trim()
+    $doneNow = @(Get-Content $LedgerFile | Where-Object { $_.Trim() })
+    if ($dead -and ($doneNow -notcontains $dead)) {
+        $resultsDir = Join-Path $RepoDir 'results'
+        if (-not (Test-Path $resultsDir)) { New-Item -ItemType Directory -Path $resultsDir | Out-Null }
+        Set-Content (Join-Path $resultsDir ("{0}.log" -f $dead)) -Value ("ABANDONED: the helper died while this job ran (the job may have killed it).`nIt is NOT run again. Send a fixed job under a new id.")
+        Add-Content $LedgerFile $dead
+        try { Push-Back ("result {0} ABANDONED" -f $dead) } catch {}
+        HLog ("Job {0}: ABANDONED (helper died during it) - not run again" -f $dead)
+    }
+    Remove-Item $RunningFile -ErrorAction SilentlyContinue
+}
+
+HLog 'Helper started. Loop: sync -> look for jobs -> run -> report -> wait.'
+$loopCount = 0
+
+# ---------------- the loop ----------------
+while ($true) {
+    try {
+        $loopCount++
+        Git-In-Repo @('pull', '--ff-only') | Out-Null
+
+        # heartbeat: Koda watches this file's age in the repo
+        $hbPath = Join-Path $RepoDir 'heartbeat.txt'
+        Set-Content -Path $hbPath -Value ("alive {0}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'))
+        if ($loopCount % $HeartbeatPushEvery -eq 0) { Push-Back 'heartbeat' }
+
+        $done = @(Get-Content $LedgerFile | Where-Object { $_.Trim() })
+        $jobsDir = Join-Path $RepoDir 'jobs'
+        if (Test-Path $jobsDir) {
+            $pending = Get-ChildItem $jobsDir -Directory | Sort-Object Name |
+                       Where-Object { $done -notcontains $_.Name }
+            foreach ($job in $pending) {
+                $script = Join-Path $job.FullName 'run.ps1'
+                if (-not (Test-Path $script)) { continue }
+                $resultsDir = Join-Path $RepoDir 'results'
+                if (-not (Test-Path $resultsDir)) { New-Item -ItemType Directory -Path $resultsDir | Out-Null }
+                $outFile = Join-Path $resultsDir ("{0}.log" -f $job.Name)
+                HLog ("Job {0}: starting" -f $job.Name)
+
+                # --- guard: refuse destructive content before running ---
+                $text = Get-Content $script -Raw
+                $blocked = $null
+                foreach ($pat in $BlockPatterns) { if ($text -match $pat) { $blocked = $pat; break } }
+                if ($blocked) {
+                    Set-Content $outFile -Value ("BLOCKED by helper guard. Pattern: {0}`nNothing was executed." -f $blocked)
+                    Add-Content $LedgerFile $job.Name
+                    Push-Back ("result {0} BLOCKED" -f $job.Name)
+                    HLog ("Job {0}: BLOCKED ({1})" -f $job.Name, $blocked)
+                    continue
+                }
+
+                # --- run it, capture everything, enforce the timeout ---
+                Set-Content $RunningFile -Value $job.Name
+                $proc = Start-Process powershell -PassThru -NoNewWindow `
+                    -ArgumentList @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', $script) `
+                    -RedirectStandardOutput "$outFile.tmp" -RedirectStandardError "$outFile.err"
+                if (-not $proc.WaitForExit($JobTimeoutSec * 1000)) {
+                    $proc.Kill()
+                    Add-Content "$outFile.err" "`nTIMEOUT after $JobTimeoutSec seconds - job killed by helper."
+                }
+                $combined = @()
+                if (Test-Path "$outFile.tmp") { $combined += Get-Content "$outFile.tmp" }
+                if (Test-Path "$outFile.err") { $combined += Get-Content "$outFile.err" }
+                $combined += ("exit={0}" -f $proc.ExitCode)
+                Set-Content $outFile -Value $combined
+                Remove-Item "$outFile.tmp", "$outFile.err" -ErrorAction SilentlyContinue
+
+                Add-Content $LedgerFile $job.Name
+                Remove-Item $RunningFile -ErrorAction SilentlyContinue
+                Push-Back ("result {0}" -f $job.Name)
+                HLog ("Job {0}: done, output pushed" -f $job.Name)
+            }
+        }
+    } catch {
+        HLog ("Loop error (helper keeps running): {0}" -f $_.Exception.Message)
+    }
+    Start-Sleep -Seconds $PollSeconds
+}

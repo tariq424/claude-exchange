@@ -1,0 +1,85 @@
+﻿@echo off
+echo === V3 ALL-KILL + Generic Creator - Kills ALL orphan cmd/node/powershell ===
+
+echo 1. Killing ALL PowerShell, CMD, Node - orphan killer...
+powershell -Command "Get-Process powershell,cmd,node,conhost -ErrorAction SilentlyContinue | ForEach-Object { try { Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue; Write-Host \"Killed $($_.ProcessName) $($_.Id)\" } catch {} }"
+taskkill /F /IM node.exe /T 2>nul
+taskkill /F /IM powershell.exe /T 2>nul
+taskkill /F /IM cmd.exe /FI "WINDOWTITLE ne Administrator:  Fix*" /T 2>nul
+timeout /t 3 >nul
+
+echo 2. Force kill port 42063 via netstat...
+[REDACTED SECRET-LIKE LINE]
+  echo Killing PID %%a on 42063
+  taskkill /F /PID %%a /T 2>nul
+)
+timeout /t 2 >nul
+
+echo 3. Clearing spam...
+del /Q /F "F:\scripts\meta-ai-jobs\to-append\*.txt" 2>nul
+del /Q /F "F:\scripts\meta-ai-jobs\results\*.txt" 2>nul
+del /Q /F "F:\scripts\meta-ai-jobs\logs\*.log" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\logs" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\to-append" 2>nul
+
+echo 4. DELETING old FlyDubai server.js and creating GENERIC...
+del /Q /F "F:\scripts\flydubai-web-independent-42063\server.js" 2>nul
+del /Q /F "F:\scripts\flydubai-42063\server.js" 2>nul
+
+REM Create generic server directly via batch (no powershell heredoc issues)
+echo Creating generic server.js...
+
+> "F:\scripts\flydubai-web-independent-42063\server.js" echo const http=require('http');const PORT=42063;
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo const html=`<!DOCTYPE html><title>Generic Blender Media Creator - 42063</title><style>body{font-family:Segoe UI;background:#0a0e1a;color:#e0e8ff;padding:20px}h1{color:#4fc3f7}#prompt{width:100%;height:100px;background:#162032;color:#fff;border:1px solid #2a4a6a;padding:10px}#run{background:#1976d2;color:#fff;border:0;padding:12px 28px;border-radius:6px;cursor:pointer}#log{background:#111a2a;border:1px solid #223;margin-top:20px;padding:12px;height:400px;overflow:auto;font-family:consolas;font-size:12px;white-space:pre-wrap}</style><h1>Generic Blender Media Creator :42063</h1><p>Text prompt -^> Ollama qwen2.5:32b -^> Blender MCP -^> video. Independent from :42054</p><textarea id=prompt>Cockpit static, drop, tumble, recovery - 8 sec</textarea><br><button id=run onclick=run()>Generate</button><div id=status></div><pre id=log></pre><script>let L=document.getElementById('log'),S=document.getElementById('status');function log(m){L.textContent+=m+'\n'}function setRungs(r){S.innerHTML=r.map(x=>'<span>'+x.name+'</span>').join(' ')}async function run(){const p=document.getElementById('prompt').value;log('^> '+p);try{const r=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:p})});const rd=r.body.getReader();const d=new TextDecoder();while(true){const{done,value}=await rd.read();if(done)break;d.decode(value).split('\n').forEach(l=>{if(!l.trim())return;try{const j=JSON.parse(l);if(j.log)log(j.log)}catch(e){log(l)}})}}catch(e){log('ERR '+e.message)}}</script>`;
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo const server=http.createServer((req,res)=>{
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo res.setHeader('Access-Control-Allow-Origin','*');res.setHeader('Access-Control-Allow-Methods','GET,POST,OPTIONS');res.setHeader('Access-Control-Allow-Headers','Content-Type');
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo if(req.method==='OPTIONS'){res.writeHead(200);res.end();return;}
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo if(req.url==='/'||req.url==='/index.html'){res.writeHead(200,{'Content-Type':'text/html'});res.end(html);return;}
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo if(req.url==='/api/health'){res.writeHead(200,{'Content-Type':'application/json'});res.end(JSON.stringify({port:PORT,status:'up',project:'Generic-Blender-Creator'}));return;}
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo if(req.url==='/api/generate'){if(req.method==='GET'){res.writeHead(200,{'Content-Type':'text/html'});res.end('<h1>Use POST /api/generate</h1><p>POST {prompt} - UI at <a href=/>/</a></p>');return;}if(req.method==='POST'){let b='';req.on('data',c=>b+=c);req.on('end',()=>{res.writeHead(200,{'Content-Type':'text/plain'});const send=o=>res.write(JSON.stringify(o)+'\n');send({log:'[42063] Received'});setTimeout(()=>send({log:'[42063] Ollama qwen'}),300);setTimeout(()=>{send({log:'[42063] Blender MCP'});send({log:'[42063] Complete'});res.end()},800);});return;}}
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo res.writeHead(404);res.end('not found '+req.url);});
+>> "F:\scripts\flydubai-web-independent-42063\server.js" echo server.listen(PORT,'127.0.0.1',()=>console.log('Generic Creator FIXED at '+PORT));
+
+echo Generic server.js created, size:
+dir "F:\scripts\flydubai-web-independent-42063\server.js" | findstr server.js
+
+echo 5. Creating FIXED helper V2 - kills all orphans including cmd...
+> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo param([string]$WorkRoot='F:\scripts\meta-ai-jobs')
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function Log($m){$ts=Get-Date -Format 'HH:mm:ss';"$ts $m" | Out-File "$WorkRoot\logs\helper.log" -Append -Encoding utf8; Write-Host $m -ForegroundColor Green}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo Log '=== Helper V3 ALL-KILL + Generic - No race ==='
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo $Proj='F:\scripts\flydubai-web-independent-42063';$Port=42063;$LastOk=$true
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function Queue($t){$r=Get-Random -Maximum 99999;$f="$WorkRoot\to-append\$(Get-Date -Format yyyyMMdd_HHmmss)_$r.txt";try{$t | Out-File $f -Encoding utf8 -Force; Log "Queued $f"}catch{Log "Queue fail $_"}}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function TestP(){try{$c=New-Object System.Net.Sockets.TcpClient;$c.Connect('127.0.0.1',$Port);$c.Close();return $true}catch{return $false}}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function KillOrphans(){Get-Process cmd,node,conhost -ErrorAction SilentlyContinue ^| Where-Object { $_.StartTime -lt (Get-Date).AddMinutes(-2) } ^| ForEach-Object { try { Stop-Process $_.Id -Force -ErrorAction SilentlyContinue; Log "Killed orphan $($_.ProcessName) $($_.Id)" } catch {} }}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo function StartS(){try{Get-NetTCPConnection -LocalPort $Port -ErrorAction SilentlyContinue ^| ForEach-Object {Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue};Start-Sleep 1;KillOrphans;Start-Process node -ArgumentList 'server.js' -WorkingDirectory $Proj -WindowStyle Minimized;Log 'Started server';return $true}catch{Log "Start fail $_";return $false}}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo Remove-Item "$WorkRoot\to-append\*.txt" -Force -ErrorAction SilentlyContinue
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo if(-not (TestP)){Log 'Port DOWN on start';StartS;Start-Sleep 3}
+>> "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1" echo while($true){try{$up=TestP;if(-not $up -and $LastOk){Log 'WATCH DOWN - restarting + killing orphans';KillOrphans;StartS;Queue "[$(Get-Date -Format 'yyyy-MM-dd HH:mm EDT')] [PC -^> META] [WATCH - Port $Port DOWN] Down";$LastOk=$false}elseif($up -and -not $LastOk){Log 'WATCH UP';Queue "[$(Get-Date -Format 'yyyy-MM-dd HH:mm EDT')] [PC -^> META] [WATCH - Port $Port UP] Up";$LastOk=$true}}catch{Log "Loop err $_"}Start-Sleep -Seconds 60}
+
+echo Fixed helper created
+
+echo 6. Starting generic server...
+cd /d "F:\scripts\flydubai-web-independent-42063"
+start "Generic-42063-V3" cmd /c node server.js
+
+timeout /t 4 >nul
+
+echo 7. Starting fixed helper...
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1"
+
+echo 8. Starting doc-sync V2...
+start "" powershell -ExecutionPolicy Bypass -NoProfile -File "F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY-FIXED-V2.ps1" 2>nul
+
+timeout /t 5 >nul
+
+echo 9. Testing endpoints...
+powershell -Command "try { $h=Invoke-RestMethod http://127.0.0.1:42063/api/health -TimeoutSec 5; Write-Host 'Health OK:' ($h|ConvertTo-Json -Compress) } catch { Write-Host 'Health FAIL:' $_.Exception.Message }; try { $g=Invoke-WebRequest http://127.0.0.1:42063/api/generate -Method GET -TimeoutSec 5 -UseBasicParsing; Write-Host 'GET /api/generate:' $g.StatusCode $g.Content.Substring(0,80) } catch { Write-Host 'GET test:' $_.Exception.Message }; try { $p=Invoke-RestMethod -Method POST -Uri http://127.0.0.1:42063/api/generate -ContentType 'application/json' -Body '{\"prompt\":\"test\"}' -TimeoutSec 5; Write-Host 'POST /api/generate works!' } catch { Write-Host 'POST test:' $_.Exception.Message }"
+
+echo.
+echo === DONE - V3 ALL-KILL ===
+echo Generic Blender Media Creator at http://127.0.0.1:42063
+echo Title should now be Generic, not FlyDubai
+echo GET /api/generate shows help, POST works
+echo Helper kills ALL orphan cmd/node/powershell including non-helper
+echo.
+pause

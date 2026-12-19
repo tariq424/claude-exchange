@@ -1,0 +1,35 @@
+﻿@echo off
+echo Checking after fix...
+echo %date% %time% > "F:\scripts\check-result.txt"
+echo. >> "F:\scripts\check-result.txt"
+
+echo -- Scheduled Tasks -- >> "F:\scripts\check-result.txt"
+schtasks /query /fo list | findstr MetaAI >> "F:\scripts\check-result.txt"
+
+echo. >> "F:\scripts\check-result.txt"
+echo -- PowerShell processes -- >> "F:\scripts\check-result.txt"
+powershell -Command "Get-Process powershell -ErrorAction SilentlyContinue | Select Id,ProcessName,StartTime | Out-String" >> "F:\scripts\check-result.txt"
+
+echo. >> "F:\scripts\check-result.txt"
+echo -- meta-ai-jobs files -- >> "F:\scripts\check-result.txt"
+dir "F:\scripts\meta-ai-jobs" /B >> "F:\scripts\check-result.txt"
+
+echo. >> "F:\scripts\check-result.txt"
+echo -- Cache -- >> "F:\scripts\check-result.txt"
+if exist "F:\scripts\meta-ai-jobs\exchange-cache.txt" (
+  echo Cache EXISTS >> "F:\scripts\check-result.txt"
+  powershell -Command "(Get-Item 'F:\scripts\meta-ai-jobs\exchange-cache.txt').Length" >> "F:\scripts\check-result.txt"
+) else (
+  echo Cache MISSING >> "F:\scripts\check-result.txt"
+)
+
+echo. >> "F:\scripts\check-result.txt"
+echo -- Doc-sync log -- >> "F:\scripts\check-result.txt"
+if exist "F:\scripts\meta-ai-jobs\logs\doc-sync.log" (
+  type "F:\scripts\meta-ai-jobs\logs\doc-sync.log" >> "F:\scripts\check-result.txt"
+) else (
+  echo Log missing >> "F:\scripts\check-result.txt"
+)
+
+echo Done - check F:\scripts\check-result.txt
+notepad "F:\scripts\check-result.txt"

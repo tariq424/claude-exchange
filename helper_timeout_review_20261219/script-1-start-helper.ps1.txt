@@ -1,0 +1,28 @@
+﻿# start-helper.ps1 - start the PC Helper scheduled task and Doc Sync if they are not running.
+# Safe to run any time: it starts what is missing and changes nothing else.
+$task = Get-ScheduledTask -TaskName "PC Helper" -ErrorAction SilentlyContinue
+if (-not $task) {
+  Write-Output "START-HELPER: PC Helper task not found"
+  exit 1
+}
+if ($task.State -ne 'Running') {
+  Start-ScheduledTask -TaskName "PC Helper"
+  Write-Output "START-HELPER: PC Helper task started"
+} else {
+  Write-Output "START-HELPER: PC Helper task already running"
+}
+$sync = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'doc-sync' }
+if (-not $sync) {
+  $launcher = Join-Path ([Environment]::GetFolderPath('Startup')) 'PC Helper Doc Sync.cmd'
+  if (Test-Path $launcher) {
+    Start-Process $launcher
+    Write-Output "START-HELPER: Doc Sync launcher started"
+  } else {
+    Write-Output "START-HELPER: Doc Sync launcher not found in Startup folder"
+  }
+} else {
+  Write-Output "START-HELPER: Doc Sync already running"
+}
+Start-Sleep -Seconds 3
+$after = Get-ScheduledTask -TaskName "PC Helper"
+Write-Output ("START-HELPER: PC Helper state now = " + $after.State)

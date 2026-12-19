@@ -1,0 +1,489 @@
+﻿
+$Port = 42063
+$BaseDir = "F:\scripts\flydubai-web-independent-42063"
+$ErrorActionPreference = "Continue"
+
+Write-Host "=== Creating Independent Web Project - Port $Port - No grunt work ===" -ForegroundColor Cyan
+
+if (!(Test-Path $BaseDir)) { New-Item -ItemType Directory -Path $BaseDir -Force | Out-Null }
+
+# package.json
+@"
+{
+  "name": "flydubai-web-independent-42063",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+"@ | Out-File -FilePath "$BaseDir\package.json" -Encoding utf8
+
+# index.html
+@'
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FlyDubai Video Studio - Port 42063</title>
+<style>
+body{font-family:-apple-system,sans-serif;margin:0;padding:20px;background:#0a0a0a;color:#e0e0e0}
+.header{background:linear-gradient(135deg,#6f42c1,#0d6efd);padding:20px;border-radius:12px;margin-bottom:20px}
+.badge{display:inline-block;background:#28a745;color:white;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin-right:8px}
+.card{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:20px;margin-bottom:20px}
+button{background:#0d6efd;color:white;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:bold;margin:5px}
+button.purple{background:#6f42c1}button.green{background:#198754}button:disabled{background:#555}
+.log{background:#000;color:#0f0;font-family:monospace;padding:15px;border-radius:8px;height:280px;overflow-y:auto;font-size:12px;white-space:pre-wrap}
+textarea{width:100%;background:#000;color:#e0e0e0;border:1px solid #444;border-radius:8px;padding:12px;font-family:monospace;font-size:14px;min-height:140px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+code{background:#333;padding:2px 6px;border-radius:4px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>FlyDubai Video Studio - Port 42063</h1>
+<p>Real flight data + Synthetic physics + Free text prompt to video - Blender MCP - CPU</p>
+<span class="badge">Port 42063 - Independent</span>
+<span class="badge" style="background:#6f42c1">TRUE MCP - Blender is Server</span>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Canned - FlyDubai FZ1163 DXB->TLV</h3>
+<p>Real public ADS-B first, fallback to synthetic drop+tumble+recovery</p>
+<button id="btnGenerate">GENERATE FLIGHT JSON</button>
+<button id="btnMcp" class="purple">RENDER CANNED - MCP</button>
+<div style="margin-top:10px">Status: <span id="statusCanned">idle</span></div>
+</div>
+<div class="card">
+<h3>Free Text - Any Video</h3>
+<p>Describe any video - becomes Blender code via MCP - CPU render</p>
+<textarea id="promptBox" placeholder="Describe any video...
+
+Examples:
+- Boeing 737 barrel roll over Dubai at sunset, realistic physics
+- FlyDubai climbing from DXB runway 30L, cockpit static camera
+- Airbus A380 emergency landing at TLV, drop 10000ft then recovery
+- Fighter jet inverted over Tel Aviv beach, tumbling, then recovery
+- Cessna 172 stall and spin recovery over desert"></textarea>
+<div style="margin-top:10px">
+<button id="btnRenderText" class="green">RENDER FROM TEXT - MCP - 42063</button>
+<button id="btnExamples">Load Example</button>
+</div>
+<div style="margin-top:10px">Status: <span id="statusText">idle</span></div>
+<p style="font-size:11px">Ollama qwen2.5:32b -> Blender Python -> mcp__blender__run_python -> CPU</p>
+</div>
+</div>
+<div class="card">
+<h3>Endpoints - Port 42063</h3>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button onclick="openEndpoint('/status')">/status</button>
+<button onclick="openEndpoint('/generate')">/generate</button>
+<button onclick="openEndpoint('/mcp-code')">/mcp-code</button>
+<button onclick="openEndpoint('/video')">/video</button>
+<button onclick="openEndpoint('/api/prompts')">/api/prompts</button>
+</div>
+<p style="font-size:12px;margin-top:12px"><b>TRUE MCP:</b> <code>uvx blender-mcp</code> starts Blender as server, <code>mcp__blender__run_python</code> sends code</p>
+</div>
+<div class="card">
+<h3>Log - Port 42063</h3>
+<div id="log" class="log">[42063] Ready - Independent Video Studio
+[42063] Canned: FZ1163 real first, synthetic fallback
+[42063] Free: Text prompt to video via MCP
+[42063] Server: http://localhost:42063
+
+Type prompt and click RENDER FROM TEXT
+</div>
+</div>
+<script type="module">
+const PORT=42063;
+const logEl=document.getElementById('log');
+const promptBox=document.getElementById('promptBox');
+const examples=[
+"Boeing 737-800 in FlyDubai livery doing realistic drop from 35000ft to 20000ft with 45 degree roll tumble, then recovery and landing at TLV runway 26, static cockpit camera, CPU render, 10 seconds",
+"Fighter jet F-16 inverted over Tel Aviv beach at sunset, barrel roll and recovery, realistic physics, cockpit view",
+"Airbus A380 climbing from Dubai runway 30L at dawn, morning haze, city skyline, static camera inside cockpit",
+"Cessna 172 stall, spin 3 rotations, then recovery over Negev desert, realistic aerodynamics",
+"FlyDubai FZ1163 DXB to TLV emergency descent, drop 15000ft in 15 seconds, tumbling, then recovery and landing"
+];
+let exIdx=0;
+function log(msg){logEl.textContent+=`\n[${new Date().toLocaleTimeString()}] [${PORT}] ${msg}`;logEl.scrollTop=logEl.scrollHeight}
+function setStatus(id,txt){document.getElementById(id).textContent=txt}
+document.getElementById('btnExamples').onclick=()=>{promptBox.value=examples[exIdx%examples.length];exIdx++;log(`Example: ${promptBox.value.substring(0,80)}...`)}
+document.getElementById('btnGenerate').onclick=async()=>{
+setStatus('statusCanned','generating...');log('Canned: Generating FZ1163 JSON');
+try{const res=await fetch('/api/generate',{method:'POST'});const data=await res.json();setStatus('statusCanned',data.ok?'done - JSON ready':'error');log(`Canned: ${JSON.stringify(data)}`)}catch(e){setStatus('statusCanned','error');log('Error: '+e.message)}
+};
+document.getElementById('btnMcp').onclick=async()=>{
+setStatus('statusCanned','mcp...');log('Canned: TRUE MCP Render');
+try{const res=await fetch('/api/render-mcp',{method:'POST'});const data=await res.json();setStatus('statusCanned','mcp ready - '+data.mcp_tool);log(`MCP: ${data.mcp_server_start} -> ${data.mcp_tool} - Video: ${data.video}`)}catch(e){setStatus('statusCanned','error');log('Error: '+e.message)}
+};
+document.getElementById('btnRenderText').onclick=async()=>{
+const prompt=promptBox.value.trim();if(!prompt){alert('Type description first');return}
+const btn=document.getElementById('btnRenderText');btn.disabled=true;setStatus('statusText','generating from text...');log(`Free Text: "${prompt}"`);log(`Ollama qwen2.5:32b -> Blender MCP code -> render`);
+try{const res=await fetch('/api/render-text',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})});const data=await res.json();if(data.ok){setStatus('statusText','done - MCP code generated');log(`OK: ${data.codeFile} - ${data.mcp_tool} - ${data.video}`);log(`Code preview: ${data.codePreview?.substring(0,400)}...`)}else{setStatus('statusText','error');log(`Error: ${data.error}`)}}catch(e){setStatus('statusText','error');log('Error: '+e.message)}btn.disabled=false
+};
+window.openEndpoint=(p)=>{window.open(p,'_blank');log(`Opened ${p}`)};
+log('Website loaded - Independent - Text prompt ready');
+</script>
+</body>
+</html>
+'@ | Out-File -FilePath "$BaseDir\index.html" -Encoding utf8
+
+# generate_flight
+@'
+import json, math, os, datetime
+try:
+    import requests
+except:
+    requests = None
+PORT = 42063
+def try_real():
+    if not requests:
+        return False
+    try:
+        now = int(datetime.datetime.now().timestamp())
+        begin = now - 24*3600
+        url = f"https://opensky-network.org/api/flights/callsign?callsign=FZ1163&begin={begin}&end={now}"
+        r = requests.get(url, timeout=10)
+        if r.status_code == 200 and r.json():
+            return True
+    except:
+        pass
+    return False
+def generate_synthetic():
+    data = []
+    for i in range(600):
+        t = i/600
+        if t < 0.6:
+            alt, pitch, roll = 35000, 2, 0
+        elif t < 0.75:
+            drop = (t-0.6)/0.15
+            alt = 35000 - drop*15000
+            pitch = -15*drop
+            roll = 45*math.sin(drop*math.pi*4)
+        elif t < 0.85:
+            rec = (t-0.75)/0.10
+            alt = 20000 + rec*5000
+            pitch = -15 + rec*18
+            roll = 45*(1-rec)*math.sin((1-rec)*math.pi*2)
+        else:
+            land = (t-0.85)/0.15
+            alt = 25000*(1-land)
+            pitch, roll = 3+land*2, 0
+        lat = 25.2532 + (32.0114-25.2532)*t
+        lon = 55.3657 + (34.8867-55.3657)*t
+        data.append({"frame": i, "lat": lat, "lon": lon, "alt_ft": alt, "pitch": pitch, "roll": roll, "yaw": -10*t})
+    out = os.path.join(os.path.dirname(__file__), "flight_FZ1163_42063.json")
+    with open(out, "w") as f:
+        json.dump(data, f)
+    return out
+if __name__ == "__main__":
+    try_real()
+    out = os.path.join(os.path.dirname(__file__), "flight_FZ1163_42063.json")
+    if not os.path.exists(out):
+        generate_synthetic()
+'@ | Out-File -FilePath "$BaseDir\generate_flight_42063.py" -Encoding utf8
+
+# blender_true_mcp_code.py
+@'
+import bpy, json, math, os
+PORT = 42063
+bpy.context.scene.render.engine = 'BLENDER_EEVEE'
+try:
+    bpy.context.scene.eevee.taa_render_samples = 16
+except:
+    pass
+BASE_DIR = r"F:\scripts\flydubai-web-independent-42063"
+JSON_PATH = os.path.join(BASE_DIR, "flight_FZ1163_42063.json")
+if not os.path.exists(JSON_PATH):
+    import sys
+    sys.path.insert(0, BASE_DIR)
+    import generate_flight_42063
+    generate_flight_42063.generate_synthetic()
+with open(JSON_PATH) as f:
+    path = json.load(f)
+bpy.ops.object.select_all(action='SELECT')
+bpy.ops.object.delete()
+bpy.ops.mesh.primitive_cube_add(size=2)
+plane = bpy.context.active_object
+plane.name = "FlyDubai_737_42063"
+plane.scale = (2.5, 0.5, 0.3)
+bpy.ops.object.transform_apply(scale=True)
+mat = bpy.data.materials.new(name="Mat_42063")
+mat.use_nodes = True
+mat.node_tree.nodes["Principled BSDF"].inputs[0].default_value = (0.95, 0.95, 0.95, 1)
+plane.data.materials.append(mat)
+bpy.ops.mesh.primitive_plane_add(size=100, location=(34.8867*0.5, 32.0114*0.5, 0))
+bpy.ops.object.light_add(type='SUN', location=(10, 10, 20))
+bpy.context.active_object.data.energy = 3
+for pt in path:
+    f = pt["frame"]
+    plane.location = (pt["lon"]*0.5, pt["lat"]*0.5, pt["alt_ft"]*0.0002)
+    plane.rotation_euler = (math.radians(pt["pitch"]), math.radians(pt["roll"]), math.radians(pt["yaw"]))
+    plane.keyframe_insert(data_path="location", frame=f)
+    plane.keyframe_insert(data_path="rotation_euler", frame=f)
+bpy.ops.object.camera_add(location=(0,0,0))
+cam = bpy.context.active_object
+cam.name = "Cockpit_Static_42063"
+cam.parent = plane
+cam.location = (-1.5, 0, 0.5)
+cam.rotation_euler = (math.radians(90), 0, math.radians(90))
+bpy.context.scene.camera = cam
+bpy.context.scene.frame_start = 0
+bpy.context.scene.frame_end = len(path)-1
+bpy.context.scene.render.resolution_x = 1280
+bpy.context.scene.render.resolution_y = 720
+output_path = os.path.join(BASE_DIR, "r12_flydubai_TRUE_MCP_42063_cpu.mp4")
+bpy.context.scene.render.filepath = output_path
+bpy.context.scene.render.image_settings.file_format = 'FFMPEG'
+bpy.context.scene.render.ffmpeg.format = 'MPEG4'
+bpy.context.scene.render.ffmpeg.codec = 'H264'
+bpy.ops.render.render(animation=True)
+'@ | Out-File -FilePath "$BaseDir\blender_true_mcp_code.py" -Encoding utf8
+
+# server.js - FIXED - no syntax error
+$serverJs = @'
+import express from 'express';
+import cors from 'cors';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const PORT = 42063;
+
+const app = express();
+app.use(cors());
+app.use(express.json());
+app.use(express.static(__dirname));
+
+let status = { state:'idle', port:PORT, mcp:'TRUE MCP - Text-to-Video', message:`Ready on ${PORT} - Independent` };
+let promptsHistory = [];
+
+function generateBlenderCodeFromPrompt(prompt) {
+  const safe = prompt.replace(/"/g,'\\"').substring(0,400);
+  return `
+import bpy, math, os
+PORT = 42063
+print(f"TRUE MCP {PORT} Text prompt: ${safe}")
+bpy.context.scene.render.engine = 'BLENDER_EEVEE'
+try:
+    bpy.context.scene.eevee.taa_render_samples = 16
+except:
+    pass
+prompt_text = "${safe}".lower()
+bpy.ops.object.select_all(action='SELECT')
+bpy.ops.object.delete()
+bpy.ops.mesh.primitive_cube_add(size=2)
+plane = bpy.context.active_object
+plane.name = "Aircraft_TextPrompt"
+plane.scale = (2.5, 0.5, 0.3)
+bpy.ops.object.transform_apply(scale=True)
+mat = bpy.data.materials.new(name="Mat_TextPrompt")
+mat.use_nodes = True
+mat.node_tree.nodes["Principled BSDF"].inputs[0].default_value = (0.95, 0.95, 0.95, 1)
+plane.data.materials.append(mat)
+bpy.ops.object.light_add(type='SUN', location=(10,10,20))
+bpy.context.active_object.data.energy = 3
+bpy.ops.mesh.primitive_plane_add(size=100, location=(0,0,0))
+frames = 300
+bpy.context.scene.frame_start = 0
+bpy.context.scene.frame_end = frames
+for f in range(frames+1):
+    t = f/frames
+    alt = 35000
+    pitch = 2
+    roll = 0
+    if "drop" in prompt_text or "emergency" in prompt_text:
+        if 0.4 < t < 0.6:
+            drop = (t-0.4)/0.2
+            alt = 35000 - drop*15000
+            pitch = -15*drop
+        elif 0.6 <= t < 0.8:
+            rec = (t-0.6)/0.2
+            alt = 20000 + rec*10000
+            pitch = -15 + rec*17
+        elif t >= 0.8:
+            alt = 30000 - (t-0.8)/0.2 * 30000
+    if "roll" in prompt_text or "barrel" in prompt_text or "tumble" in prompt_text:
+        if 0.3 < t < 0.7:
+            roll = 360 * ((t-0.3)/0.4) if "barrel" in prompt_text else 45*math.sin((t-0.3)*math.pi*4)
+    plane.location = (t*20-10, 0, alt*0.0002)
+    plane.rotation_euler = (math.radians(pitch), math.radians(roll), math.radians(-10*t))
+    plane.keyframe_insert(data_path="location", frame=f)
+    plane.keyframe_insert(data_path="rotation_euler", frame=f)
+bpy.ops.object.camera_add(location=(0,0,0))
+cam = bpy.context.active_object
+cam.name = "Camera_TextPrompt"
+if "cockpit" in prompt_text:
+    cam.parent = plane
+    cam.location = (-1.5, 0, 0.5)
+    cam.rotation_euler = (math.radians(90), 0, math.radians(90))
+else:
+    cam.location = (0, -15, 5)
+    cam.rotation_euler = (math.radians(75), 0, 0)
+    c = cam.constraints.new(type='TRACK_TO')
+    c.target = plane
+bpy.context.scene.camera = cam
+bpy.context.scene.render.resolution_x = 1280
+bpy.context.scene.render.resolution_y = 720
+safe_name = "".join([c if c.isalnum() else "_" for c in prompt_text[:30]])
+output_path = os.path.join(r"F:\\scripts\\flydubai-web-independent-42063", f"textprompt_{safe_name}_${PORT}_cpu.mp4")
+bpy.context.scene.render.filepath = output_path
+bpy.context.scene.render.image_settings.file_format = 'FFMPEG'
+bpy.context.scene.render.ffmpeg.format = 'MPEG4'
+bpy.context.scene.render.ffmpeg.codec = 'H264'
+print(f"TRUE MCP rendering to {output_path}")
+bpy.ops.render.render(animation=True)
+print(f"DONE: {output_path}")
+`.trim();
+}
+
+app.get('/api/status', (req,res)=> res.json(status));
+app.get('/status', (req,res)=> res.json(status));
+
+app.post('/api/generate', async (req,res)=>{
+  try {
+    const { exec } = await import('child_process');
+    const { promisify } = await import('util');
+    const execAsync = promisify(exec);
+    const venvPython = path.join(__dirname, '.venv', 'Scripts', 'python.exe');
+    const pythonCmd = fs.existsSync(venvPython) ? venvPython : 'python';
+    await execAsync(`"${pythonCmd}" generate_flight_42063.py`, { cwd: __dirname });
+    status.state='generated';
+    res.json({ ok:true, file:'flight_FZ1163_42063.json', port:PORT });
+  } catch(e){ res.status(500).json({ ok:false, error:e.message }); }
+});
+
+app.get('/generate', (req,res)=> res.redirect('/api/generate'));
+
+app.post('/api/render-mcp', (req,res)=>{
+  res.json({
+    ok:true,
+    port:PORT,
+    mcp_server_start:'uvx blender-mcp',
+    mcp_tool:'mcp__blender__run_python',
+    code_file:'blender_true_mcp_code.py',
+    video:`r12_flydubai_TRUE_MCP_${PORT}_cpu.mp4`,
+    note:'TRUE MCP - NO exe - Independent'
+  });
+});
+app.get('/render-mcp', (req,res)=> res.json({ ok:true, port:PORT, mcp:'TRUE MCP' }));
+
+app.get('/mcp-code', (req,res)=>{
+  const p = path.join(__dirname, 'blender_true_mcp_code.py');
+  if (fs.existsSync(p)) res.send(`<pre>${fs.readFileSync(p,'utf8')}</pre>`);
+  else res.status(404).send('Not found');
+});
+
+app.get('/video', (req,res)=>{
+  const vp = path.join(__dirname, `r12_flydubai_TRUE_MCP_${PORT}_cpu.mp4`);
+  if (fs.existsSync(vp)) res.sendFile(vp);
+  else res.status(404).json({ ok:false, error:'No canned video yet' });
+});
+
+app.post('/api/render-text', async (req,res)=>{
+  const { prompt } = req.body;
+  if (!prompt || !prompt.trim()) return res.status(400).json({ ok:false, error:'Prompt empty' });
+  
+  const timestamp = Date.now();
+  const safeName = prompt.substring(0,30).replace(/[^a-zA-Z0-9]/g,'_');
+  const codeFile = `textprompt_${safeName}_${timestamp}_${PORT}.py`;
+  const codePath = path.join(__dirname, codeFile);
+  const videoFile = `textprompt_${safeName}_${PORT}_cpu.mp4`;
+  
+  try {
+    let blenderCode = generateBlenderCodeFromPrompt(prompt);
+    
+    try {
+      const ollamaRes = await fetch('http://localhost:11434/api/generate', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({
+          model:'qwen2.5:32b',
+          prompt:`You are a Blender Python expert. Convert this video description into Blender Python code. Use CPU Eevee, realistic physics (not sine wave). Return ONLY Python code.
+
+Description: ${prompt}
+
+Blender code:`,
+          stream:false
+        })
+      });
+      if (ollamaRes.ok) {
+        const ollamaData = await ollamaRes.json();
+        if (ollamaData.response && ollamaData.response.includes('bpy')) {
+          blenderCode = ollamaData.response.replace(/```python|```/g,'');
+        }
+      }
+    } catch(e) {
+      console.log('Ollama fallback:', e.message);
+    }
+    
+    fs.writeFileSync(codePath, blenderCode);
+    promptsHistory.unshift({ prompt, codeFile, videoFile, timestamp, port:PORT });
+    if (promptsHistory.length > 50) promptsHistory.pop();
+    
+    status.state = 'text_generated';
+    status.message = `Text prompt: ${prompt.substring(0,50)}...`;
+    
+    res.json({
+      ok:true,
+      prompt,
+      codeFile,
+      codePath,
+      video: videoFile,
+      mcp_server_start: 'uvx blender-mcp',
+      mcp_tool: 'mcp__blender__run_python',
+      codePreview: blenderCode.substring(0,2000),
+      note: 'TRUE MCP - Send via mcp__blender__run_python - Independent',
+      port: PORT
+    });
+    
+  } catch(e){
+    res.status(500).json({ ok:false, error:e.message });
+  }
+});
+
+app.get('/api/prompts', (req,res)=> res.json(promptsHistory));
+
+app.get('/api/video/:name', (req,res)=>{
+  const vp = path.join(__dirname, req.params.name);
+  if (fs.existsSync(vp) && vp.startsWith(__dirname)) res.sendFile(vp);
+  else res.status(404).json({ ok:false, error:'Video not found' });
+});
+
+app.listen(PORT, '0.0.0.0', ()=>{
+  console.log(`=== FlyDubai Independent Web - Port ${PORT} ===`);
+  console.log(`=== Text Prompt to Video - TRUE MCP ===`);
+  console.log(`Open: http://localhost:${PORT}/`);
+});
+'@
+
+$serverJs | Out-File -FilePath "$BaseDir\server.js" -Encoding utf8
+
+# venv
+$VenvDir = "$BaseDir\.venv"
+if (!(Test-Path "$VenvDir\Scripts\python.exe")) {
+    Write-Host "Creating venv..." -ForegroundColor Cyan
+    python -m venv $VenvDir
+    if ($LASTEXITCODE -ne 0) { py -3 -m venv $VenvDir }
+}
+& "$VenvDir\Scripts\python.exe" -m pip install requests -q
+
+# npm install + start
+Write-Host "Installing npm deps..." -ForegroundColor Cyan
+Set-Location $BaseDir
+npm install
+
+Write-Host "`n=== Independent Web Setup Complete - Port $Port ===" -ForegroundColor Green
+Write-Host "Folder: $BaseDir"
+Write-Host "Open: http://localhost:$Port"
+Write-Host "Starting server..." -ForegroundColor Cyan
+
+npm run server

@@ -1,0 +1,48 @@
+﻿@echo off
+echo === Fixing paths and restarting ===
+echo.
+
+REM 1. Move fixed file to correct place if downloaded to F:\scripts
+if exist "F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1" (
+  echo Moving fixed doc-sync to meta-ai-jobs...
+  copy /Y "F:\scripts\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1" "F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1"
+)
+
+REM 2. Kill orphans again
+echo Killing orphans...
+powershell -Command "Get-Process powershell -ErrorAction SilentlyContinue | Where-Object { $_.StartTime -lt (Get-Date).AddMinutes(-10) } | Stop-Process -Force -ErrorAction SilentlyContinue"
+
+REM 3. Ensure folders
+mkdir "F:\scripts\meta-ai-jobs\logs" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\to-append" 2>nul
+mkdir "F:\scripts\meta-ai-jobs\results" 2>nul
+
+REM 4. Start fresh loops - from correct location
+echo Starting doc-sync FIXED...
+powershell -ExecutionPolicy Bypass -NoProfile -WindowStyle Minimized -File "F:\scripts\meta-ai-jobs\doc-sync-meta-ai-DOC_ONLY-FIXED.ps1"
+
+timeout /t 3 >nul
+
+echo Starting helper...
+powershell -ExecutionPolicy Bypass -NoProfile -WindowStyle Minimized -File "F:\scripts\meta-ai-jobs\MetaAI_AHK_Helper_DOC_ONLY.ps1"
+
+echo.
+echo Both started. Waiting 10 sec then checking...
+timeout /t 10 >nul
+
+echo.
+echo -- Logs --
+type "F:\scripts\meta-ai-jobs\logs\doc-sync.log" 2>nul | more
+echo.
+echo -- Cache exists? --
+if exist "F:\scripts\meta-ai-jobs\exchange-cache.txt" (
+  echo YES - Cache exists:
+  powershell -Command "(Get-Item 'F:\scripts\meta-ai-jobs\exchange-cache.txt').Length"
+) else (
+  echo NO - Cache still missing
+)
+echo.
+echo -- Running PowerShell count --
+powershell -Command "(Get-Process powershell -ErrorAction SilentlyContinue).Count"
+
+pause

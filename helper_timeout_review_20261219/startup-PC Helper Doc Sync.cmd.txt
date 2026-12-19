@@ -1,0 +1,2 @@
+﻿@echo off
+start "" /min powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "F:\code\pc-helper\doc-sync.ps1"

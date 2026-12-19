@@ -1,0 +1,10 @@
+﻿# D138 - correct syntax for your build
+Write-Host "=== 1. Dump full config (timeout/output + web provider) ==="
+dsh --profile web --dump-config | Out-File -FilePath "F:\scripts\d136_dump.json"
+Get-Content "F:\scripts\d136_dump.json" | Select-String -Pattern "shell|timeout|output|max|web|search|provider|schedule" -Context 0,8
+
+Write-Host "`n=== 2. Web app flags ==="
+dsh --profile web -- --help
+
+Write-Host "`n=== 3. Actual plugin files in profiles\web ==="
+Get-ChildItem "C:\Users\Tarri\.dsh\profiles\web" -Recurse | Select-Object Name, FullName | Select-Object -First 20

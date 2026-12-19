@@ -1,0 +1,58 @@
+﻿# D136 - Video Studio QC loop config-walk (fixed D135)
+# Read-only inspection - no writes
+# Fixes: $home is read-only, renamed to $homeDir
+
+$ErrorActionPreference = "Continue"
+$timestamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+Write-Host "=== D136 START $timestamp ==="
+
+# 1. dsh --help
+Write-Host "`n--- 1. dsh --help ---"
+try {
+    dsh --help
+} catch {
+    Write-Host "dsh not in PATH, trying npx:"
+    npx @deepseek-ai/dsh --help
+}
+
+# 2. Config homes - FIXED VARIABLE NAME
+Write-Host "`n--- 2. Config homes walk ---"
+$homeDirs = @()
+$possibleHomes = @(
+    "$env:USERPROFILE\.dsh",
+    "$env:APPDATA\dsh",
+    "$PWD\.dsh"
+)
+
+foreach ($homeDir in $possibleHomes) {
+    if (Test-Path $homeDir) {
+        Write-Host "FOUND: $homeDir"
+        $homeDirs += $homeDir
+    }
+}
+
+# 3. Web search provider / fields
+Write-Host "`n--- 3. Web search provider ---"
+foreach ($currentHomeDir in $homeDirs) {
+    Write-Host "`nScanning: $currentHomeDir"
+    $configFiles = Get-ChildItem -Path $currentHomeDir -Recurse -File -Include "*.json","*.yaml" -ErrorAction SilentlyContinue | Select-Object -First 20
+    foreach ($cfgFile in $configFiles) {
+        $content = Get-Content $cfgFile.FullName -Raw -ErrorAction SilentlyContinue
+        if ($content -match "web|search|provider|mcp") {
+            Write-Host "MATCH in $($cfgFile.FullName)"
+        }
+    }
+}
+
+# 4. Shell timeout / output limit
+Write-Host "`n--- 4. Shell timeout / output ---"
+foreach ($currentHomeDir in $homeDirs) {
+    foreach ($cfgFile in (Get-ChildItem -Path $currentHomeDir -Recurse -File -Include "*.json" -ErrorAction SilentlyContinue | Select-Object -First 20)) {
+        $content = Get-Content $cfgFile.FullName -Raw -ErrorAction SilentlyContinue
+        if ($content -match "shell|timeout|output") {
+            Write-Host "MATCH in $($cfgFile.FullName)"
+        }
+    }
+}
+
+Write-Host "`n=== D136 END ==="

@@ -1,0 +1,92 @@
+﻿$ErrorActionPreference = 'Continue'
+$log = 'F:\code\pc-helper\jarvis-start-result.txt'
+$lines = New-Object System.Collections.Generic.List[string]
+function L($m) { $lines.Add([string]$m) }
+
+Add-Type @"
+using System;
+using System.Text;
+using System.Runtime.InteropServices;
+public class WinEnum412 {
+  public delegate bool EnumProc(IntPtr h, IntPtr l);
+  [DllImport("user32.dll")] public static extern bool EnumWindows(EnumProc cb, IntPtr l);
+  [DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern int GetWindowText(IntPtr h, StringBuilder s, int n);
+  [DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern int GetClassName(IntPtr h, StringBuilder s, int n);
+  [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr h, out uint pid);
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int cmd);
+  [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr h, uint msg, IntPtr w, IntPtr l);
+}
+"@
+
+function Get-AllWindows {
+  $found = New-Object System.Collections.Generic.List[object]
+  $cb = [WinEnum412+EnumProc]{
+    param($h, $l)
+    $sb = New-Object System.Text.StringBuilder 512
+    [void][WinEnum412]::GetWindowText($h, $sb, 512)
+    $cb2 = New-Object System.Text.StringBuilder 256
+    [void][WinEnum412]::GetClassName($h, $cb2, 256)
+    $wpid = 0
+    [void][WinEnum412]::GetWindowThreadProcessId($h, [ref]$wpid)
+    $pname = ''
+    try { $pname = (Get-Process -Id $wpid -ErrorAction Stop).ProcessName } catch {}
+    $found.Add([pscustomobject]@{ Hwnd=$h; Title=$sb.ToString(); Class=$cb2.ToString(); Pid=[int]$wpid; Proc=$pname })
+    return $true
+  }
+  [void][WinEnum412]::EnumWindows($cb, [IntPtr]::Zero)
+  return $found
+}
+
+L '--- closing old console-launched Jarvis/ngrok instances ---'
+foreach ($w in (Get-AllWindows)) {
+  $isJarvis = ($w.Title -match '(?i)jarvis|ngrok') -or ($w.Proc -eq 'ngrok')
+  $isConsole = ($w.Class -eq 'ConsoleWindowClass') -or ($w.Class -eq 'CASCADIA_HOSTING_WINDOW_CLASS') -or ($w.Class -eq 'PseudoConsoleWindow')
+  if ($isJarvis -and $isConsole) {
+    [void][WinEnum412]::PostMessage($w.Hwnd, 0x0010, [IntPtr]::Zero, [IntPtr]::Zero)
+    L "CLOSE sent proc=$($w.Proc) pid=$($w.Pid) title=[$($w.Title)]"
+  }
+}
+Start-Sleep -Seconds 4
+
+$conn = Get-NetTCPConnection -LocalPort 8787 -State Listen -ErrorAction SilentlyContinue
+if ($conn) {
+  foreach ($c in $conn) { L "8787 STILL held by pid=$($c.OwningProcess) after close attempt" }
+} else {
+  L '8787 free - old instance gone'
+}
+
+L '--- hiding admin helper consoles (processes keep running) ---'
+foreach ($w in (Get-AllWindows)) {
+  if ($w.Title -match '(?i)Administrator:.*(Helper|Doc Sync)') {
+    [void][WinEnum412]::ShowWindow($w.Hwnd, 0)
+    L "HID admin console title=[$($w.Title)]"
+  }
+}
+
+L '--- starting services ---'
+foreach ($name in @('JarvisBot','JarvisNgrok','JarvisVoice')) {
+  try {
+    Start-Service -Name $name -ErrorAction Stop
+    L "Start-Service $name : ok"
+  } catch {
+    L "Start-Service $name : FAILED $($_.Exception.Message)"
+  }
+}
+Start-Sleep -Seconds 5
+foreach ($name in @('JarvisBot','JarvisNgrok','JarvisVoice')) {
+  $s = Get-Service -Name $name -ErrorAction SilentlyContinue
+  if ($s) { L "service $name status=$($s.Status) starttype=$($s.StartType)" }
+  else { L "service $name NOT FOUND" }
+}
+$conn2 = Get-NetTCPConnection -LocalPort 8787 -State Listen -ErrorAction SilentlyContinue
+if ($conn2) {
+  foreach ($c in $conn2) {
+    $pn = ''
+    try { $pn = (Get-Process -Id $c.OwningProcess -ErrorAction Stop).ProcessName } catch {}
+    L "8787 listening pid=$($c.OwningProcess) proc=$pn"
+  }
+} else {
+  L '8787 NOT listening after service start'
+}
+L 'PAYLOAD-DONE'
+[System.IO.File]::WriteAllLines($log, $lines)
