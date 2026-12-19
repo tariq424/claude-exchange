@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261219_004047_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-19T00:57:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162150,
+    "sha256":  "df4dcf441a98d5fab8e5a123b9294c840573aff7851c4418ac7c196d34b4c2f6",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3 Title: Wallpaper by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Wallpaper Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: light, bouncy dance groove, soft four-on-the-floor beat, warm synths, unobtrusive, loopable, ambient textures and slow cello, quiet background under narrator, steady no sudden loud peaks (Short bed). Claude decides include/exclude."
+}

@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261219_004047_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-19T00:56:59-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481995,
+    "sha256":  "3cebaf398fcc870279693a6570f96a670d93df4c6035ee10f2f5717389fc7247",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3 Title: Fluffing a Duck by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Fluffing a Duck Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: playful, cheeky pizzicato and woodblock sting, bright and quick, 15-20 seconds, electric piano and brushed drums, opening cue ending on a clean hit (Short hook). Claude decides include/exclude."
+}
