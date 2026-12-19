@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s6_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:19:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s6_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/donkey/",
+    "download_url":  "https://assets.mixkit.co/videos/11116/11116-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12,
+    "bytes":  4159661,
+    "sha256":  "2834ebbfd3c2e44f46d062f4b250198e8641cd3d6bbae2c95e474c7446d69713",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D751 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: donkey"
+}

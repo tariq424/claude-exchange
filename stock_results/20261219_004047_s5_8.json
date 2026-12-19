@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s5_8",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:19:19-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s5_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=donkey%20horse-like%20sheen",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-horses-walking-through-grass-3800/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  9.9,
+    "bytes":  3178976,
+    "sha256":  "801b35ac8384785a703bc1f11818f88534e99bf85a0c7c286bdb67d92d7319d5",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D751 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-horses-walking-through-grass-3800"
+}
