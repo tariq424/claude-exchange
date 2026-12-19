@@ -1,0 +1,40 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261219_004047_005620_10",
+ "created_at": "2026-12-19T00:56:20",
+ "job_id": "20261219_004047",
+ "requests": [
+  {
+   "request_id": "20261219_004047_s7_6_gen",
+   "beat": "s7_6",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "Mule team pulling a heavy wooden wagon up",
+   "shot": "Mule team pulling a heavy wooden wagon up a rutted dirt road through pine forest, low golden sunlight breaking through the trees, wide tracking shot from beside the road",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: Mule team pulling a heavy wooden wagon up a rutted dirt road through pine forest, low golden sunlight breaking through the trees, wide tracking shot from beside the road. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261219_004047\\assets\\s7_6_kodagen.jpg",
+   "batch": "20261219_004047_005620_10"
+  },
+  {
+   "request_id": "20261219_004047_short_b0_gen",
+   "beat": "b0",
+   "kind": "short",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A grey mule with long ears",
+   "shot": "A grey mule with long ears and a leather pack saddle stands on a rocky mountain trail at golden hour, dust lifting in the air, low angle from below the trail, hardworking and rugged mood",
+   "orient": "portrait",
+   "people_allowed": false,
+   "ask": "Generate one 9:16 portrait photorealistic picture: A grey mule with long ears and a leather pack saddle stands on a rocky mountain trail at golden hour, dust lifting in the air, low angle from below the trail, hardworking and rugged mood. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261219_004047\\assets\\short_b0_kodagen.jpg",
+   "batch": "20261219_004047_005620_10"
+  }
+ ]
+}
