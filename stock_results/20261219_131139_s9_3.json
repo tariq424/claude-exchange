@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s9_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:56:23-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s9_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=man%20desk%20coffee%20alone",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-young-man-working-6899/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.9,
+    "bytes":  4058938,
+    "sha256":  "457065dc95ca90c98679261cdcd691d5e923d9fe44bc433b3c814b11412c9879",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D806 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-a-young-man-working-6899"
+}

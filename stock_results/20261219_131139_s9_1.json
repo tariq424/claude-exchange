@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s9_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:55:53-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s9_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=yard%20sign%20tall%20grass",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-holds-grass-up-to-the-camera-5550/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8.5,
+    "bytes":  2691050,
+    "sha256":  "1dad7ef247909ef98b477e3be8d30d1aa5488a741dc498c204c2e418a1c783b0",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D806 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-woman-holds-grass-up-to-the-camera-5550"
+}

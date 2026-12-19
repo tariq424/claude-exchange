@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s8_7",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:55:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s8_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=aerial%20green%20field%20road",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-road-through-a-palm-tree-forest-8817/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  19.8,
+    "bytes":  6170634,
+    "sha256":  "1bb1dde791a943a3f9dc906b88d27fb9883dfdd5aee1d63399349691a3706d01",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D806 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-road-through-a-palm-tree-forest-8817"
+}
