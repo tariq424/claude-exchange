@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s1_6",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:10:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s1_6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=horse%20grazing%20on%20lush%20green%20pasture",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-horses-in-a-rainforest-5725/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  12.3,
+    "bytes":  3870144,
+    "sha256":  "73a7c853207e0dbe7bdef21b3a81d242a9730b9b418fec5970a314fe2458a72b",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D748 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-horses-in-a-rainforest-5725"
+}

@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s1_9",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:10:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s1_9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=horse%20drinking%20wooden%20trough",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-man-feeding-a-horse-5461/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  14.8,
+    "bytes":  4436121,
+    "sha256":  "3e91154bfa37db03b09a9496fe4bcecbca1dcce43c499625f1d3b95c8797b3dc",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D748 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-man-feeding-a-horse-5461"
+}
