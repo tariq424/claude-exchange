@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261219_004047_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-19T00:53:36-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162156,
+    "sha256":  "df4738cec5c008a952fe1723e7fb1da62a1e806731c4f6d39d45d8bfd03cd62f",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3 Title: Life of Riley by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Life of Riley Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: cheerful, sunny acoustic pop instrumental, ukulele, claps and glockenspiel, loopable, ambient textures and slow cello, quiet background under narrator, steady no sudden loud peaks (Long bed). Claude decides include/exclude."
+}
