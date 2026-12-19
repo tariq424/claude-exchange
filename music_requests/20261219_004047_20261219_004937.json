@@ -1,0 +1,19 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261219_004047_20261219_004937",
+ "job_id": "20261219_004047",
+ "requests": [
+  {
+   "request_id": "20261219_004047_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a playful, cheeky pizzicato and woodblock sting, bright and quick, 15-20 seconds, with electric piano and brushed drums. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: Horses, Donkeys, and the Weird Science of Mules.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261219_004047\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261219_004047_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: cheerful, sunny acoustic pop instrumental, ukulele, claps and glockenspiel, loopable, with ambient textures and a slow cello. It is quiet background music under a narrator for the whole of a narrated news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: Horses, Donkeys, and the Weird Science of Mules.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261219_004047\\assets\\music_long_bed.mp3"
+  }
+ ]
+}
