@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261219_131139_s0_0_primary",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a minimalist 3D diagram with a black display featuring a glowing yellow “16,” rectangular blocks, and the labels “HOUSE CHAMBER,” “A Lone Vote,” and “DESKS.” The prompt requested a realistic, empty congressional chamber with wooden desks, green leather chairs, and a red vote indicator. The actual chamber is missing, and the on-screen text and infographic violate the strict requirements.",
+    "reply":  "s0_0 | REJECT | The clip shows a minimalist 3D diagram with a black display featuring a glowing yellow “16,” rectangular blocks, and the labels “HOUSE CHAMBER,” “A Lone Vote,” and “DESKS.” The prompt requested a realistic, empty congressional chamber with wooden desks, green leather chairs, and a red vote indicator. The actual chamber is missing, and the on-screen text and infographic violate the strict requirements.",
+    "delivered_at":  "2026-12-19T14:11:22-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261219_131139\\build\\video_qc\\s0_0_stage.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\build\\video_qc\\s0_0_stage.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: REJECT REASON: The clip shows a minimalist 3D diagram with a black display featuring a glowing yellow “16,” rectangular blocks, and the labels “HOUSE CHAMBER,” “A Lone Vote,” and “DESKS.” The prompt requested a realistic, empty congressional chamber with wooden desks, green leather chairs, and a red vote indicator. The actual chamber is missing, and the on-screen text and infographic violate the strict requirements."
+}
