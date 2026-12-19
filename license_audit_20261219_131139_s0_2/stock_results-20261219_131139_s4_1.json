@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s4_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:47:02-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s4_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=smartphone%20social%20media",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-close-up-of-a-young-man-using-his-smartphone-6745/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.7,
+    "bytes":  4516616,
+    "sha256":  "492a77fb44d1e0f3c40dc4b51dabd27533487a6005be2f28eca60e0857b23dd7",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D803 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-close-up-of-a-young-man-using-his-smartphone-6745"
+}

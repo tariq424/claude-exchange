@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_short_b4",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:35:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\short_b4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=capitol%20corridor%20walking",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-two-men-hugging-and-walking-28/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.1,
+    "bytes":  4352570,
+    "sha256":  "fea51ba8d8afcaf5ccd7b408cd7652b11c7e8e8f06a7b17f64e8949f3b8c9ac1",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D800 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-two-men-hugging-and-walking-28"
+}

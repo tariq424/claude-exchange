@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s1_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:42:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s1_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hand%20robotic%20device",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-tattooed-hand-with-a-ring-and-a-tablet-2017/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.2,
+    "bytes":  3521014,
+    "sha256":  "4ca8defcb1e02583e6159609027a23ba9429e12787becaf01f78446846fa7cc6",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D802 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-tattooed-hand-with-a-ring-and-a-tablet-2017"
+}

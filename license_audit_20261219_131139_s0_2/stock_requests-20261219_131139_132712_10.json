@@ -1,0 +1,40 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261219_131139_132712_10",
+ "created_at": "2026-12-19T13:27:12",
+ "job_id": "20261219_131139",
+ "requests": [
+  {
+   "request_id": "20261219_131139_s6_8_gen",
+   "beat": "s6_8",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "A wooden gavel resting among scattered",
+   "shot": "A wooden gavel resting among scattered, unreadable official papers on a leather desk pad, dramatic side lighting casting long shadows",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: A wooden gavel resting among scattered, unreadable official papers on a leather desk pad, dramatic side lighting casting long shadows. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261219_131139\\assets\\s6_8_kodagen.jpg",
+   "batch": "20261219_131139_132712_10"
+  },
+  {
+   "request_id": "20261219_131139_s8_7_gen",
+   "beat": "s8_7",
+   "kind": "explainer",
+   "generate": true,
+   "want": "image",
+   "media": "image",
+   "query": "Aerial view of a vast green field",
+   "shot": "Aerial view of a vast green field with a single winding dirt road cutting through it, the sun low and casting long shadows",
+   "orient": "landscape",
+   "people_allowed": false,
+   "ask": "Generate one 16:9 landscape photorealistic picture: Aerial view of a vast green field with a single winding dirt road cutting through it, the sun low and casting long shadows. No text, no logos, no real known person.",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261219_131139\\assets\\s8_7_kodagen.jpg",
+   "batch": "20261219_131139_132712_10"
+  }
+ ]
+}

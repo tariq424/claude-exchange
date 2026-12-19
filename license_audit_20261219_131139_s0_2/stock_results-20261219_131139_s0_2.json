@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s0_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:36:13-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s0_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=man%20walking%20corridor",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-a-man-walking-on-a-sidewalk-toward-the-beach-7243/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.7,
+    "bytes":  6466853,
+    "sha256":  "de6d8350122c6125d0f8cba3bb2e7e0f6302e432d4b20d915a6081f44ba5a256",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D800 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-a-man-walking-on-a-sidewalk-toward-the-beach-7243"
+}

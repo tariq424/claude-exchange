@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s6_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:50:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s6_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=wood%20panel%20room",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-parents-preparing-their-baby-s-room-1212/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  26,
+    "bytes":  8263584,
+    "sha256":  "01fe96e92a508a76798d26cecfa1ea6dd1862f600059791647cf16e2209c0e8a",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D804 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-parents-preparing-their-baby-s-room-1212"
+}

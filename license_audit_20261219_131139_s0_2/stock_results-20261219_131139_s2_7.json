@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s2_7",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:43:31-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s2_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=federal%20building%20washington",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-people-walking-around-a-white-building-3853/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12.7,
+    "bytes":  3949402,
+    "sha256":  "445c77385dc8e84b8f58f91a34d89721aee2b464c6d7d63fd9aab913fddabef0",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D802 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-people-walking-around-a-white-building-3853"
+}

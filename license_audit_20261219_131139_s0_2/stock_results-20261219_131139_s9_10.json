@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s9_10",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:56:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s9_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=brass%20bell%20shelf",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-office-shelf-decorated-with-christmas-decorations-7026/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.6,
+    "bytes":  3042459,
+    "sha256":  "37d3cc6f51226bd6413e6b1d090d3ee5358bcd38c6805fa11118d32e82d71f50",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D806 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-office-shelf-decorated-with-christmas-decorations-7026"
+}

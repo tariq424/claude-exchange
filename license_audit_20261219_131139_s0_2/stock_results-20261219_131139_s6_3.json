@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s6_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:50:27-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s6_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=phone%20handset%20office",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-worried-woman-talking-on-phone-in-city/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.5,
+    "bytes":  5863755,
+    "sha256":  "651154659fc0a743ee9992273c6ff3f72a52b355f43a6725126916727bdecd18",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D804 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-worried-woman-talking-on-phone-in-city"
+}

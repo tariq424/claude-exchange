@@ -1,0 +1,970 @@
+﻿D816 licence audit job 20261219_131139 beat s0_2
+Job folder: F:\videos_test\jobs\20261219_131139
+Total files: 2425
+
+RELEVANT FILES
+F:\videos_test\jobs\20261219_131139\assets\s0_0_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s0_2_checkframe.jpg
+F:\videos_test\jobs\20261219_131139\assets\s0_2_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s0_4_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s0_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s0_8_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s10_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s10_2_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s1_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s1_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s1_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s2_11_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s2_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s2_5_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s2_7_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s2_9_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s3_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s3_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s3_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s3_8_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s4_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s4_2_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s4_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s5_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s6_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s6_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s6_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s6_8_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s7_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s7_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s7_7_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s8_11_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s8_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s8_7_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s8_8_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s9_10_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s9_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s9_3_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s9_6_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\s9_8_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\short_b0_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\short_b2_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\short_b4_stock.mp4
+F:\videos_test\jobs\20261219_131139\assets\short_b8_stock.mp4
+F:\videos_test\jobs\20261219_131139\build\provenance.json
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json
+F:\videos_test\jobs\20261219_131139\build\stock_prefetch.json
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json
+F:\videos_test\jobs\20261219_131139\build\conveyor\clips\s0_2.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s0_8\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s0_8\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s1_6\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s1_6\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s2_11\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s2_11\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s2_3\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s2_3\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s5_3\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s5_3\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s6_3\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s6_3\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s6_6\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s6_6\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s9_3\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s9_3\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s9_8\stock.mp4
+F:\videos_test\jobs\20261219_131139\build\conveyor\work\s9_8\stock_qa.jpg
+F:\videos_test\jobs\20261219_131139\build\conveyor_flow\s0_2.jpg
+F:\videos_test\jobs\20261219_131139\build\public\img\s0_2_still.jpg
+F:\videos_test\jobs\20261219_131139\build\public\vid\s0_2.mp4
+F:\videos_test\jobs\20261219_131139\build\public\vid\s10_1_stock.mp4
+F:\videos_test\jobs\20261219_131139\edit\previews\s0_2_1797722865.mp4
+F:\videos_test\jobs\20261219_131139\edit\previews\s0_2_1797723065.mp4
+F:\videos_test\jobs\20261219_131139\edit\previews\s0_2_1797723175.mp4
+F:\videos_test\jobs\20261219_131139\longedit\short\current\s0_2_0.mp4
+F:\videos_test\jobs\20261219_131139\longedit\short\review\stock_s0_2_m1.json
+F:\videos_test\jobs\20261219_131139\short\provenance.json
+F:\videos_test\jobs\20261219_131139\voice\s0_2.wav
+
+TEXT EVIDENCE HITS
+F:\videos_test\jobs\20261219_131139\licenses.json:85: "tag": "ARCHIVE · Wikimedia Commons · Public domain · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:86: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:87: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:88: "credit": "United States House of Representatives o · Wikimedia Commons · Public domain"
+F:\videos_test\jobs\20261219_131139\licenses.json:185: "tag": "ARCHIVE · Wikimedia Commons · CC BY 3.0 · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:186: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:187: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:188: "credit": "division, CSIRO · Wikimedia Commons · CC BY 3.0 · modified"
+F:\videos_test\jobs\20261219_131139\licenses.json:427: "src": "http://127.0.0.1:42020/files/20261219_131139/longedit/short/current/s0_2_0.mp4",
+F:\videos_test\jobs\20261219_131139\licenses.json:1040: "tag": "ARCHIVE · Wikimedia Commons · Public domain · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:1041: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1042: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:1043: "credit": "FBI Records: The Vault · Wikimedia Commons · Public domain"
+F:\videos_test\jobs\20261219_131139\licenses.json:1104: "tag": "ARCHIVE · Wikimedia Commons · Public domain · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:1105: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1106: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:1107: "credit": "Thomas Massie · Wikimedia Commons · Public domain"
+F:\videos_test\jobs\20261219_131139\licenses.json:1204: "tag": "ARCHIVE · Wikimedia Commons · Public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1205: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1206: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:1207: "credit": "Venezolana de Televisión · Wikimedia Commons · Public domain"
+F:\videos_test\jobs\20261219_131139\licenses.json:1331: "tag": "ARCHIVE · Wikimedia Commons · Public domain · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:1332: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1333: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:1334: "credit": "U.S. Department of Defense Current Photo · Wikimedia Commons · Public domain"
+F:\videos_test\jobs\20261219_131139\licenses.json:1404: "tag": "ARCHIVE · Wikimedia Commons · CC BY-SA 2.0 · CAMERA",
+F:\videos_test\jobs\20261219_131139\licenses.json:1405: "kind": "stock / public domain",
+F:\videos_test\jobs\20261219_131139\licenses.json:1406: "basis": "see license",
+F:\videos_test\jobs\20261219_131139\licenses.json:1407: "credit": "Gage Skidmore from Surprise, AZ, United  · Wikimedia Commons · CC BY-SA 2.0 · modified"
+F:\videos_test\jobs\20261219_131139\licenses.json:1660: "credit": "Mixkit · Mixkit License"
+F:\videos_test\jobs\20261219_131139\log.txt:8: [13:12:45]   precheck stock: ready - keys: PEXELS_API_KEY, PIXABAY_API_KEY
+F:\videos_test\jobs\20261219_131139\log.txt:49: [13:14:55] Checking the script against the transcript (names, attributions, claims)...
+F:\videos_test\jobs\20261219_131139\log.txt:91: [13:15:30]     fixed: Adjusted 'one of the hosts' to explicit attribution to Massie for the 'lightning in a bottle' remark, since the transcript clearly presents
+F:\videos_test\jobs\20261219_131139\log.txt:94: [13:15:34]     fixed: Removed the phrased attribution 'in his words' because Hegseth's exact statement is not in the transcript.
+F:\videos_test\jobs\20261219_131139\log.txt:114: [13:16:03]     fixed: Removed the attribution of 'Trump disappointment syndrome' vs. 'Trump derangement syndrome' to Massie as if directly quoted — the transcript
+F:\videos_test\jobs\20261219_131139\log.txt:122: [13:16:11]     sources: https://www.congress.gov/member/thomas-massie/M001184, https://www.congress.gov/member/thomas-massie/M001184, https://www.congress.gov/member/thomas-massie/M001184, https://massie.house.gov/vote-record
+F:\videos_test\jobs\20261219_131139\log.txt:131: [13:16:27]     sources: https://en.wikipedia.org/wiki/Thomas_Massie, https://massie.house.gov/about, https://massie.house.gov/about, https://massie.house.gov/about
+F:\videos_test\jobs\20261219_131139\log.txt:143: [13:16:47]     sources: https://www.chinadaily.com.cn/a/202612/19/WS6934f5f1a310d6866eb2f5c8.html, https://clerk.house.gov/Votes/2026379, https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions, https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions
+F:\videos_test\jobs\20261219_131139\log.txt:150: [13:16:57]   punch-up s6 (deepseek-v4-pro): Nothing says relevance like a doomed vote that only C-SPAN viewers will remember.
+F:\videos_test\jobs\20261219_131139\log.txt:179: [13:18:44] Director long s0_2: context; source not selected; Background framing of Massie's arrival in Washington and libertarian identity.
+F:\videos_test\jobs\20261219_131139\log.txt:294: [13:19:21] Checking the Short against the source (names, attributions, numbers)...
+F:\videos_test\jobs\20261219_131139\log.txt:298: [13:19:25]     fixed: Changed "got him called" to "got him branded" and "by Trump" to "by Donald Trump" for tone and to match the quote attribution.
+F:\videos_test\jobs\20261219_131139\log.txt:300: [13:19:25]     fixed: Charts: added quotation marks around the quote text to match the standard attribution format.
+F:\videos_test\jobs\20261219_131139\log.txt:317: [13:19:45]     fixed: Corrected 'Trump-backed farmer Ed Gallrein beat Massie in the primary by about ten points' to keep the attribution to the transcript's wordi
+F:\videos_test\jobs\20261219_131139\log.txt:325: [13:19:53]     fixed: Chart objects left unchanged; quote attribution and stat values are consistent with the transcript.
+F:\videos_test\jobs\20261219_131139\log.txt:363: [13:20:42]     b1 analysis: Our take: the engineering résumé gets held up as proof of integrity, which is generous—twenty-nine patents is a lot of license plate mounts, | joke: With all due respect: the man who built touch-feedback hardware spent a decade proving he is impossible to steer
+F:\videos_test\jobs\20261219_131139\log.txt:411: [13:20:54] Director long s0_2: context; source not selected; Background framing of Massie's arrival in Washington and libertarian identity.
+F:\videos_test\jobs\20261219_131139\log.txt:532: [13:24:51]   open sources: 44 licence-checked item(s) for 6 of 10 beat(s) from 64 link(s) + archive searches in 181s (short/open_sources.json) - the rungs use them first
+F:\videos_test\jobs\20261219_131139\log.txt:543: [13:26:37]   round 2 b0: no licence-checked, matching media at https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg - keeps its round-1 shot
+F:\videos_test\jobs\20261219_131139\log.txt:546: [13:26:44] Stock footage: searching for 1 slot(s) (Pexels, Pixabay)...
+F:\videos_test\jobs\20261219_131139\log.txt:554: [13:27:09]   b10: 1/1 clip(s): Pexels: The frames depict star trails in the night sk
+F:\videos_test\jobs\20261219_131139\log.txt:556: [13:27:12] Stock requests: 57 beat(s) not asked - folded into a neighbour's picture: s0_1 (folded into s0_0), s0_3 (folded into s0_2), s0_5 (folded into s0_4), s0_7 (folded into s0_6), s1_0 (folded into s1_1), s1_2 (folded into s1_1), s1_5 (folded into s1_6), s1_7 (folded into s1_6), s2_0 (folded into s2_1), s2_2 (folded into s2_1), s2_4 (folded into s2_3), s2_6 (folded into s2_5), s2_8 (folded into s2_7), s2_10 (folded into s2_9), s3_0 (folded into s3_1), s3_2 (folded into s3_1), s3_4 (folded into s3_3), s3_5 (folded into s3_6), s3_7 (folded into s3_6), s3_9 (folded into s3_8)
+F:\videos_test\jobs\20261219_131139\log.txt:1113: [13:51:36] Director long s0_2: context; source not selected; Lists votes and outcomes, but no source cue demonstrates a specific visual event.
+F:\videos_test\jobs\20261219_131139\log.txt:1143: [13:51:37] Director long s6_8: joke; source not selected; Wry humorous observation about C-SPAN relevance.
+F:\videos_test\jobs\20261219_131139\log.txt:1162: [13:52:40] Stock requests: 57 beat(s) not asked - folded into a neighbour's picture: s0_1 (folded into s0_0), s0_3 (folded into s0_2), s0_5 (folded into s0_4), s0_7 (folded into s0_6), s1_0 (folded into s1_1), s1_2 (folded into s1_1), s1_5 (folded into s1_6), s1_7 (folded into s1_6), s2_0 (folded into s2_1), s2_2 (folded into s2_1), s2_4 (folded into s2_3), s2_6 (folded into s2_5), s2_8 (folded into s2_7), s2_10 (folded into s2_9), s3_0 (folded into s3_1), s3_2 (folded into s3_1), s3_4 (folded into s3_3), s3_5 (folded into s3_6), s3_7 (folded into s3_6), s3_9 (folded into s3_8)
+F:\videos_test\jobs\20261219_131139\log.txt:1173: [13:54:32]   photos of 'Thomas Massie': 18 openly licensed candidate(s)
+F:\videos_test\jobs\20261219_131139\log.txt:1180: [13:54:55] Asset Bible: Thomas Massie: not in the source and no licensed photo - no picture (never an AI lookalike)
+F:\videos_test\jobs\20261219_131139\log.txt:1181: [13:54:56]   photos of 'Donald Trump': 16 openly licensed candidate(s)
+F:\videos_test\jobs\20261219_131139\log.txt:1188: [13:55:09] Asset Bible: Donald Trump: not in the source and no licensed photo - no picture (never an AI lookalike)
+F:\videos_test\jobs\20261219_131139\log.txt:1189: [13:55:10]   photos of 'Pete Hegseth': 9 openly licensed candidate(s)
+F:\videos_test\jobs\20261219_131139\log.txt:1190: [13:55:24]   photo OK: Pete Hegseth by Gage Skidmore - Gage Skidmore, CC BY-SA 3.0 (Openverse/wikimedia; other)
+F:\videos_test\jobs\20261219_131139\log.txt:1191: [13:55:24] Asset Bible: Pete Hegseth = an openly licensed photo (Photo: Gage Skidmore / CC BY-SA 3.0)
+F:\videos_test\jobs\20261219_131139\log.txt:1192: [13:55:25]   photos of 'Ed Gallrein': 20 openly licensed candidate(s)
+F:\videos_test\jobs\20261219_131139\log.txt:1198: [13:56:05]   photo OK: Ed Gallrein (55505179886) - Gage Skidmore, CC BY-SA 4.0 (Openverse/wikimedia; ground)
+F:\videos_test\jobs\20261219_131139\log.txt:1199: [13:56:05] Asset Bible: Ed Gallrein = an openly licensed photo (Photo: Gage Skidmore / CC BY-SA 4.0)
+F:\videos_test\jobs\20261219_131139\log.txt:1266: [14:01:48] Director long s0_2: context; source not selected; No cue supplied to demonstrate the March 2025 or defense secretary votes; these are historical claims without source support.
+F:\videos_test\jobs\20261219_131139\log.txt:1296: [14:01:48] Director long s6_8: joke; source not selected; The C-SPAN line is a joke.
+F:\videos_test\jobs\20261219_131139\log.txt:1316: [14:01:52] Director long s0_2: context; source not selected; No cue supplied to demonstrate the March 2025 or defense secretary votes; these are historical claims without source support.
+F:\videos_test\jobs\20261219_131139\log.txt:1353: [14:01:57] Director long s6_8: joke; source not selected; The C-SPAN line is a joke.
+F:\videos_test\jobs\20261219_131139\log.txt:1381: [14:04:22]   s0_0: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1386: [14:04:33]     stock Pexels px5700366: mostly text (A sign in a window that reads 'YOU CAN'T STOP OUR VOICE. YOU VOTE. WE WIN.')
+F:\videos_test\jobs\20261219_131139\log.txt:1387: [14:04:36]     stock Pixabay pb19600: fit 0/3, needs 2 (A close-up of a chess game with hands and a chess clock, not a U.S. House chamber vote indicator.)
+F:\videos_test\jobs\20261219_131139\log.txt:1394: [14:04:42]     stock Pexels px4669328: mostly text (A close-up of a sign with the word 'VOTE' in large letters, with a finger pointing at the 'E'.)
+F:\videos_test\jobs\20261219_131139\log.txt:1452: [14:14:14]   s0_4: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1454: [14:14:21]     stock Pexels px4474272: does not clearly show empty U.S. House seat (A large, empty U.S. House chamber with rows of seats and a single empty chair at the end of a long curved row, illuminated by a shaft of lig)
+F:\videos_test\jobs\20261219_131139\log.txt:1455: [14:14:23]     stock Pixabay pb37417: fit 0/3, needs 2 (A single empty swing hanging from chains in an outdoor setting.)
+F:\videos_test\jobs\20261219_131139\log.txt:1456: [14:14:29]     stock Pexels px4474268: does not clearly show empty U.S. House seat (A large, ornate room with rows of wooden desks and chairs, resembling a legislative chamber, with a single empty chair at the end of a long )
+F:\videos_test\jobs\20261219_131139\log.txt:1482: [14:16:34]   s0_6: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1484: [14:16:42]     stock Pexels px26775114: fit 0/3, needs 2 (A wide shot of a cityscape with hills in the foreground and a cloudy sky in the background. The city appears to be a large urban area with n)
+F:\videos_test\jobs\20261219_131139\log.txt:1485: [14:16:44]     stock Pixabay pb278750: does not clearly show U.S. Capitol storm clouds (Storm clouds gather above a mountainous landscape, creating a dramatic and foreboding atmosphere.)
+F:\videos_test\jobs\20261219_131139\log.txt:1486: [14:16:50]     stock Pexels px26775135: fit 0/3, needs 2 (A wide aerial view of a cityscape with mountains in the background, under a cloudy sky. There are no visible people or specific landmarks th)
+F:\videos_test\jobs\20261219_131139\log.txt:1497: [14:17:12]   s1_1: Muse's stock clip is here (Mixkit, Mixkit License)
+F:\videos_test\jobs\20261219_131139\log.txt:1501: [14:17:24]     stock Pexels px34539253: does not clearly show MIT neoclassical campus building (A grand, illuminated building with classical architecture, likely a government or historical institution, at night.)
+F:\videos_test\jobs\20261219_131139\log.txt:1503: [14:17:29]     stock Pixabay pb43795: does not clearly show MIT neoclassical campus building (People sitting on a stone bench in front of the Royal Liver Building and the Port of Liverpool Building in Liverpool, England.)
+F:\videos_test\jobs\20261219_131139\log.txt:1505: [14:17:37]     stock Pexels px35691268: does not clearly show MIT neoclassical campus building (A grand, neoclassical building with steps leading up to it, likely a government or institutional building, under a clear sky with a few clou)
+F:\videos_test\jobs\20261219_131139\log.txt:1516: [14:18:04]   s1_3: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1518: [14:18:12]     stock Pexels px6153464: does not clearly show haptic feedback device PHANToM (A close-up of a hand interacting with a haptic feedback device, resembling the SensAble PHANToM.)
+F:\videos_test\jobs\20261219_131139\log.txt:1519: [14:18:14]     stock Pixabay pb1029: fit 0/3, needs 2 (A hand holding a white object in front of a red wall.)
+F:\videos_test\jobs\20261219_131139\log.txt:1520: [14:18:19]     stock Pexels px32386519: fit 0/3, needs 2 (A yellow robotic arm in a laboratory setting.)
+F:\videos_test\jobs\20261219_131139\log.txt:1531: [14:18:36]   s2_7: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1533: [14:18:44]     stock Pexels px29188207: does not clearly show federal office building Washington DC (The exterior of a federal office building in Washington, D.C., with a stone facade and classical columns.)
+F:\videos_test\jobs\20261219_131139\log.txt:1534: [14:18:48]     stock Pixabay pb364783: fit 0/3, needs 2 (A scenic view of a large body of water surrounded by lush green forests and cliffs. There are no federal office buildings or any indication )
+F:\videos_test\jobs\20261219_131139\log.txt:1535: [14:18:53]     stock Pexels px29188217: does not clearly show federal office building Washington DC (The exterior of a federal office building in Washington, D.C., with classical columns and a pediment, under a clear blue sky.)
+F:\videos_test\jobs\20261219_131139\log.txt:1547: [14:19:14]   s3_3: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1559: [14:19:40]   s3_6: Muse's stock clip is here (Mixkit, Mixkit License)
+F:\videos_test\jobs\20261219_131139\log.txt:1571: [14:20:05]   s3_8: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1585: [14:20:22]     sources: https://www.gettyimages.com/detail/news-photo/u-s-rep-marjorie-taylor-greene-and-rep-thomas-massie-walk-news-photo/2151767827, https://www.realclearpolitics.com/video/2023/03/29/dem_rep_bowman_blows_up_on_gop_rep_massie_for_saying_there_are_no_shootings_at_schools_where_teachers_have_guns.html, https://www.realclearpolitics.com/video/2023/03/29/dem_rep_bowman_blows_up_on_gop_rep_massie_for_saying_there_are_no_shootings_at_schools_where_teachers_have_guns.html, https://www.thehill.com/homenews/house/3911066-watch-lawmakers-get-into-heated-argument-over-gun-control-outside-house-floor/
+F:\videos_test\jobs\20261219_131139\log.txt:1621: [14:22:41]   s6_1: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1633: [14:23:09]   s10_2: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1644: [14:23:32]   s0_2: source: skipped: not primary-source evidence (role context): another creator's footage only as evidence
+F:\videos_test\jobs\20261219_131139\log.txt:1645: [14:23:33]   s0_2: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1647: [14:23:35]   s0_2: stock: failed (3s): stock off for this job (6 misses in a row, no hit)
+F:\videos_test\jobs\20261219_131139\log.txt:1649: [14:23:50]   s0_2: animated_still: fired (14s): animated still (push_in) from flow
+F:\videos_test\jobs\20261219_131139\log.txt:1650: [14:23:50]   s0_2: animated_still: video QC absent; next rung
+F:\videos_test\jobs\20261219_131139\log.txt:1653: [14:23:56]   s0_2: flow: fired (6s): animated still (push_in) from flow
+F:\videos_test\jobs\20261219_131139\log.txt:1654: [14:23:56]   s0_2: flow: video QC absent (already dropped once); keeping clip
+F:\videos_test\jobs\20261219_131139\log.txt:1655: [14:23:56] PROVENANCE long s0_2: role=context; rung=animated_still; assets=["build/conveyor/clips/s0_2.mp4"]; made with: [conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow
+F:\videos_test\jobs\20261219_131139\log.txt:1657: [14:23:56]   s0_8: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\log.txt:1658: [14:24:12]   s0_8: stock: fired (16s): Koda clip (Coverr, Coverr License): 1280x720 clip, 10.5s at real speed then its last frame pushed in for 6.4s
+F:\videos_test\jobs\20261219_131139\log.txt:1665: [14:24:26]   s1_6: Muse's stock clip is here (Coverr, Coverr License)
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:2: "\"United States House of Representatives chamber\" by United States House of Representatives or Office of the Speaker of the House, Public domain, via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:3: "\"CSIRO ScienceImage 11130 CSIROs colonoscopy simulator developed using the latest\" by division, CSIRO, CC BY 3.0 (modified: cropped, reframed), via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11130_CSIROs_colonoscopy_simulator_developed_using_the_latest_computer_gaming_technology.jpg",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:4: "\"Thomas Massie's Signature\" by Thomas Massie, Public domain, via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:5: "\"A mosaic of Jeffrey Epstein's released files\" by FBI Records: The Vault, Public domain, via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:6: "\"Presidenta Delcy Rodríguez sostiene reunión con el Secretario de Guerra de EE.UU\" by Venezolana de Televisión, Public domain, via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Presidenta_Delcy_Rodr%C3%ADguez_sostiene_reuni%C3%B3n_con_el_Secretario_de_Guerra_de_EE.UU._Pete_Hegseth.webm",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:7: "\"120306-D-BW835-116 (6962231263)\" by U.S. Department of Defense Current Photos, Public domain, via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:120306-D-BW835-116_(6962231263).jpg",
+F:\videos_test\jobs\20261219_131139\open_fill_credits.json:8: "\"Ron Paul & Thomas Massie (8363639867)\" by Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0 (modified: cropped, reframed), via Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Ron_Paul_%26_Thomas_Massie_(8363639867).jpg"
+F:\videos_test\jobs\20261219_131139\plan.json:37: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\plan.json:52: "stock": "build/conveyor/clips/s0_2.mp4",
+F:\videos_test\jobs\20261219_131139\plan.json:154: "s0_3": "s0_2",
+F:\videos_test\jobs\20261219_131139\plan.json:929: "vo": "Massie's impeachment push was referred to the Judiciary Committee on a 211\u2013204 vote, which killed it without a direct up-or-down on the charges. Our take: that procedural dodge let members avoid defending Hegseth's war record while still burying the issue\u2014classic leverage theater. Pete Hegseth became a defining target of Thomas Massie's final stretch in Congress. In one of his last major acts, Massie brought impeachment charges against the Defense Secretary, claiming the role required someone beyond reproach and Hegseth had failed that standard. Hegseth's response was swift and dismissive. He called it a vendetta driven by one disgruntled and defeated congressman, framing the whole thing as the last gasp of a man who no longer had any real power. Trump went further, holding nothing back. He called Massie a TOTAL LOSER, in all caps, the kind of insult he reserves for people he genuinely wants to crush. The timing mattered here. Massie was already on his way out the door after losing his primary, yet he spent his final days forcing a confrontation with the administration over a cabinet official. It did not have the votes to succeed, and everyone knew it. This was a gesture, a statement that resignation would not mean silence. But it also made clear that Massie had reached the end of his leverage. Nothing says relevance like a doomed vote that only C-SPAN viewers will remember.",
+F:\videos_test\jobs\20261219_131139\plan.json:1020: "reason": "The C-SPAN line is a joke.",
+F:\videos_test\jobs\20261219_131139\plan.json:1022: "vo": "with the administration over a cabinet official. It did not have the votes to succeed, and everyone knew it. This was a gesture, a statement that resignation would not mean silence. But it also made clear that Massie had reached the end of his leverage. Nothing says relevance like a doomed vote that only C-SPAN viewers will remember.",
+F:\videos_test\jobs\20261219_131139\plan.json:1044: "Nothing says relevance like a doomed vote that only C-SPAN viewers will remember."
+F:\videos_test\jobs\20261219_131139\plan.json:1046: "punchline": "Nothing says relevance like a doomed vote that only C-SPAN viewers will remember.",
+F:\videos_test\jobs\20261219_131139\plan.json:1521: "animated_still_prompt": "A battered pickup truck is parked outside a rural county office after dark, one small outdoor security light glowing above the metal door. The truck is a mid-2000s American model, dull blue with rust along the wheel wells, a few dents on the tailgate, no visible license plate text, no logos. It sits on cracked asphalt, facing the building. The county office is a low brick building from the 1970s, with a single frosted window beside the door, no signs readable. The security light casts a harsh pool of white light over the truck's front fender, while the rest of the scene falls into deep shadow. The camera is at a three-quarter angle from the building, using a 35mm lens, the night air still. The mood is quiet and a little grim, the parking lot of a pol"
+F:\videos_test\jobs\20261219_131139\plan.json:1601: "credit": "Mixkit \u00b7 Mixkit License",
+F:\videos_test\jobs\20261219_131139\plan.json:1602: "clip_credit": "Mixkit \u00b7 Mixkit License",
+F:\videos_test\jobs\20261219_131139\state.json:7: "provider": "",
+F:\videos_test\jobs\20261219_131139\state.json:738: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\state.json:746: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\state.json:754: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\assets\bible.json:101: "s0_2",
+F:\videos_test\jobs\20261219_131139\assets\bible.json:110: "credit": "Photo: \"Pete Hegseth by Gage Skidmore\" by Gage Skidmore, CC BY-SA 3.0 - https://commons.wikimedia.org/w/index.php?curid=54307139",
+F:\videos_test\jobs\20261219_131139\assets\bible.json:133: "credit": "Photo: \"Ed Gallrein (55505179886)\" by Gage Skidmore, CC BY-SA 4.0 - https://commons.wikimedia.org/w/index.php?curid=198776069",
+F:\videos_test\jobs\20261219_131139\assets\bible.json:149: "s0_2",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:3: "flow_pic:s0_2:s0_2.jpg": {
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:4: "id": "flow_pic:s0_2:s0_2.jpg",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:5: "beat": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:7: "path": "F:\\videos_test\\jobs\\20261219_131139\\build\\conveyor_flow\\s0_2.jpg",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:236: "koda_clip:s0_2:s0_2_stock.mp4": {
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:237: "id": "koda_clip:s0_2:s0_2_stock.mp4",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:238: "beat": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\asset_inventory.json:240: "path": "F:\\videos_test\\jobs\\20261219_131139\\assets\\s0_2_stock.mp4",
+F:\videos_test\jobs\20261219_131139\build\director_routes.json:13: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\director_routes.json:255: "reason": "The C-SPAN line is a joke.",
+F:\videos_test\jobs\20261219_131139\build\director_routes.json:257: "vo": "with the administration over a cabinet official. It did not have the votes to succeed, and everyone knew it. This was a gesture, a statement that resignation would not mean silence. But it also made clear that Massie had reached the end of his leverage. Nothing says relevance like a doomed vote that only C-SPAN viewers will remember.",
+F:\videos_test\jobs\20261219_131139\build\media_plan.json:15: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:6: "error": "no licence-checked, matching media at https://clerk.house.gov/Votes/2023687"
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:13: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:14: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:17: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:18: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:19: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:23: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:32: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:33: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:36: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:37: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:38: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:42: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:51: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:52: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:55: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:56: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:57: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:61: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:68: "error": "no licence-checked, matching media at https://commons.wikimedia.org/wiki/Category:SensAble_Technologies"
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:75: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:76: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:79: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:80: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:81: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:85: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:94: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:95: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:98: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:99: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:100: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:104: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:113: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:114: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:117: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:118: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:119: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:123: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:132: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:133: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:136: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:137: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:138: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:142: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:151: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:152: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:155: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:156: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:157: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:161: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:170: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:171: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:174: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:175: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:176: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:180: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:189: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:190: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:193: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:194: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:195: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:199: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:208: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:209: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:212: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:213: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:214: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:218: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:227: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:228: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:231: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:232: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:233: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:237: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:246: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Thomas_Massie%27s_Signature.svg/1920px-Thomas_Massie%27s_Signature.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:247: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie%27s_Signature.svg",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:250: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:251: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:252: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_fill.json:256: "desc": "Signature of U.S. Representative Thomas Massie, extracted from a discharge petition authored by Massie and posted publicly on Twitter. The petition is a work of the U.S. federal government and is therefore in the public domain.",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:5: "file": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Thomas_Massie_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:6: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_2025.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:9: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:10: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:11: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:16: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:22: "file": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Thomas_Massie%2C_official_portrait%2C_112th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:23: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie,_official_portrait,_112th_Congress.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:26: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:27: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:28: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:33: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:38: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Thomas_Massie_%2815665582010%29.jpg/1920px-Thomas_Massie_%2815665582010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:39: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(15665582010).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:42: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:43: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:44: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:49: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:54: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Thomas_Massie_%2815850959141%29.jpg/1920px-Thomas_Massie_%2815850959141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:55: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(15850959141).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:58: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:59: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:60: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:65: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:70: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Thomas_Massie_%2824495396980%29.jpg/1920px-Thomas_Massie_%2824495396980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:71: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(24495396980).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:74: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:75: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:76: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:81: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:86: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Thomas_Massie_%2824748524635%29.jpg/1920px-Thomas_Massie_%2824748524635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:87: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_(24748524635).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:90: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:91: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:92: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:97: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:104: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Thomas_Massie_-_43271678814.jpg/1920px-Thomas_Massie_-_43271678814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:105: "page": "https://commons.wikimedia.org/wiki/File:Thomas_Massie_-_43271678814.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:108: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:109: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:110: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:115: "ask": "Thomas Massie speaking on House floor, Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:122: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Mayfield_KY_State_Farm_CRU_-38_%2851746100559%29.jpg/1920px-Mayfield_KY_State_Farm_CRU_-38_%2851746100559%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:123: "page": "https://commons.wikimedia.org/wiki/File:Mayfield_KY_State_Farm_CRU_-38_(51746100559).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:126: "license": "by",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:127: "license_name": "CC BY 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:128: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:133: "ask": "Aerial view of Kentucky cattle farm, USDA or public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:138: "file": "https://upload.wikimedia.org/wikipedia/commons/b/b5/View_from_Wheeley_Farm_-_geograph.org.uk_-_173418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:139: "page": "https://commons.wikimedia.org/wiki/File:View_from_Wheeley_Farm_-_geograph.org.uk_-_173418.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:142: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:143: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:144: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:149: "ask": "Aerial view of Kentucky cattle farm, USDA or public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:156: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/MIT_Main_Group_aerial.JPG/1920px-MIT_Main_Group_aerial.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:157: "page": "https://commons.wikimedia.org/wiki/File:MIT_Main_Group_aerial.JPG",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:160: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:161: "license_name": "CC BY-SA 4.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:162: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:167: "ask": "MIT campus building photo from Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:174: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%22Stop_Obama%27s_Socialism%22_%284123250978%29.jpg/1920px-%22Stop_Obama%27s_Socialism%22_%284123250978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:175: "page": "https://commons.wikimedia.org/wiki/File:%22Stop_Obama%27s_Socialism%22_(4123250978).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:178: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:179: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:180: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:185: "ask": "Tea Party rally photo from 2010, Library of Congress or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:190: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Alfonzo_Rachel_and_Katrina_Pierson_at_CPAC_2011.jpg/1920px-Alfonzo_Rachel_and_Katrina_Pierson_at_CPAC_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:191: "page": "https://commons.wikimedia.org/wiki/File:Alfonzo_Rachel_and_Katrina_Pierson_at_CPAC_2011.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:194: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:195: "license_name": "CC BY-SA 2.0",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:196: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:201: "ask": "Tea Party rally photo from 2010, Library of Congress or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:206: "file": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amanda_Chase_at_Virginia_Tea_Party_Summit_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:207: "page": "https://commons.wikimedia.org/wiki/File:Amanda_Chase_at_Virginia_Tea_Party_Summit_2016.jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:210: "license": "pd",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:211: "license_name": "Public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:212: "src": "Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:217: "ask": "Tea Party rally photo from 2010, Library of Congress or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:223: "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Anti-healthcare_sign_%284455256391%29.jpg/1920px-Anti-healthcare_sign_%284455256391%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+F:\videos_test\jobs\20261219_131139\build\open_sources.json:224: "page": "https://commons.wikimedia.org/wiki/File:Anti-healthcare_sign_(4455256391).jpg",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:5: "ask": "Official congressional portrait of Thomas Massie on Wikimedia Commons or house.gov",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:10: "beat": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:12: "ask": "House floor vote photo of Thomas Massie from C-SPAN or congressional archive",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:19: "ask": "Thomas Massie speaking on House floor, Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:26: "ask": "Thomas Massie in bipartisan meeting on Capitol Hill, Wikimedia Commons or official congressional photo",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:68: "ask": "Aerial view of Kentucky cattle farm, USDA or public domain",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:75: "ask": "MIT campus building photo from Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:82: "ask": "Lewis County Kentucky courthouse, Wikimedia Commons or local government photo",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:89: "ask": "Tea Party rally photo from 2010, Library of Congress or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:96: "ask": "Environmental Protection Agency headquarters photo, Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:103: "ask": "Thomas Massie at conservative conference, C-SPAN or event photo",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:110: "ask": "House chamber during CARES Act vote, C-SPAN or official congressional photo",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:117: "ask": "Anthony Fauci testifying before Congress, NIH or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:138: "ask": "Warren Davidson official congressional portrait on Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:145: "ask": "Donald Trump at rally, Trump White House photo or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:159: "ask": "Ron Paul speaking on House floor, C-SPAN or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:166: "ask": "U.S. Treasury building photo, Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:173: "ask": "U.S. Capitol dome photo, Library of Congress or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:187: "ask": "Veto override vote scoreboard in House, C-SPAN screenshot",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:208: "ask": "Pete Hegseth official portrait as Secretary of Defense on defense.gov or Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:229: "ask": "AIPAC conference photo, Wikimedia Commons or news archive",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:236: "ask": "Pro-Israel rally in Washington, Wikimedia Commons",
+F:\videos_test\jobs\20261219_131139\build\open_sources_asks.json:334: "ask": "House vote tally board showing 415-5, C-SPAN screenshot",
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:14: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:17: "build/conveyor/clips/s0_2.mp4"
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:434: "credit": "Mixkit · Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:466: "vid/s0_2.mp4",
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:516: "build/public/img/s0_2_still.jpg",
+F:\videos_test\jobs\20261219_131139\build\plan_assets.json:583: "build/public/vid/s0_2.mp4",
+F:\videos_test\jobs\20261219_131139\build\postmortem.json:204: "slot": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\precheck.json:35: "why": "keys: PEXELS_API_KEY, PIXABAY_API_KEY",
+F:\videos_test\jobs\20261219_131139\build\provenance.json:106: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\provenance.json:110: "build/conveyor/clips/s0_2.mp4"
+F:\videos_test\jobs\20261219_131139\build\roadmap.json:43: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\roadmap.json:1751: "s0_2": "backup: conveyor",
+F:\videos_test\jobs\20261219_131139\build\roadmap.md:10: | s0_2 | stock footage | atlas .js scene → three.js scene → source clip → Asset Bible picture → Flow picture → archive → Grok clip or still → Rapier physics → ai_image → chatgpt_chain → video → cloud still → marble → local_i2v_own_frame → wangp → still picture → imagebot → meta_chain → unreal → physics → studio3d → motion graphics (.js) → hyperframes → stylized → animated_still → headline card | backup: conveyor |
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:14: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:52: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:86: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:120: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:158: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:196: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:206: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:230: "20261219_131139_s0_2": {
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:231: "request_id": "20261219_131139_s0_2",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:232: "beat": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:241: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:245: "target_path": "F:\\videos_test\\jobs\\20261219_131139\\assets\\s0_2_stock.mp4",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:251: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:266: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:276: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:311: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:321: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:352: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:362: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:393: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:403: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:438: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:448: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:479: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:489: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:520: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:530: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:545: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:555: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:590: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:600: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:635: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:645: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:680: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:690: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:705: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:715: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:730: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:740: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:755: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:765: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:800: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:810: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:845: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:883: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:893: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:928: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:966: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:976: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1011: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1053: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1063: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1098: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1108: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1143: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1153: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1184: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1194: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1225: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1263: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1273: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1304: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1314: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1349: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1387: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1397: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1428: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1466: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1504: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1514: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1549: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1559: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1594: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1604: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1639: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1649: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1684: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1694: "licence": "Coverr License",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1729: "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+F:\videos_test\jobs\20261219_131139\build\stock_exchange.json:1739: "licence": "Mixkit License",
+F:\videos_test\jobs\20261219_131139\build\stock_prefetch.json:4: "s0_2": "found",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\donald_trump.rejected.json:8: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\donald_trump.rejected.json:16: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\donald_trump.rejected.json:24: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\donald_trump.rejected.json:32: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.json:3: "src": "Openverse/wikimedia",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.json:5: "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ed_Gallrein_%2855505179886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.json:8: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.json:9: "license_version": "4.0",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.json:10: "landing": "https://commons.wikimedia.org/w/index.php?curid=198776069",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.rejected.json:8: "src": "Openverse/wikimedia"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.rejected.json:16: "src": "Openverse/wikimedia"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.rejected.json:24: "src": "Openverse/wikimedia"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.rejected.json:32: "src": "Openverse/wikimedia"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\ed_gallrein.rejected.json:40: "src": "Openverse/wikimedia"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\pete_hegseth.json:3: "src": "Openverse/wikimedia",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\pete_hegseth.json:5: "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pete_Hegseth_by_Gage_Skidmore.jpg",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\pete_hegseth.json:8: "license": "by-sa",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\pete_hegseth.json:9: "license_version": "3.0",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\pete_hegseth.json:10: "landing": "https://commons.wikimedia.org/w/index.php?curid=54307139",
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:8: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:16: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:24: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:32: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:40: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\bible_photos\thomas_massie.rejected.json:48: "src": "Open sources/Wikimedia Commons"
+F:\videos_test\jobs\20261219_131139\build\conveyor\pool.json:16: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\conveyor\pool.json:512: "shot": "A battered pickup truck is parked outside a rural county office after dark, one small outdoor security light glowing above the metal door. The truck is a mid-2000s American model, dull blue with rust along the wheel wells, a few dents on the tailgate, no visible license plate text, no logos. It sits on cracked asphalt, facing the building. The county office is a low brick building from the 1970s, with a single frosted window beside the door, no signs readable. The security light casts a harsh pool of white light over the truck's front fender, while the rest of the scene falls into deep shadow. The camera is at a three-quarter angle from the building, using a 35mm lens, the night air still. The mood is quiet and a little grim, the parking lot of a pol"
+F:\videos_test\jobs\20261219_131139\build\conveyor\state.json:730: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\conveyor\state.json:732: "file": "build/conveyor/clips/s0_2.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:5: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:11: "file": "https://videos.pexels.com/video-files/5700366/5700366-hd_1920_1080_24fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:12: "page": "https://www.pexels.com/video/an-illuminated-text-signage-5700366/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:16: "https://images.pexels.com/videos/5700366/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:17: "https://images.pexels.com/videos/5700366/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:18: "https://images.pexels.com/videos/5700366/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:19: "https://images.pexels.com/videos/5700366/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:20: "https://images.pexels.com/videos/5700366/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:21: "https://images.pexels.com/videos/5700366/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:22: "https://images.pexels.com/videos/5700366/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:23: "https://images.pexels.com/videos/5700366/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:24: "https://images.pexels.com/videos/5700366/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:25: "https://images.pexels.com/videos/5700366/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:26: "https://images.pexels.com/videos/5700366/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:27: "https://images.pexels.com/videos/5700366/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:28: "https://images.pexels.com/videos/5700366/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:29: "https://images.pexels.com/videos/5700366/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:30: "https://images.pexels.com/videos/5700366/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:35: "src": "Pixabay",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:41: "file": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_small.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:42: "page": "https://pixabay.com/videos/id-19600/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:45: "preview": "https://cdn.pixabay.com/video/2018/11/27/19600-303877318_tiny.mp4"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:49: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:55: "file": "https://videos.pexels.com/video-files/4669328/4669328-hd_2048_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:56: "page": "https://www.pexels.com/video/united-states-of-america-usa-finger-object-4669328/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:60: "https://images.pexels.com/videos/4669328/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:61: "https://images.pexels.com/videos/4669328/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:62: "https://images.pexels.com/videos/4669328/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:63: "https://images.pexels.com/videos/4669328/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:64: "https://images.pexels.com/videos/4669328/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:65: "https://images.pexels.com/videos/4669328/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:66: "https://images.pexels.com/videos/4669328/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:67: "https://images.pexels.com/videos/4669328/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:68: "https://images.pexels.com/videos/4669328/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:69: "https://images.pexels.com/videos/4669328/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:70: "https://images.pexels.com/videos/4669328/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:71: "https://images.pexels.com/videos/4669328/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:72: "https://images.pexels.com/videos/4669328/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:73: "https://images.pexels.com/videos/4669328/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:74: "https://images.pexels.com/videos/4669328/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:79: "src": "Pixabay",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:85: "file": "https://cdn.pixabay.com/video/2019/03/08/21849-322234096_large.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:86: "page": "https://pixabay.com/videos/id-21849/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:89: "preview": "https://cdn.pixabay.com/video/2019/03/08/21849-322234096_tiny.mp4"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:93: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:99: "file": "https://videos.pexels.com/video-files/4474258/4474258-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:100: "page": "https://www.pexels.com/video/people-entering-the-house-of-chambers-4474258/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:104: "https://images.pexels.com/videos/4474258/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:105: "https://images.pexels.com/videos/4474258/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:106: "https://images.pexels.com/videos/4474258/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:107: "https://images.pexels.com/videos/4474258/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:108: "https://images.pexels.com/videos/4474258/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:109: "https://images.pexels.com/videos/4474258/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:110: "https://images.pexels.com/videos/4474258/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:111: "https://images.pexels.com/videos/4474258/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:112: "https://images.pexels.com/videos/4474258/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:113: "https://images.pexels.com/videos/4474258/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:114: "https://images.pexels.com/videos/4474258/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:115: "https://images.pexels.com/videos/4474258/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:116: "https://images.pexels.com/videos/4474258/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:117: "https://images.pexels.com/videos/4474258/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:118: "https://images.pexels.com/videos/4474258/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:123: "src": "Pixabay",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:129: "file": "https://cdn.pixabay.com/video/2019/03/08/21847-322234075_large.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:130: "page": "https://pixabay.com/videos/id-21847/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:133: "preview": "https://cdn.pixabay.com/video/2019/03/08/21847-322234075_tiny.mp4"
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:137: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:143: "file": "https://videos.pexels.com/video-files/4474272/4474272-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:144: "page": "https://www.pexels.com/video/tracking-shot-of-the-texas-house-of-representatives-chamber-4474272/",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:148: "https://images.pexels.com/videos/4474272/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:149: "https://images.pexels.com/videos/4474272/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:150: "https://images.pexels.com/videos/4474272/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:151: "https://images.pexels.com/videos/4474272/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:152: "https://images.pexels.com/videos/4474272/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:153: "https://images.pexels.com/videos/4474272/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:154: "https://images.pexels.com/videos/4474272/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:155: "https://images.pexels.com/videos/4474272/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:156: "https://images.pexels.com/videos/4474272/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:157: "https://images.pexels.com/videos/4474272/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor\stock_cands.json:158: "https://images.pexels.com/videos/4474272/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\conveyor_flow\batch.json:16: "id": "s0_2",
+F:\videos_test\jobs\20261219_131139\build\conveyor_flow\batch_1.json:81: "narration": "with the administration over a cabinet official. It did not have the votes to succeed, and everyone knew it. This was a gesture, a statement that resignation would not mean silence. But it also made clear that Massie had reached the end of his leverage. Nothing says relevance like a doomed vote that only C-SPAN viewers will remember."
+F:\videos_test\jobs\20261219_131139\build\conveyor_flow\batch_2.json:11: "prompt": "A battered pickup truck is parked outside a rural county office after dark, one small outdoor security light glowing above the metal door. The truck is a mid-2000s American model, dull blue with rust along the wheel wells, a few dents on the tailgate, no visible license plate text, no logos. It sits on cracked asphalt, facing the building. The county office is a low brick building from the 1970s, with a single frosted window beside the door, no signs readable. The security light casts a harsh pool of white light over the truck's front fender, while the rest of the scene falls into deep shadow. The camera is at a three-quarter angle from the building, using a 35mm lens, the night air still. The mood is quiet and a little grim, the parking lot of a pol Thomas Massie: American man in his mid-",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:3: "pexels|landscape|lone man silhouette congressional hallway": [
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:6: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:12: "file": "https://videos.pexels.com/video-files/35140392/14886967_1920_1080_50fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:13: "page": "https://www.pexels.com/video/mysterious-silhouette-walking-in-dim-corridor-35140392/",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:17: "https://images.pexels.com/videos/35140392/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:18: "https://images.pexels.com/videos/35140392/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:19: "https://images.pexels.com/videos/35140392/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:20: "https://images.pexels.com/videos/35140392/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:21: "https://images.pexels.com/videos/35140392/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:22: "https://images.pexels.com/videos/35140392/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:23: "https://images.pexels.com/videos/35140392/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:24: "https://images.pexels.com/videos/35140392/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:25: "https://images.pexels.com/videos/35140392/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:26: "https://images.pexels.com/videos/35140392/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:27: "https://images.pexels.com/videos/35140392/pictures/preview-10.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:32: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:38: "file": "https://videos.pexels.com/video-files/3988278/3988278-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:39: "page": "https://www.pexels.com/video/a-person-walking-down-a-hallway-3988278/",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:43: "https://images.pexels.com/videos/3988278/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:44: "https://images.pexels.com/videos/3988278/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:45: "https://images.pexels.com/videos/3988278/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:46: "https://images.pexels.com/videos/3988278/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:47: "https://images.pexels.com/videos/3988278/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:48: "https://images.pexels.com/videos/3988278/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:49: "https://images.pexels.com/videos/3988278/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:50: "https://images.pexels.com/videos/3988278/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:51: "https://images.pexels.com/videos/3988278/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:52: "https://images.pexels.com/videos/3988278/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:53: "https://images.pexels.com/videos/3988278/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:54: "https://images.pexels.com/videos/3988278/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:55: "https://images.pexels.com/videos/3988278/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:56: "https://images.pexels.com/videos/3988278/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:57: "https://images.pexels.com/videos/3988278/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:64: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:70: "file": "https://videos.pexels.com/video-files/35130886/14882338_1920_1080_50fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:71: "page": "https://www.pexels.com/video/mysterious-figure-walking-in-dimly-lit-hallway-35130886/",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:75: "https://images.pexels.com/videos/35130886/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:76: "https://images.pexels.com/videos/35130886/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:77: "https://images.pexels.com/videos/35130886/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:78: "https://images.pexels.com/videos/35130886/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:79: "https://images.pexels.com/videos/35130886/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:80: "https://images.pexels.com/videos/35130886/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:81: "https://images.pexels.com/videos/35130886/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:82: "https://images.pexels.com/videos/35130886/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:83: "https://images.pexels.com/videos/35130886/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:84: "https://images.pexels.com/videos/35130886/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:85: "https://images.pexels.com/videos/35130886/pictures/preview-10.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:90: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:96: "file": "https://videos.pexels.com/video-files/35140400/14887038_1920_1080_50fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:97: "page": "https://www.pexels.com/video/silhouette-of-man-walking-through-dimly-lit-corridor-35140400/",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:101: "https://images.pexels.com/videos/35140400/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:102: "https://images.pexels.com/videos/35140400/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:103: "https://images.pexels.com/videos/35140400/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:104: "https://images.pexels.com/videos/35140400/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:105: "https://images.pexels.com/videos/35140400/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:106: "https://images.pexels.com/videos/35140400/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:107: "https://images.pexels.com/videos/35140400/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:108: "https://images.pexels.com/videos/35140400/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:109: "https://images.pexels.com/videos/35140400/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:110: "https://images.pexels.com/videos/35140400/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:111: "https://images.pexels.com/videos/35140400/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:112: "https://images.pexels.com/videos/35140400/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:113: "https://images.pexels.com/videos/35140400/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:114: "https://images.pexels.com/videos/35140400/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:115: "https://images.pexels.com/videos/35140400/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:120: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:126: "file": "https://videos.pexels.com/video-files/34535510/14632578_1920_1080_50fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:127: "page": "https://www.pexels.com/video/silhouette-of-man-contemplating-at-window-34535510/",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:131: "https://images.pexels.com/videos/34535510/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:132: "https://images.pexels.com/videos/34535510/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:133: "https://images.pexels.com/videos/34535510/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:134: "https://images.pexels.com/videos/34535510/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:135: "https://images.pexels.com/videos/34535510/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:136: "https://images.pexels.com/videos/34535510/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:137: "https://images.pexels.com/videos/34535510/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:138: "https://images.pexels.com/videos/34535510/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:139: "https://images.pexels.com/videos/34535510/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:140: "https://images.pexels.com/videos/34535510/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:141: "https://images.pexels.com/videos/34535510/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\footage.json:142: "https://images.pexels.com/videos/34535510/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s0_2\stock\mains.json:2: "s0_2": {
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:3: "pexels|landscape|Aerial view of a massive outdoor political rally at dusk": [
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:6: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:12: "file": "https://videos.pexels.com/video-files/31528512/13438761_1920_1080_60fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:13: "page": "https://www.pexels.com/video/aerial-view-of-chattogram-street-protest-2025-31528512/",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:17: "https://images.pexels.com/videos/31528512/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:18: "https://images.pexels.com/videos/31528512/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:19: "https://images.pexels.com/videos/31528512/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:20: "https://images.pexels.com/videos/31528512/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:21: "https://images.pexels.com/videos/31528512/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:22: "https://images.pexels.com/videos/31528512/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:23: "https://images.pexels.com/videos/31528512/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:24: "https://images.pexels.com/videos/31528512/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:25: "https://images.pexels.com/videos/31528512/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:26: "https://images.pexels.com/videos/31528512/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:27: "https://images.pexels.com/videos/31528512/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:28: "https://images.pexels.com/videos/31528512/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:29: "https://images.pexels.com/videos/31528512/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:30: "https://images.pexels.com/videos/31528512/pictures/preview-13.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:35: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:41: "file": "https://videos.pexels.com/video-files/7949436/7949436-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:42: "page": "https://www.pexels.com/video/aerial-shot-of-people-protesting-7949436/",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:46: "https://images.pexels.com/videos/7949436/pictures/preview-0.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:47: "https://images.pexels.com/videos/7949436/pictures/preview-1.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:48: "https://images.pexels.com/videos/7949436/pictures/preview-2.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:49: "https://images.pexels.com/videos/7949436/pictures/preview-3.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:50: "https://images.pexels.com/videos/7949436/pictures/preview-4.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:51: "https://images.pexels.com/videos/7949436/pictures/preview-5.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:52: "https://images.pexels.com/videos/7949436/pictures/preview-6.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:53: "https://images.pexels.com/videos/7949436/pictures/preview-7.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:54: "https://images.pexels.com/videos/7949436/pictures/preview-8.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:55: "https://images.pexels.com/videos/7949436/pictures/preview-9.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:56: "https://images.pexels.com/videos/7949436/pictures/preview-10.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:57: "https://images.pexels.com/videos/7949436/pictures/preview-11.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:58: "https://images.pexels.com/videos/7949436/pictures/preview-12.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:59: "https://images.pexels.com/videos/7949436/pictures/preview-13.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:60: "https://images.pexels.com/videos/7949436/pictures/preview-14.jpeg"
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:65: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:71: "file": "https://videos.pexels.com/video-files/7949323/7949323-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:72: "page": "https://www.pexels.com/video/numerous-peaceful-protesters-gathering-in-minsk-belarus-7949323/",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:76: "https://images.pexels.com/videos/7949323/pictures/preview-0.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:77: "https://images.pexels.com/videos/7949323/pictures/preview-1.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:78: "https://images.pexels.com/videos/7949323/pictures/preview-2.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:79: "https://images.pexels.com/videos/7949323/pictures/preview-3.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:80: "https://images.pexels.com/videos/7949323/pictures/preview-4.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:81: "https://images.pexels.com/videos/7949323/pictures/preview-5.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:82: "https://images.pexels.com/videos/7949323/pictures/preview-6.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:83: "https://images.pexels.com/videos/7949323/pictures/preview-7.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:84: "https://images.pexels.com/videos/7949323/pictures/preview-8.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:85: "https://images.pexels.com/videos/7949323/pictures/preview-9.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:86: "https://images.pexels.com/videos/7949323/pictures/preview-10.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:87: "https://images.pexels.com/videos/7949323/pictures/preview-11.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:88: "https://images.pexels.com/videos/7949323/pictures/preview-12.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:89: "https://images.pexels.com/videos/7949323/pictures/preview-13.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:90: "https://images.pexels.com/videos/7949323/pictures/preview-14.jpeg"
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:95: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:101: "file": "https://videos.pexels.com/video-files/7949460/7949460-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:102: "page": "https://www.pexels.com/video/aerial-shot-of-people-protesting-7949460/",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:106: "https://images.pexels.com/videos/7949460/pictures/preview-0.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:107: "https://images.pexels.com/videos/7949460/pictures/preview-1.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:108: "https://images.pexels.com/videos/7949460/pictures/preview-2.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:109: "https://images.pexels.com/videos/7949460/pictures/preview-3.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:110: "https://images.pexels.com/videos/7949460/pictures/preview-4.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:111: "https://images.pexels.com/videos/7949460/pictures/preview-5.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:112: "https://images.pexels.com/videos/7949460/pictures/preview-6.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:113: "https://images.pexels.com/videos/7949460/pictures/preview-7.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:114: "https://images.pexels.com/videos/7949460/pictures/preview-8.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:115: "https://images.pexels.com/videos/7949460/pictures/preview-9.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:116: "https://images.pexels.com/videos/7949460/pictures/preview-10.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:117: "https://images.pexels.com/videos/7949460/pictures/preview-11.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:118: "https://images.pexels.com/videos/7949460/pictures/preview-12.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:119: "https://images.pexels.com/videos/7949460/pictures/preview-13.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:120: "https://images.pexels.com/videos/7949460/pictures/preview-14.jpeg"
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:125: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:131: "file": "https://videos.pexels.com/video-files/7949448/7949448-hd_1920_1080_30fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:132: "page": "https://www.pexels.com/video/aerial-shot-of-people-protesting-7949448/",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:136: "https://images.pexels.com/videos/7949448/pictures/preview-0.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:137: "https://images.pexels.com/videos/7949448/pictures/preview-1.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:138: "https://images.pexels.com/videos/7949448/pictures/preview-2.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:139: "https://images.pexels.com/videos/7949448/pictures/preview-3.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s10_1\stock\footage.json:140: "https://images.pexels.com/videos/7949448/pictures/preview-4.jpeg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:3: "pexels|landscape|empty hearing room chair and dais": [
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:6: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:12: "file": "https://videos.pexels.com/video-files/6951393/6951393-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:13: "page": "https://www.pexels.com/video/an-empty-conference-room-6951393/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:17: "https://images.pexels.com/videos/6951393/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:18: "https://images.pexels.com/videos/6951393/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:19: "https://images.pexels.com/videos/6951393/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:20: "https://images.pexels.com/videos/6951393/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:21: "https://images.pexels.com/videos/6951393/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:22: "https://images.pexels.com/videos/6951393/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:23: "https://images.pexels.com/videos/6951393/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:24: "https://images.pexels.com/videos/6951393/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:25: "https://images.pexels.com/videos/6951393/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:26: "https://images.pexels.com/videos/6951393/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:27: "https://images.pexels.com/videos/6951393/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:28: "https://images.pexels.com/videos/6951393/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:29: "https://images.pexels.com/videos/6951393/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:30: "https://images.pexels.com/videos/6951393/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:31: "https://images.pexels.com/videos/6951393/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:38: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:44: "file": "https://videos.pexels.com/video-files/6951298/6951298-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:45: "page": "https://www.pexels.com/video/monitors-and-microphones-in-a-conference-room-6951298/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:49: "https://images.pexels.com/videos/6951298/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:50: "https://images.pexels.com/videos/6951298/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:51: "https://images.pexels.com/videos/6951298/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:52: "https://images.pexels.com/videos/6951298/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:53: "https://images.pexels.com/videos/6951298/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:54: "https://images.pexels.com/videos/6951298/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:55: "https://images.pexels.com/videos/6951298/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:56: "https://images.pexels.com/videos/6951298/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:57: "https://images.pexels.com/videos/6951298/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:58: "https://images.pexels.com/videos/6951298/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:59: "https://images.pexels.com/videos/6951298/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:60: "https://images.pexels.com/videos/6951298/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:61: "https://images.pexels.com/videos/6951298/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:62: "https://images.pexels.com/videos/6951298/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:63: "https://images.pexels.com/videos/6951298/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:68: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:74: "file": "https://videos.pexels.com/video-files/6951390/6951390-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:75: "page": "https://www.pexels.com/video/an-empty-conference-room-6951390/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:79: "https://images.pexels.com/videos/6951390/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:80: "https://images.pexels.com/videos/6951390/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:81: "https://images.pexels.com/videos/6951390/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:82: "https://images.pexels.com/videos/6951390/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:83: "https://images.pexels.com/videos/6951390/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:84: "https://images.pexels.com/videos/6951390/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:85: "https://images.pexels.com/videos/6951390/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:86: "https://images.pexels.com/videos/6951390/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:87: "https://images.pexels.com/videos/6951390/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:88: "https://images.pexels.com/videos/6951390/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:89: "https://images.pexels.com/videos/6951390/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:90: "https://images.pexels.com/videos/6951390/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:91: "https://images.pexels.com/videos/6951390/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:92: "https://images.pexels.com/videos/6951390/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:93: "https://images.pexels.com/videos/6951390/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:98: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:104: "file": "https://videos.pexels.com/video-files/6951297/6951297-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:105: "page": "https://www.pexels.com/video/a-tilt-down-shot-of-and-empty-conference-room-6951297/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:109: "https://images.pexels.com/videos/6951297/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:110: "https://images.pexels.com/videos/6951297/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:111: "https://images.pexels.com/videos/6951297/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:112: "https://images.pexels.com/videos/6951297/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:113: "https://images.pexels.com/videos/6951297/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:114: "https://images.pexels.com/videos/6951297/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:115: "https://images.pexels.com/videos/6951297/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:116: "https://images.pexels.com/videos/6951297/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:117: "https://images.pexels.com/videos/6951297/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:118: "https://images.pexels.com/videos/6951297/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:119: "https://images.pexels.com/videos/6951297/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:120: "https://images.pexels.com/videos/6951297/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:121: "https://images.pexels.com/videos/6951297/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:122: "https://images.pexels.com/videos/6951297/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:123: "https://images.pexels.com/videos/6951297/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:128: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:134: "file": "https://videos.pexels.com/video-files/7103545/7103545-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:135: "page": "https://www.pexels.com/video/an-empty-polling-station-7103545/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:139: "https://images.pexels.com/videos/7103545/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:140: "https://images.pexels.com/videos/7103545/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:141: "https://images.pexels.com/videos/7103545/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_11\stock\footage.json:142: "https://images.pexels.com/videos/7103545/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:3: "pexels|landscape|voters outside polling place": [
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:6: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:12: "file": "https://videos.pexels.com/video-files/7103430/7103430-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:13: "page": "https://www.pexels.com/video/people-writing-their-votes-7103430/",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:17: "https://images.pexels.com/videos/7103430/pictures/preview-0.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:18: "https://images.pexels.com/videos/7103430/pictures/preview-1.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:19: "https://images.pexels.com/videos/7103430/pictures/preview-2.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:20: "https://images.pexels.com/videos/7103430/pictures/preview-3.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:21: "https://images.pexels.com/videos/7103430/pictures/preview-4.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:22: "https://images.pexels.com/videos/7103430/pictures/preview-5.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:23: "https://images.pexels.com/videos/7103430/pictures/preview-6.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:24: "https://images.pexels.com/videos/7103430/pictures/preview-7.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:25: "https://images.pexels.com/videos/7103430/pictures/preview-8.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:26: "https://images.pexels.com/videos/7103430/pictures/preview-9.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:27: "https://images.pexels.com/videos/7103430/pictures/preview-10.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:28: "https://images.pexels.com/videos/7103430/pictures/preview-11.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:29: "https://images.pexels.com/videos/7103430/pictures/preview-12.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:30: "https://images.pexels.com/videos/7103430/pictures/preview-13.jpg",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:31: "https://images.pexels.com/videos/7103430/pictures/preview-14.jpg"
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:36: "src": "Pexels",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:42: "file": "https://videos.pexels.com/video-files/8847511/8847511-hd_1920_1080_25fps.mp4",
+F:\videos_test\jobs\20261219_131139\build\director\s2_3\stock\footage.json:43: "page": "https://www.pexels.com/video/man-putting-paper-on-ballot-box-8847511/",
+Evidence hit lines: 1479
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_1.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_10.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_2.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_3.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_4.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_5.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_6.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_7.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_8.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\20261219_131139_132712_9.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261216_141425_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261217_014830_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261219_004047_s0_2_primary.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261219_004047_s0_2_yahoo_shadow.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261219_131139_s0_0_primary.json
+Exchange evidence: F:\code\claude-exchange\stock_requests\qc_20261219_131139_s0_0_yahoo_shadow.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261217_014830_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261217_014830_s0_2_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_004047_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_004047_s0_2_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_0.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_4.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_6_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s0_8_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s10_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s10_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s1_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s1_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s1_3_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s1_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s1_6_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s2_11.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s2_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s2_5.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s2_7.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s2_9.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s3_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s3_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s3_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s3_8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s3_8_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s4_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s4_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s4_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s5_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s5_5.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_6_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s6_8_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s7_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s7_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s7_3_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s7_7.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s8_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s8_11.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s8_7.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s8_7_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s8_8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s9_1.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s9_10.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s9_3.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s9_6.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_s9_8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b0.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b2_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b4.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b4_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b5_gen.json
+Exchange evidence: F:\code\claude-exchange\stock_results\20261219_131139_short_b8.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261216_141425_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261217_014830_s0_2.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261219_004047_s0_2_primary.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261219_004047_s0_2_yahoo_shadow.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261219_131139_s0_0_primary.json
+Exchange evidence: F:\code\claude-exchange\stock_results\qc_20261219_131139_s0_0_yahoo_shadow.json
+
+RULE: every option, used or rejected, needs source + licence evidence; unknown licence = flag, do not call kosher.

@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261217_014830_s0_2",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows an aerial view of lush green hills with a single winding dirt road cutting through dense vegetation. The prompt requested a wide aerial landscape of green rolling highlands and a dirt road, which the footage captures despite the overcast lighting and limited morning mist.",
+    "reply":  "s0_2 | PASS | The clip shows an aerial view of lush green hills with a single winding dirt road cutting through dense vegetation. The prompt requested a wide aerial landscape of green rolling highlands and a dirt road, which the footage captures despite the overcast lighting and limited morning mist.",
+    "delivered_at":  "2026-12-17T15:08:13-05:00",
+    "clip_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s0_2.mp4",
+    "target_path":  "F:\\videos\\video_studio\\jobs\\20261217_014830\\build\\video_qc\\s0_2.mp4",
+    "source":  "chatgpt-video-qc-via-helper",
+    "notes":  "VERDICT: PASS REASON: The clip shows an aerial view of lush green hills with a single winding dirt road cutting through dense vegetation. The prompt requested a wide aerial landscape of green rolling highlands and a dirt road, which the footage captures despite the overcast lighting and limited morning mist."
+}

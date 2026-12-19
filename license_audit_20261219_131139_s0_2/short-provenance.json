@@ -1,0 +1,82 @@
+{
+  "b0": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "director/b0/director_b0.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A mid-50s American congressman with short graying hair and a trim beard stands alone at a wooden lectern in the U.S. House of Representatives chamber, gesturing dismissively toward rows of empty desks while a few masked colleagues in dark suits look on from a distance. The chamber is dim, lit only by high windows and the faint glow of desk lamps, early spring 2020. Shot on a 35mm lens at eye level, medium-wide, documentary realism, slight haze in the air, polished wood surfaces reflecting cool daylight, the mood weary and theatrical. Photorealistic. No text, no logos. Stay true to these story facts: Inside: the U.S. House of Representatives chamber, with rows of desks and a dais. Places: Washington, D.C.; Kentucky; Lewis County, Kentucky; Huntington, West Virginia. Never show: a plane crash, wreckage, fire, a woman as Thomas Massie, Massie winning re-election, Massie being arrested, a violent confrontation."
+  },
+  "b1": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "director/b1/director_b1.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A middle-aged American man in his mid-50s with short graying hair and a plain dark suit stands alone in the well of the U.S. House of Representatives chamber, leaning slightly toward a lectern microphone as if speaking theatrically to a nearly empty room, his expression set in stubborn defiance. The vast chamber is dim and cavernous, with empty dark wooden desks stretching into shadow and the ornate dais behind him. Shot on a documentary-style 35mm lens, wide framing from the center aisle, shallow depth of field, cool tungsten and faint daylight mixing overhead, Washington, D.C., March 2020, early pandemic era, somber, high-stakes political theater. Photorealistic, no text, no logos, no other identifiable figures. Show Thomas Massie, Donald Trump as a photorealistic photograph (natural light, true-to-life skin and clothing, cinematic 35 mm look) that matches their real look, seen from a different angle than any photo of them, framed as a medium shot with their whole head and face clearly in the picture (never cropped at the face, never only hands or clothing). No text, no logos. Stay true to these story facts: Looks: Thomas Massie is a white American man in his mid-50s with short graying hair, usually in a dark suit and tie in Congress and casual clothes on his Kentucky cattle farm; Donald Trump is a white American man in his late 70s with blond swept-back hair and a dark suit with a long red tie; Pete Hegseth is a white American m. People: Thomas Massie: American man, a sitting Republican member of Congress from Kentucky; in his mid-50s; short gra; looks like: white man in his mid-50s, short graying hair, medium build, typically a dark suit and tie in Washington and casual work clothes on his farm; Donald Trump: American man,\u2026"
+  },
+  "b2": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "director/b2/director_b2.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A focused American man in his mid-50s with short graying hair, wearing a dark suit and tie, stands alone in the well of the U.S. House of Representatives chamber, one hand resting on a large vintage electrical switch mounted on a wooden podium. Around him, rows of empty wooden desks and a raised dais are dimly lit by afternoon light slanting through tall windows. Photorealistic, documentary news style, medium shot, eye level, shallow depth of field, 35mm lens. Photorealistic. No text, no logos. Stay true to these story facts: Inside: the U.S. House of Representatives chamber, with rows of desks and a dais. Places: Washington, D.C.; Kentucky; Lewis County, Kentucky; Huntington, West Virginia. Never show: a plane crash, wreckage, fire, a woman as Thomas Massie, Massie winning re-election, Massie being arrested, a violent confrontation."
+  },
+  "b3": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "director/b3/director_b3.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A middle-aged American man with short gray hair, Thomas Massie, stands alone in an empty Kentucky cattle pasture at dawn, wearing a simple dark ranch jacket and mud-spattered work boots, gripping a weathered wooden fence post. Behind him, a modest herd of black Angus cattle grazes on rolling bluegrass hills, a faint mist hanging over the field. A white clapboard farmhouse and a red barn sit in the distance. Shot on a 35mm lens, shallow depth of field, the man in sharp focus against the soft pastoral background, cold morning light with a pale orange sunrise behind the hills, documentary photography style, no text, no logos. Show Thomas Massie as a photorealistic photograph (natural light, true-to-life skin and clothing, cinematic 35 mm look) that matches their real look, seen from a different angle than any photo of them, framed as a medium shot with their whole head and face clearly in the picture (never cropped at the face, never only hands or clothing). No text, no logos. Stay true to these story facts: Looks: Thomas Massie is a white American man in his mid-50s with short graying hair, usually in a dark suit and tie in Congress and casual clothes on his Kentucky cattle farm; Donald Trump is a white American man in his late 70s with blond swept-back hair and a dark suit with a long red tie; Pete Hegseth is a white American m. People: Thomas Massie: American man, a sitting Republican member of Congress from Kentucky; in his mid-50s; short gra; looks like: white man in his mid-50s, short graying hair, medium build, typically a dark suit and tie in Washington and casual work clothes on his farm. Inside: the U.S. House of\u2026"
+  },
+  "b4": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "director/b4/director_b4.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A lone American man in his mid-50s with short gray hair stands in the well of the U.S. House of Representatives chamber in Washington, D.C., his dark suit slightly rumpled, speaking at a wooden lectern as rows of empty dark leather desks stretch behind him and the high, flag-draped dais looms overhead. It is late afternoon, and the low winter light slants through tall windows, casting long shadows across the green carpet and catching dust in the air. A 35mm documentary lens frames him from just below eye level, at a slight distance, his expression set and isolated, while a few blurred male colleagues in dark suits and long red or muted ties watch from the back benches, their faces indistinct, no screens or text visible. Photorealistic. No text, no logos. Stay true to these story facts: Inside: the U.S. House of Representatives chamber, with rows of desks and a dais. Places: Washington, D.C.; Kentucky; Lewis County, Kentucky; Huntington, West Virginia. Never show: a plane crash, wreckage, fire, a woman as Thomas Massie, Massie winning re-election, Massie being arrested, a violent confrontation."
+  },
+  "b5": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "director/b5/director_b5.mp4"
+    ],
+    "made_with": "[Flow batch] Close-up detail of long marble corridor inside the U.S. Capitol, a lone man in a dark suit walking away from the camera past tall windows, polished floor reflecting his solitary figure, mood of stubborn isolation, 16:9, photorealistic, cinematic lighting"
+  },
+  "b6": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "director/b6/director_b6.mp4"
+    ],
+    "made_with": "[Flow batch] Close-up of a tall stack of federal budget documents bound in dark blue covers on a mahogany desk, an empty leather chair behind it, warm evening light streaming through a tall window with the Capitol dome blurred outside, tense and solitary, 16:9, photorealistic, cinematic lighting"
+  },
+  "b7": {
+    "role": "context",
+    "rung": "hyperframes",
+    "assets": [
+      "director/b7/director_b7.mp4"
+    ],
+    "made_with": "[HyperFrames] narration: Then came the One Big Beautiful Bill. Massie was one of just two Republicans to oppose it, saying it added at least four trillion dollars to the national debt. The fact that Massie's own campaign had to clarify he supported the original \"No Tax on Tips\" provision shows how badly the label of reflexive obstruction stuck. Trump called him an automatic no vote on just about everything and backed a primary challenge, which is a weird complaint from a guy who built his whole brand on firing people"
+  },
+  "b8": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "director/b8/director_b8.mp4"
+    ],
+    "made_with": "[Flow batch] Dark press conference room with a single empty wooden podium under a bright spotlight, scattered briefing papers on the floor, blurred rows of empty chairs behind it, tense and confrontational, 16:9, photorealistic, cinematic lighting"
+  },
+  "b9": {
+    "role": "context",
+    "rung": "motion",
+    "assets": [
+      "director/b9/director_b9.mp4"
+    ],
+    "made_with": "[motion graphics] template stat for: Massie said he has Trump disappointment syndrome, and Trump has Massie derangement syndrome. He added, \"I have lived rent free in his head.\" He retires in January twenty twenty seven, and the source lists his net worth at around three point one million dollars, mostly in a family farm. The party that used to tolerate its gadflies no longer does. Our take: a three-million-dollar retirement from a farm tells you the primary loser walked away better capitalized than the movement he irritated. So Trump's derangement syndrome has apparently been subsidizing rural real estate -> {\"value\": 3.1, \"decimals\": 1, \"prefix\": \"$\", \"suffix\": \"M\", \"label\": \"Net worth at retirement\", \"sub\": \"Mostly in a family farm\", \"kicker\": \"Massie\"}"
+  }
+}

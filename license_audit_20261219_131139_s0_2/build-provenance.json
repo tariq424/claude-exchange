@@ -1,0 +1,394 @@
+{
+  "s0_0": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "motion\\s0_0.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A middle-aged American man with short graying hair, wearing a dark suit and tie, stands alone in the well of the U.S. House of Representatives chamber, at a microphone on a wooden lectern. Rows of empty dark leather desks and the tiered dais with flags behind him are softly blurred. Late afternoon sunlight slants through tall windows, casting long shadows across the green carpet. Shot on an 85mm lens at eye level, shallow depth of field, documentary photojournalism style. The man's expression is calm but resolute as he references a voting record, his hands resting on the lectern. No text, no captions, no other people in focus. Show Thomas Massie as a photorealistic photograph (natural light, true-to-life skin and clothing, cinematic 35 mm look) that matches their real look, seen from a different angle than any photo of them, framed as a medium shot with their whole head and face clearly in the picture (never cropped at the face, never only hands or clothing). No text, no logos. Stay true to these story facts: Looks: Thomas Massie is a white American man in his mid-50s with short graying hair, usually in a dark suit and tie in Congress and casual clothes on his Kentucky cattle farm; Donald Trump is a white American man in his late 70s with blond swept-back hair and a dark suit with a long red tie; Pete Hegseth is a white American m. People: Thomas Massie: American man, a sitting Republican member of Congress from Kentucky; in his mid-50s; short gra; looks like: white man in his mid-50s, short graying hair, medium build, typically a dark suit and tie in Washington and casual work clothes on his farm. Inside: the U.S. House of\u2026"
+  },
+  "s0_4": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s0_4.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (dolly) from makers"
+  },
+  "s0_6": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s0_6.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s1_1": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s1_1.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s1_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s1_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s2_7": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s2_7.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s3_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s3_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s3_6": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s3_6.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s3_8": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s3_8.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from makers"
+  },
+  "s5_5": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s5_5.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (crane) from flow"
+  },
+  "s5_7": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s5_7.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s6_1": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s6_1.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (crane) from flow"
+  },
+  "s10_2": {
+    "role": "fact_check",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s10_2.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s0_2": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s0_2.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s0_8": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s0_8.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s1_6": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s1_6.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s2_1": {
+    "role": "context",
+    "rung": "stage_atlas",
+    "assets": [
+      "build/conveyor/clips/s2_1.mp4"
+    ],
+    "made_with": "[conveyor STAGE atlas scene] STAGE atlas scene: 1920x1080 clip, 12.0s at real speed then its last frame pushed in for 25.5s"
+  },
+  "s2_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s2_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s2_5": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "motion\\s2_5.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] A lean, middle-aged American congressman with short graying hair, Thomas Massie, stands alone at a simple wooden desk in a modest county government office in Lewis County, Kentucky, in the early 2000s. He wears a plain dark suit with no tie and looks down at a single sheet of paper on the desk, next to an old landline phone and a worn ledger. The room is small and fluorescent-lit, with beige walls, a plain metal filing cabinet, and venetian blinds half-closed against gray morning light. Shot on 35mm, eye-level, medium framing, shallow depth of field, documentary realism, muted colors, no text, no logos, no other people. Show Thomas Massie as a photorealistic photograph (natural light, true-to-life skin and clothing, cinematic 35 mm look) that matches their real look, seen from a different angle than any photo of them, framed as a medium shot with their whole head and face clearly in the picture (never cropped at the face, never only hands or clothing). No text, no logos. Stay true to these story facts: Looks: Thomas Massie is a white American man in his mid-50s with short graying hair, usually in a dark suit and tie in Congress and casual clothes on his Kentucky cattle farm; Donald Trump is a white American man in his late 70s with blond swept-back hair and a dark suit with a long red tie; Pete Hegseth is a white American m. People: Thomas Massie: American man, a sitting Republican member of Congress from Kentucky; in his mid-50s; short gra; looks like: white man in his mid-50s, short graying hair, medium build, typically a dark suit and tie in Washington and casual work clothes on his farm. Inside: the U.S. House of\u2026"
+  },
+  "s2_9": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s2_9.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s2_11": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s2_11.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s3_1": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s3_1.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (crane) from flow"
+  },
+  "s4_2": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s4_2.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s4_5": {
+    "role": "context",
+    "rung": "stage_atlas",
+    "assets": [
+      "build/conveyor/clips/s4_5.mp4"
+    ],
+    "made_with": "[conveyor STAGE atlas scene] STAGE atlas scene: 1920x1080 clip cropped, 11.9s"
+  },
+  "s4_8": {
+    "role": "joke",
+    "rung": "stage_atlas",
+    "assets": [
+      "build/conveyor/clips/s4_8.mp4"
+    ],
+    "made_with": "[conveyor STAGE atlas scene] STAGE atlas scene: 1920x1080 clip, 12.0s at real speed then its last frame pushed in for 15.0s"
+  },
+  "s5_1": {
+    "role": "context",
+    "rung": "motion",
+    "assets": [
+      "motion\\s5_1.mp4"
+    ],
+    "made_with": "[motion graphics] template stat for: Here's the context that's easy to miss: the first Epstein files bill passed so quickly that Trump signed it within a day, while the veto override went 415-5 in the House and 98-1 in the Senate. Our take: those lopsided margins aren't just rebellion\u2014they show how terrified elected Republicans were of being seen as protecting Epstein's circle. Massie didn't just -> {\"value\": 98, \"decimals\": 0, \"prefix\": \"\", \"suffix\": \"\", \"label\": \"Senate veto override vote\", \"sub\": \"98-1 in the Senate\", \"kicker\": \"Context\"}"
+  },
+  "s5_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s5_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from makers"
+  },
+  "s6_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s6_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s6_6": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s6_6.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s6_8": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s6_8.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s7_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s7_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s7_7": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s7_7.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s8_7": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s8_7.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from flow"
+  },
+  "s9_1": {
+    "role": "fact_check",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s9_1.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s9_3": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s9_3.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (pan) from makers"
+  },
+  "s9_6": {
+    "role": "context",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s9_6.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (crane) from flow"
+  },
+  "s9_8": {
+    "role": "fact_check",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s9_8.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s9_10": {
+    "role": "joke",
+    "rung": "animated_still",
+    "assets": [
+      "build/conveyor/clips/s9_10.mp4"
+    ],
+    "made_with": "[conveyor animated still (eased zoom on landed picture)] animated still (push_in) from flow"
+  },
+  "s10_1": {
+    "role": "context",
+    "rung": "stock",
+    "assets": [
+      "assets/s10_1_stock.mp4"
+    ],
+    "made_with": "[Koda stock request] Find a free stock video of Aerial view of a massive outdoor political rally at dusk that allows commercial use. -> https://mixkit.co/free-stock-video/discover/crowd/"
+  },
+  "s4_1": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s4_1.mp4"
+    ],
+    "made_with": "[Flow batch] A smartphone held in shadow displaying a bright social media post, harsh backlight rimming the device, blurred office background, shallow depth of field, 16:9, photorealistic, cinematic lighting Thomas Massie: American man in his mid-50s with short gray hair, often seen in congressional settings. Donald Trump: American man, former and sitting U.S. president; dark suit and long red tie."
+  },
+  "s1_4": {
+    "role": "context",
+    "rung": "motion",
+    "assets": [
+      "motion\\s1_4.mp4"
+    ],
+    "made_with": "[motion graphics] template stat for: technology. The company raised over thirty-two million dollars in venture capital, employed around seventy people, and produced twenty-nine patents. The tech let users interact with computers through touch, and it ended up used in designing cars, jewelry, shoes, dental prosthetics, and reconstructive implants for wounded soldiers. Then he walked away from the startup world and moved onto -> {\"value\": 32, \"decimals\": 0, \"prefix\": \"$\", \"suffix\": \"M\", \"label\": \"Venture capital raised\", \"sub\": \"By the tech startup\", \"kicker\": \"Funding\"}"
+  },
+  "s4_6": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s4_6.mp4"
+    ],
+    "made_with": "[Flow batch] A bartender's tip jar filled with crumpled dollar bills on a dark wooden counter, neon glow reflecting in the glass, moody late-night bar atmosphere, close detail, 16:9, photorealistic, cinematic lighting Thomas Massie: American man in his mid-50s with short gray hair, often seen in congressional settings. One Big Beautiful Bill: A thick legislative document or bill text, perhaps printed on paper in congressional folders."
+  },
+  "s7_1": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s7_1.mp4"
+    ],
+    "made_with": "[Flow batch] A dimly lit, wood-paneled political war room with a large empty conference table, a single desk lamp casting a warm pool of light, quiet and tense atmosphere, 16:9, photorealistic, cinematic lighting Thomas Massie: American man in his mid-50s with short gray hair, often seen in congressional settings."
+  },
+  "s8_1": {
+    "role": "context",
+    "rung": "ai_image",
+    "assets": [
+      "motion\\s8_1.mp4"
+    ],
+    "made_with": "[AI image (cloudflare)] Thomas Massie, a sitting Republican congressman from Kentucky in his mid-50s with short gray hair, stands alone in the empty U.S. House of Representatives chamber in Washington, D.C., just after a devastating primary loss in May 2026; late afternoon light slants through tall windows, casting long shadows across rows of vacant wooden desks and the speaker's dais, while Massie wears a dark suit and looks down at a scattered pile of campaign finance reports on a desk in front of him; the scene is quiet and heavy, framed in a wide shot from the center aisle at eye level, with the American flag hanging limp in the background, photorealistic documentary style with shallow depth of field, emphasizing the isolation of a principled incumbent defeated by record outside spending. Show Thomas Massie as a photorealistic photograph (natural light, true-to-life skin and clothing, cinematic 35 mm look) that matches their real look, seen from a different angle than any photo of them, framed as a medium shot with their whole head and face clearly in the picture (never cropped at the face, never only hands or clothing). No text, no logos. Stay true to these story facts: Looks: Thomas Massie is a white American man in his mid-50s with short graying hair, usually in a dark suit and tie in Congress and casual clothes on his Kentucky cattle farm; Donald Trump is a white American man in his late 70s with blond swept-back hair and a dark suit with a long red tie; Pete Hegseth is a white American m. People: Thomas Massie: American man, a sitting Republican member of Congress from Kentucky; in his mid-50s; short gra; looks like: white man in his mid-50s, short graying hair, medium build, typically a dark suit and tie in Washington and casual work clothes on his farm. Inside: the U.S. House of\u2026"
+  },
+  "s8_3": {
+    "role": "context",
+    "rung": "motion",
+    "assets": [
+      "motion\\s8_3.mp4"
+    ],
+    "made_with": "[motion graphics] template stat for: get flattened when the movement decides you're in the way. In May 2026, Massie lost his primary to Ed Gallrein, a farmer backed by Trump, by about ten percentage points. That margin is not a squeaker. It is a decisive rejection -> {\"value\": 10, \"decimals\": 0, \"prefix\": \"\u2248\", \"suffix\": \" pts\", \"label\": \"margin of loss\", \"sub\": \"May 2026, Massie loses to Ed Gallrein\", \"kicker\": \"Primary\"}"
+  },
+  "s8_8": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s8_8.mp4"
+    ],
+    "made_with": "[Flow batch] A simple balance scale on a wooden desk, one side holding a pile of old coins, the other holding a manila envelope, dramatic single-source lighting, 16:9, photorealistic, cinematic lighting"
+  },
+  "s8_11": {
+    "role": "joke",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s8_11.mp4"
+    ],
+    "made_with": "[Flow batch] A weathered wooden fence running alongside an empty field at dusk, the last light fading over distant hills, long shadows, 16:9, photorealistic, cinematic lighting Kentucky: Rolling green hills and horse farms typical of central Kentucky, with white wooden fences and bluegrass pastures."
+  },
+  "s8_4": {
+    "role": "context",
+    "rung": "motion",
+    "assets": [
+      "motion\\s8_4.mp4"
+    ],
+    "made_with": "[motion graphics] template stat for: from the voters who knew him longest. His campaign raised eight point eight million dollars, and ninety-eight percent of it came from individual donors. That is the kind of donor base most politicians would envy\u2014small checks, loyal supporters, no real institutional -> {\"value\": 98, \"decimals\": 0, \"prefix\": \"\", \"suffix\": \"%\", \"label\": \"from individual donors\", \"sub\": \"$8.8M total raised\", \"kicker\": \"Campaign\"}"
+  },
+  "s8_6": {
+    "role": "context",
+    "rung": "flow_batch",
+    "assets": [
+      "motion\\s8_6.mp4"
+    ],
+    "made_with": "[Flow batch] A lone wooden chair on a farmhouse porch facing a dark field at night, a single dim porch light glowing, cool blue evening tones, quiet and solitary, 16:9, photorealistic, cinematic lighting"
+  }
+}
