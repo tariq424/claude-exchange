@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_short_b2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:02:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\short_b2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=horse%20open%20pasture",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-wild-horses-6062/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  12,
+    "bytes":  3693387,
+    "sha256":  "41dc58e2d259ad3677f2094e18fabff6532bfc5cf034ba4b299f523084c7941e",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D746 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-wild-horses-6062"
+}
