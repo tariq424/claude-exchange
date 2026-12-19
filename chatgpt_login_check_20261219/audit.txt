@@ -1,0 +1,32 @@
+﻿D820 ChatGPT login check 2026-12-19T18:57:53.3154143-05:00
+--- primary-opera ---
+primary-opera: placement inactive \\.\DISPLAY2 parkX=3760
+primary-opera: UIA wait 5s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 10s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 15s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 20s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 25s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 30s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 35s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 40s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 45s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 50s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 55s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 60s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 65s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 70s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 75s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 80s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 85s chars=1292 title=[ChatGPT - Opera]
+primary-opera: UIA wait 90s chars=1292 title=[ChatGPT - Opera]
+primary-opera: PAGE SNIPPET ChatGPT - Opera Browser non-client Browser client Browser contents Top bar container Minimize Maximize Close Tab bar ChatGPT Tab favicon ChatGPT New tab Search tabs Navigation Back Forward Reload Address bar Badge container VPN Page with Protected mode Address field Pinboards Snapshot Privacy Protection Send to My Flow Edit bookmark Downloads Easy setup Opera Account Signed-in Google Docs Offline Extensions Tab island handle Ask AI Bookmarks bar important Google Drive gamil misc Bookmarks Bar (Chrome) Bookmarks Bar (File) (1) Bookmarks bar expander Infobar Container Page container ChatGPT Skip to content Show sidebar Temporary chat What’s on the agenda today? Automate your weekly vehicle tracker Dismiss suggestion Your calendar says Dec 25, but the title says today. Reconcile the event Dismiss suggestion Video Studio test added asset gating. Review the latest changes Video Studio test added asset gating. Review the latest changes Dismiss suggestion Ask ChatGPT Add files and more Select ChatGPT model Instant Dictate Start Voice Notifications alt+T Browser sidebar Opera menu Workspace 1 Workspace 2 Workspace 3 Workspace 4 Workspace 5 Calendar Gmail Facebook Messenger WhatsApp X Playe
+primary-opera: RESULT UNKNOWN neither composer nor login text seen
+primary-opera: screenshot F:\code\claude-exchange\chatgpt_login_check_20261219\primary-opera.png
+primary-opera: own window close posted
+--- yahoo-shadow-brave ---
+yahoo-shadow-brave: placement inactive \\.\DISPLAY2 parkX=3760
+yahoo-shadow-brave: UIA wait 5s chars=3597 title=[ChatGPT - Brave]
+yahoo-shadow-brave: PAGE SNIPPET ChatGPT - Brave Minimize Maximize Close Back Forward Reload Bookmark this tab View site information Address and search bar Separator Brave Shields Brave Rewards Control your music, videos, and more Show sidebar Brave Wallet Leo AI VPN Brave Bookmarks Saved Tab Groups Tab groups Separator important Google Drive gamil misc Bookmarks Bar (Chrome) Bookmarks Bar (File) (1) Bookmarks Bar (Safari) Bookmarks Bar (File) Menu containing hidden bookmarks ChatGPT Skip to content Switch mode, current mode: ChatGPT Search Hide sidebar Chat history Dot1 unread message 1 unread message Create in Space Plugins Pinned Pinned New chat in Pinned Pinned chatClose CapCut Project Close CapCut Project Pinned chat Close CapCut Project Unpin chat Chat actions Pinned chatWeekend Plans for Tariq Weekend Plans for Tariq Pinned chat Weekend Plans for Tariq Unpin chat Chat actions Pinned chatBluetooth and Phone Link Bluetooth and Phone Link Pinned chat Bluetooth and Phone Link Unpin chat Chat actions Pinned chatBluetooth Dongle Recommendation BT-600 Bluetooth Dongle Recommendation BT-600 Pinned chat Bluetooth Dongle Recommendation BT-600 Unpin chat Chat actions Pinned chatExplain August Charges Explain August Ch
+yahoo-shadow-brave: RESULT LOGGED-IN
+yahoo-shadow-brave: screenshot F:\code\claude-exchange\chatgpt_login_check_20261219\yahoo-shadow-brave.png
+yahoo-shadow-brave: own window close posted
