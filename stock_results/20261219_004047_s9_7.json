@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s9_7",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:25:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s9_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=mixed%20group%20of%20horses",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-two-horses-meeting-949/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.3,
+    "bytes":  3230183,
+    "sha256":  "fd98df03ee8a614a6857c2f32ff32e720a9b3f549ce32152fefc8ff0fb77cf39",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D753 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-two-horses-meeting-949"
+}
