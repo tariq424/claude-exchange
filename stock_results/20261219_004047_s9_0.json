@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_004047_s9_0",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T01:23:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_004047\\assets\\s9_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=horse%20sunlit%20pasture",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-horses-grazing-on-the-grass-1949/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  15,
+    "bytes":  4699710,
+    "sha256":  "5ad163967644b8d38a8c2e7d26c18f4b15c1e76002445730de37f5746f432fb3",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D752 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-horses-grazing-on-the-grass-1949"
+}
