@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s6_8",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:52:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s6_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=gavel%20leather%20desk",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-glasses-and-notebooks-on-a-desk-8941/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  16.9,
+    "bytes":  5207186,
+    "sha256":  "5c156375daa9a2e9debe35b8c8e2162cbdd5ff8603f5c5401688f9840db28d33",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D805 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-glasses-and-notebooks-on-a-desk-8941"
+}

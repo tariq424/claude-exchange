@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s7_7",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:53:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s7_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=stone%20bridge%20creek",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-stones-by-the-waterfall-6017/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13,
+    "bytes":  4093151,
+    "sha256":  "a865e148b0f849981d38b56352a04b80af68cb8de849b9f490acb0604ee2ba8e",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D805 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-stones-by-the-waterfall-6017"
+}

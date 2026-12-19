@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s7_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:52:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s7_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20conference%20table%20lamp",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-conference-meeting-9389/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.5,
+    "bytes":  5684022,
+    "sha256":  "5b12d3ea2e2f19b5ebe69b1d3a04dce26a4f1a050c5850a327034beb5abe798d",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D805 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-conference-meeting-9389"
+}
