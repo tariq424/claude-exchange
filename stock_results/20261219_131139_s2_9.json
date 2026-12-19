@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s2_9",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:45:07-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s2_9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/factory/",
+    "download_url":  "https://assets.mixkit.co/videos/17675/17675-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.2,
+    "bytes":  6263459,
+    "sha256":  "5bfdf0542503ab816e40e0fec50aeec3d52b365464a46e5db53fd18657dc4d43",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D803 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: factory"
+}

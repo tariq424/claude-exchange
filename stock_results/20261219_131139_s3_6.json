@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s3_6",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:46:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s3_6_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/landscape/",
+    "download_url":  "https://assets.mixkit.co/videos/1218/1218-1080.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  20,
+    "bytes":  59973196,
+    "sha256":  "fd4b147aa6a5265fc509f59009ab81ca8381d432422a92c327717470731c494d",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D803 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: landscape"
+}
