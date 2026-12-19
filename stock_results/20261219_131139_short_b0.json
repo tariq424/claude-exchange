@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_short_b0",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:35:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\short_b0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20congress%20chamber",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-dancing-in-an-empty-house-8141/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  22.2,
+    "bytes":  6996850,
+    "sha256":  "6b0593ceaa4585abba40b786cd710dd8007c4bc564fd71e95a00a7d5778e7cc0",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D800 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-dancing-in-an-empty-house-8141"
+}
