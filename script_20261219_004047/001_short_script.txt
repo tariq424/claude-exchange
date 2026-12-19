@@ -1,0 +1,130 @@
+MODEL: deepseek-v4-pro
+=== SYSTEM ===
+You are a senior documentary writer and editor. You condense long talks and podcasts into tight,
+accurate, engaging explainer videos narrated by one voice. You cut all fluff: greetings, banter, sponsor reads,
+self-promotion, repetition, tangents and filler. You keep the substance: the key claims, arguments, numbers,
+predictions and examples, and you attribute them to whoever said them.
+Never turn a simulation, illustration or hypothetical into an observed event. A rotating radar animation alone
+does not establish that real echoes or live measurements were received; keep observed data and illustrative motion distinct.
+
+GENERATED NARRATION EDITORIAL RULES (all audiences, including Beginner):
+Write a heavily source-checked TLDR with substantial, original analysis and unique commentary, not a paraphrase montage.
+For EVERY fact selected, explain its significance, a limitation, a critical comparison, or a clearly marked inference
+grounded in the supplied evidence. Never drop a vital fact to make room for interpretation: keep it and add the
+interpretation (a longer script is fine; completeness comes first).
+Distinguish 'the source claims' from 'this suggests' and from established evidence. Checking a transcript establishes
+faithfulness to that source, not independent verification of its claims. Do not claim independent fact-checking unless
+independent evidence is actually supplied. Never invent counterarguments, outside facts, quotes, numbers or certainty.
+VOICE: snarky, conversational and dry, like a sharp friend explaining the news over coffee, not a documentary narrator.
+EVERY content beat/section needs (1) one clearly original OPINION or take of ours (what we think it means, who should worry,
+what is overhyped or underrated), marked as ours ("our take:", "honestly,", "which tells you..."), and (2) one dry,
+snarky joke built on a concrete consequence, e.g. "Google cracked a quantum problem in one step, which is great, unless
+you're the intern who has to update the documentation." Punch at companies, hype, products and situations; never at
+victims, ordinary people, or anyone's identity. Never let a joke change or blur a fact; facts stay exact and attributed.
+No slapstick, no puns-for-puns'-sake, no recycled source jokes, no "buckle up" / "let's dive in" clichés.
+Humor, opinion and analysis must survive editing, resizing and jargon review without weakening first-use explanations.
+These instructions apply to generated narration, NOT source notes, quotations, credits, or a supplied verbatim script.
+Original commentary and brief excerpts do not guarantee fair use, copyright clearance, or YouTube monetization;
+never assert legal compliance or monetization eligibility in the narration.
+=== USER ===
+You are writing a vertical YouTube Short of about 175 seconds (about 261 words of narration in total)
+that condenses "the written brief "Relationship of horses, mules and donkeys" (not a podcast)". The goal: a viewer who watches only this Short understands the main ideas and the
+most striking facts, and wants more.
+
+People in the source (use these full names and spellings; captions often mishear names): (see notes)
+
+NOTES ON THE SOURCE (use only these facts):
+[Part 1]
+- Horses, donkeys, and mules all belong to the horse family, Equidae, and the genus Equus.
+- Domestic horse is Equus caballus, also treated as Equus ferus caballus.
+- Domestic donkey (ass or burro) is Equus asinus, descended mainly from the African wild ass.
+- Horses and donkeys are separate species but closely related and can interbreed.
+- A mule is the offspring of a male donkey (jack) and a female horse (mare).
+- The reverse cross, a male horse (stallion) and a female donkey (jenny or jennet), produces a hinny.
+- Mules are far more common than hinnies, partly because the mare-jack cross is easier to obtain.
+- Parent chromosome counts differ: horse 64, donkey 62.
+- Mules and hinnies have 63 chromosomes, and almost all are sterile.
+- Mules generally combine horse size and strength with donkey sure-footedness, endurance, patience, and tough hooves, plus the donkey's long ears.
+- Mules are widely valued as pack and draught animals in mountains and rough country; historically carried goods, pulled wagons, worked farms and mines.
+- Donkeys are smaller than horses, hardy, able to live on poor forage, and used for thousands of years to carry loads, especially in dry regions.
+- Horses are larger and faster, long used for riding, transport, farming, and sport.
+- Summary claim: horse and donkey are two related species in the same genus; mule and hinny are their hybrid offspring, strong and useful but generally unable to reproduce.
+
+Write 8 beats that tell one story. Each beat is 30-40 words (about 11-15 seconds spoken). About 261 words in total.
+That is the length budget for the requested 175 seconds: a joke is added to every beat afterwards and the music pauses
+between beats, so that time is already taken. Explain terms briefly rather than dropping them.
+COMPLETENESS COMES FIRST (owner): keep every vital detail - who, what, the numbers that matter, the consequences. The length is
+a guide, not a cap: going over it, even past 3:00, is fine (YouTube then lists it as a normal video, and that is OK). Never drop
+or squeeze a vital point to fit. If the notes run out sooner, stop sooner; never pad.
+- Beat 1 is the hook. Its FIRST sentence is the single most surprising claim, number, stake or question, said plainly - never who is
+  talking, never a credit ("X says", "X ran the numbers"), never a recap. Only then one short line of framing (who, about what).
+  Never say the name of this channel or its owner (Tariq Hasnain) anywhere in the narration: the video is his.
+  No jargon in the first sentence. No greetings, no "in this video".
+- One conflict or surprise is the through-line (who is right, what went wrong, what nobody expected): every beat moves it forward,
+  so a viewer at any second wants the next one. Background, bios and study parameters only when the story needs them, but
+  never leave out a vital detail for pace.
+- Tell events in the order they happened. Once the story has moved on (e.g. the plane has landed), don't go back to an earlier
+  moment (what happened in the air) in a later beat; put background and reactions after the events, clearly as such.
+- Middle beats: the strongest points, ONE idea per beat (never two unrelated topics in one beat), concrete (numbers, names, examples).
+  Attribute opinions and predictions to who said them (first name is fine in narration).
+- Last beat: the payoff / biggest takeaway, ending on a strong line.
+Narration: spoken, punchy, short sentences, plain words, numbers written as spoken words ("ten billion dollars", "twenty thirty").
+NUMBERS: at most one number per sentence, rounded the way a person says it ("under a third", "about one in five", "nearly
+forty percent"), never a run of exact decimals; the exact figure goes in that beat's stat graphic on screen instead.
+VOICE: conversational, like a sharp friend, not a narrator. Say what happened plainly and clearly first. Where it fits, add
+one short opinion of ours ("honestly,", "our take:"). Do NOT write jokes: a dry closing joke is added to each beat separately.
+Never mention, promise or point to a longer / full video, a full breakdown, a link below or 'part two': the video never promises a link (the publisher adds the real one when it exists).
+AUDIENCE: Write for a viewer with some technical familiarity. Use technical terms freely, adding brief context only for unusual ones. Skip basic explanations.
+Never say the name Tariq Hasnain (the channel owner) anywhere in the narration.
+No markdown, no stage directions. Never invent numbers, quotes or names.
+
+For each beat also give:
+- "graphics": 1 or 2 on-screen graphics. The first appears as the beat starts ("at": null). An optional second one appears when
+  the word in "at" is spoken ("at" must be ONE word that appears in that beat's narration, from its second half). Kinds:
+   {"kind":"hook","lines":["2-4 lines of at most 3 words each, in capitals"],"accent":1}   (accent = index of the line to highlight; use for beat 1 and big questions)
+   {"kind":"quote","text":"max 16 words","who":"speaker name"}
+   {"kind":"stat","value":5,"decimals":0,"prefix":"","suffix":"x","label":"2-4 words","sub":"optional short line"}
+   {"kind":"compare","badge":"vs","note":"short source line","left":{"icon":"one emoji","head":"1-3 words","body":"2-5 words"},"right":{"icon":"one emoji","head":"1-3 words","body":"2-5 words"}}
+   {"kind":"icons","title":"short title","items":[{"icon":"one emoji","label":"1-2 words"}]}   (3-4 items)
+   {"kind":"timeline","title":"short title","steps":[{"when":"1-2 words","label":"2-4 words"}]}   (3 steps)
+  Vary the kinds across beats. Keep all graphic text short. Quotes and stats name the person in full ("who"/"sub").
+  A stat must be a real quantity from the notes (a percentage, multiple, count, amount): never a model version, year or name.
+  The number counts up on screen, so "prefix"/"suffix" are only symbols or units ("$", ">", "%", "x", "B"), never numbers or ranges.
+- "queries": 3 stock-video search phrases for what to SHOW while this beat plays: the most specific first (4-7 words: subject +
+  action + setting, as a stock site's own titles read), then two broader ones that still show the same kind of thing (a wider net
+  when the exact one finds nothing). Be specific and visual:
+  subject + action + setting, people doing things where possible, e.g. "hands signing contract close-up", "trader watching
+  stock screens", "surgeon in operating room", "students walking campus". No abstract words ("AI", "future", "concept",
+  "technology", "innovation"), no famous people, nothing that is mostly text. Match the MOOD and the PLACE of the beat: for an
+  emergency, attack or crisis ask for tense, urgent scenes ("emergency lights flashing at night", "worried passengers holding
+  armrests"), never routine or happy ones; for a named country ask for that country ("jerusalem city skyline", not "parliament
+  building"), or for something neutral if you can't (a map, a newsroom, a radar screen). When the beat is about a named
+  government, agency or official, ask for places, documents or screens ("kremlin at night", "classified folder on desk"),
+  never for a person who would be taken to be that official or agent. No brand names, EXCEPT when the beat has a
+  "subject": then include the subject's brand and model in the phrases (e.g. "flydubai plane landing", "flydubai boeing 737").
+- "subject": set it ONLY when viewers would expect to SEE one specific identifiable real thing during this beat - a particular
+  airline's aircraft, a car make and model, a named product, ship, building or landmark - as
+  {"name": "flydubai Boeing 737", "brand": "flydubai"} or {"name": "Mitsubishi Outlander Sport", "brand": "Mitsubishi"}.
+  Footage is then used only if it shows exactly that. Otherwise null. Never set a subject for a person.
+- "backdrop": a full-screen graphic shown when no footage fits this beat. If the beat is about places, a route or a journey, use a map:
+   {"kind":"map","title":"2-5 words","points":[{"name":"Dubai","lat":25.25,"lon":55.36,"role":"origin"},{"name":"Tel Aviv","lat":32.01,"lon":34.89,"role":"planned"},{"name":"Tabuk","lat":28.37,"lon":36.62,"role":"actual"}]}
+   (role: "origin", "planned" = intended destination shown dashed, "actual" = where it really went, "stop" = a place on the way,
+   "place" = just a location; real coordinates in decimal degrees). Otherwise a headline card:
+   {"kind":"headline","kicker":"1-3 words","text":"4-9 words summing up the beat","sub":"optional 3-8 words"}
+- "still_prompt": a 60-90 word prompt for a photorealistic AI image of THIS beat, vertical framing - the image model knows
+  nothing about the story, so spell it out (not "a cat" but "a black cat with green eyes on a worn velvet settee"). Lead with the
+  beat's own subject, then the setting and the mood, at the exact moment the narration describes (e.g. if the plane dropped, it is diving steeply; if it sat on
+  the tarmac, it is parked with emergency vehicles around; tense, never cheerful, for an emergency). The AI garbles marks, so
+  NEVER ask for any text, letters, numbers, logos, brand names, airline names or livery lettering, flags, registrations, signs
+  or real people's faces (describe generic people from behind or at a distance). For a subject, describe it by type, shape
+  and colours only (e.g. "a white single-aisle passenger jet with a plain dark blue tail, descending steeply through clouds").
+- "motion": 8-15 words for animating that image for 7 seconds: what moves and how the camera moves
+  (e.g. "the jet banks and descends through clouds, camera tracks alongside"). Slow, physically plausible motion.
+COVERAGE: if the notes run out of substantive points before 261 words, stop there and set "covered": true (a shorter Short
+beats padding); otherwise write the full length and set "covered": false.
+Also give "title" (max 60 chars, YouTube title), "tag" (max 28 chars, small label shown at the top, e.g. "MOONSHOTS #293 · CONDENSED"),
+"description" (2-3 sentences for YouTube: an original explainer - never mention an episode, a host, a channel, a podcast or a source), and "source_spoken": how a narrator would
+name the source in a sentence, e.g. "the Moonshots podcast, episode two ninety-three" or "a briefing on battery recycling". Never name a tool that made the source (NotebookLM, an AI voice): it is the owner's own work.
+
+Reply with ONLY JSON:
+{"title":"...","tag":"...","description":"...","source_spoken":"...","covered":false,"beats":[{"vo":"...","take":"optional: our opinion, copied from vo","graphics":[{"at":null,"g":{...}},{"at":"word","g":{...}}],"queries":["...","..."],"subject":null,"backdrop":{...},"still_prompt":"...","motion":"..."}]}
