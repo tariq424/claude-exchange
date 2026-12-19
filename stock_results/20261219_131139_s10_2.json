@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261219_131139_s10_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-19T13:39:13-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261219_131139\\assets\\s10_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=judge%20gavel%20flag",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-gay-couple-holding-the-pride-flag-4089/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  28.7,
+    "bytes":  8811833,
+    "sha256":  "e8d9acae3dd74ee0cb31e80d389cc3469c388caff46fa17d2e77447475129b3f",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D801 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-gay-couple-holding-the-pride-flag-4089"
+}
