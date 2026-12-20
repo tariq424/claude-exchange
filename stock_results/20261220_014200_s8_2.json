@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s8_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:35:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s8_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=delivery%20van%20parked%20curb",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-approaching-parked-car/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  18.6,
+    "bytes":  5719170,
+    "sha256":  "f987b25d7a09f29c8af7d5cc79b6cd7d2a982eb105b09a3dec87c253ec452616",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D832 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-woman-approaching-parked-car"
+}
