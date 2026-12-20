@@ -1,0 +1,48 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261220_014200_021253_6",
+ "created_at": "2026-12-20T02:12:53",
+ "job_id": "20261220_014200",
+ "requests": [
+  {
+   "request_id": "20261220_014200_s7_7",
+   "beat": "s7_7",
+   "kind": "explainer",
+   "query": "loading dock empty truck",
+   "shot": "Medium shot of a loading dock at a warehouse with an empty truck bay, industrial doors open, cool fluorescent light",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of loading dock empty truck that allows commercial use.",
+   "people_allowed": true,
+   "context": "Honestly, Amazon's three options sound like a multiple-choice quiz where only one answer doesn't involve the word 'lawyer.'",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261220_014200\\assets\\s7_7_stock.mp4",
+   "batch": "20261220_014200_021253_6"
+  },
+  {
+   "request_id": "20261220_014200_s8_2",
+   "beat": "s8_2",
+   "kind": "explainer",
+   "query": "van parked curb boxes",
+   "shot": "Slow push-in shot of a generic delivery van parked at a curb in a residential New York City neighborhood, cardboard boxes visible through the open rear doors, late afternoon golden light",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of van parked curb boxes that allows commercial use.",
+   "people_allowed": true,
+   "context": "New York City passed the country's first last-mile delivery licensing regime, forty-one to eight, aimed squarely at Amazon's subcontractor model. It takes",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261220_014200\\assets\\s8_2_stock.mp4",
+   "batch": "20261220_014200_021253_6"
+  }
+ ]
+}
