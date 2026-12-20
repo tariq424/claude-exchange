@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s3_7",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows two men in white t-shirts loading plain cardboard boxes into the back of a cargo van, then arranging boxes on shelving inside the van, one wearing red gloves. The prompt asked for two delivery workers in reflective vests loading packages into an unmarked cargo van on a narrow New York street, overcast documentary medium shot. The deciding point is that the main subject - two workers loading packages into a cargo van - is clearly present; the missing reflective vests and visible New York street are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "reply":  "s3_7 | PASS | The clip shows two men in white t-shirts loading plain cardboard boxes into the back of a cargo van, then arranging boxes on shelving inside the van, one wearing red gloves. The prompt asked for two delivery workers in reflective vests loading packages into an unmarked cargo van on a narrow New York street, overcast documentary medium shot. The deciding point is that the main subject - two workers loading packages into a cargo van - is clearly present; the missing reflective vests and visible New York street are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "delivered_at":  "2026-12-20T15:37:25-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s3_7_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s3_7_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D908 at 1.63s/8.13s/14.64s of the 16.27s 1920x1080 clip (sha256 e1c544a4fbbe247f5cb8ebb82f4185636d55c57eda3be0b7298265a14ca6f3f2): two men in white t-shirts handling cardboard boxes at the open rear of a white van with trees behind, then inside the van bending over blue metal shelving with boxes stacked on shelves, red glove visible in final frame; no reflective vests, no readable logos, no street scene."
+}
