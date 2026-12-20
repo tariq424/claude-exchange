@@ -1,0 +1,63 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_122552_short_b6",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T13:13:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\assets\\short_b6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=van%20rear%20doors%20boxes",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-casual-chat-by-the-van/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.4,
+    "bytes":  3461957,
+    "sha256":  "101c40d801708a53855cdd8b777cbac9c07e9f3d67c83788de2a3ca9dc825459",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D845 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-casual-chat-by-the-van",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=van%20rear%20doors%20boxes",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=van%20rear%20doors%20boxes",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=packages%20inside%20delivery%20van",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=packages%20inside%20delivery%20van",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=delivery%20van%20cargo%20boxes",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}

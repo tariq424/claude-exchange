@@ -1,0 +1,23 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_122552_s0_3",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-20T13:14:07-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\assets\\s0_3_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "D845 no-restrictions search (private Opera address-bar search + free-stock/Commons candidates) found no downloadable free clip or licensed still at all for: Zohran Mamdani press conference podium microphones; made-image rung not done in this job",
+    "options":  [
+
+                ],
+    "attribution":  ""
+}
