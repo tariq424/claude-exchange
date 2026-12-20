@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_014200_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T01:54:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482007,
+    "sha256":  "2cc6cbb816cf106eb85b6b5c3cf3aca188114b0ff1524903e80e3d73fa68b3a6",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clenched%20Teeth.mp3 Title: Clenched Teeth by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Clenched Teeth Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: tense cinematic build-up, low pulsing strings and ticking pulse, 15-20 seconds, orchestral brass and timpani, opening cue ending on a clean hit (Long hook). Claude decides include/exclude."
+}
