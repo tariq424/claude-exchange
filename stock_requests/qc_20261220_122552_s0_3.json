@@ -1,7 +1,7 @@
 {
  "schema": "stock-request-batch/1",
  "batch_id": "qc_20261220_122552_s0_3",
- "created_at": "2026-12-20T13:56:36",
+ "created_at": "2026-12-20T16:05:15",
  "job_id": "20261220_122552",
  "requests": [
   {
@@ -9,14 +9,14 @@
    "kind": "video_qc",
    "account": "koda",
    "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT, City Council Speaker, Amazon spokesperson, spokesperson, Speaker included (an AI likeness of a named person is not allowed); a described, unnamed person type is fine. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
-   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_animated_still.mp4",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_flow.mp4",
    "clip_kind": "ai",
    "prompt": "Mayor Zohran Mamdani at a press conference podium in New York City Hall, microphones clustered in front of him, serious expression, sober dark suit and tie, soft broadcast lighting, medium frontal shot, , Keep strict demands: no on-screen text, no diagrams/infographics. AI-made: ANY recognisable real person is REJECT.",
    "narration": "a business license and meet safety and transparency standards. The amended version leaves Amazon, FedEx, and others with four compliance options, and it strips companies of the ability to dictate routes, set delivery targets, install van-monitoring tech, or hire, fire, and discipline",
    "avoid": "",
    "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
    "deliver": "the stock-result/1 JSON only (verdict + reason)",
-   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_animated_still.mp4"
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_flow.mp4"
   }
  ]
 }
