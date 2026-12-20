@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_014200_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T01:57:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2161607,
+    "sha256":  "3b23f9e2f337b71ed53d5b665f937caf7d18a6930207b999b14a74730d783238",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3 Title: Dark Times by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Dark Times Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with acoustic guitar and soft percussion, quiet background under narrator for the whole of a short vertical news video, steady no sudden loud peaks (Short bed). Claude decides include/exclude."
+}

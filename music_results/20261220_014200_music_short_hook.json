@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_014200_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T01:57:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "fcada026ca3df5ee19bd9d9772f2b71afccb1005c759aac5756b99c13e141b46",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3 Title: Volatile Reaction by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Volatile Reaction Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: tense cinematic build-up, low pulsing strings and ticking pulse, 15-20 seconds, orchestral brass and timpani, opening cue of a short vertical news video ending on a clean hit (Short hook). Claude decides include/exclude."
+}
