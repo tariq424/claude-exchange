@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s6_6",
+ "created_at": "2026-12-20T13:58:45",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s6_6",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT, City Council Speaker, Amazon spokesperson, spokesperson, Speaker included (an AI likeness of a named person is not allowed); a described, unnamed person type is fine. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_6_animated_still.mp4",
+   "clip_kind": "ai",
+   "prompt": "Amazon spokesperson Kelly Nantel, a woman in her 40s with shoulder-length hair, speaks at a press event. She wears a dark blazer and stands behind a simple podium. The backdrop is a neutral corporate gray with subtle, out-of-focus shapes suggesting a logo-free event. Indoor stage lighting illuminates her face clearly. Medium frontal shot, 85mm lens, . Professional, corporate mood. Keep strict demands: no on-screen text, no diagrams/infographics. AI-made: ANY recognisable real person is REJECT.",
+   "narration": "so adding a licensing fee feels like piling on. Our take: the fee targets Amazon, not them, and Amazon could absorb it instead of passing it along. The company's own messaging leans hard on consumer pain. Amazon spokesperson Kelly Nantel called the law a bad outcome for New Yorkers, a line designed to make this about customers rather than the company's margins.",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_6_animated_still.mp4"
+  }
+ ]
+}
