@@ -1,0 +1,15 @@
+{
+    "request_id":  "qc_20261220_122552_s3_7",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s3_7_stock.mp4",
+    "bytes":  14874339,
+    "sha256":  "e1c544a4fbbe247f5cb8ebb82f4185636d55c57eda3be0b7298265a14ca6f3f2",
+    "duration_sec":  16.266667,
+    "width":  1920,
+    "height":  1080,
+    "frames":  [
+                   "f1.jpg@1.63s:18103",
+                   "f2.jpg@8.13s:26315",
+                   "f3.jpg@14.64s:21474"
+               ],
+    "extracted_at":  "2026-12-20T15:35:13-05:00"
+}
