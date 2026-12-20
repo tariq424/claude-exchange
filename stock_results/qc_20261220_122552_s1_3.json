@@ -1,0 +1,12 @@
+{
+  "schema": "stock-result/1",
+  "request_id": "qc_20261220_122552_s1_3",
+  "status": "delivered",
+  "verdict": "REJECT",
+  "reason": "The clip shows a single man in a yellow hard hat and reflective vest, clipboard in hand, kneeling in a house doorway inspecting the front door's latch and hinges; no cargo van, warehouse, or other workers appear in any frame. The prompt asked for a safety trainer in a reflective vest demonstrating a van door latch to two workers outside a warehouse with a cargo van behind them. The deciding point is that this is a lone residential door inspection, not a van-latch training demonstration - the beat's main subject is missing, so this is the wrong subject.",
+  "reply": "s1_3 | REJECT | The clip shows a single man in a yellow hard hat and reflective vest, clipboard in hand, kneeling in a house doorway inspecting the front door's latch and hinges; no cargo van, warehouse, or other workers appear in any frame. The prompt asked for a safety trainer in a reflective vest demonstrating a van door latch to two workers outside a warehouse with a cargo van behind them. The deciding point is that this is a lone residential door inspection, not a van-latch training demonstration - the beat's main subject is missing, so this is the wrong subject.",
+  "delivered_at": "2026-12-20T15:06:01",
+  "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_3_stock.mp4",
+  "source": "koda-video-qc",
+  "notes": "Koda's verdict recovered by Claude from D893-qc-result-qc_20261220_122552_s1_3 (her result script failed on an apostrophe; verdict and reason copied verbatim)"
+}
