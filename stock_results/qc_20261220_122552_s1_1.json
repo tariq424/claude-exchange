@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s1_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a person in a black beret talking on a phone at a home desk, with a laptop and a monitor displaying colourful design graphics; no municipal licensing office, clerk behind frosted glass, waiting customer, vinyl chair, or office forms appear in any frame. The prompt asked for a municipal licensing office interior with a clerk visible behind frosted glass and a customer waiting in a vinyl chair under warm fluorescent light. The deciding point is that the licensing-office setting - the beat main subject - is entirely missing, so this is the wrong subject.",
+    "reply":  "s1_1 | REJECT | The clip shows a person in a black beret talking on a phone at a home desk, with a laptop and a monitor displaying colourful design graphics; no municipal licensing office, clerk behind frosted glass, waiting customer, vinyl chair, or office forms appear in any frame. The prompt asked for a municipal licensing office interior with a clerk visible behind frosted glass and a customer waiting in a vinyl chair under warm fluorescent light. The deciding point is that the licensing-office setting - the beat main subject - is entirely missing, so this is the wrong subject.",
+    "delivered_at":  "2026-12-20T14:41:24-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_1_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_1_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D890 at 2.56s/12.82s/23.07s of the 25.63s 1920x1080 clip (sha256 0e1d3ea695181e3caf4592551a4990daf75452dee8172f7d4b0d93839855e35f): person in a black beret on a phone at a home desk, laptop and monitor with design graphics, plant and sticky notes; no licensing office, clerk, frosted glass, waiting customer, or forms."
+}
