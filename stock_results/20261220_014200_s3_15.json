@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s3_15",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:25:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s3_15_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=council%20chamber%20gallery",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-audience-5684/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13,
+    "bytes":  4116495,
+    "sha256":  "6404e760aff70e5c2038087e8b009bb1bc272dc791a32740ebfb2ba4827625f1",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D829 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-audience-5684"
+}

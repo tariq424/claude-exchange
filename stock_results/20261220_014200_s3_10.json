@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s3_10",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:24:48-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s3_10_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=driver%20navigation%20gps",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-behind-the-driver-5883/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.2,
+    "bytes":  2874234,
+    "sha256":  "21ed14beeca34cc7dcbe7e9e2381acc0099ade806e36e26298f4120ea63dace3",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D829 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-behind-the-driver-5883"
+}
