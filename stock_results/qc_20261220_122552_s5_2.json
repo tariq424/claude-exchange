@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s5_2",
+    "status": "delivered",
+    "verdict": "PASS",
+    "reason": "The clip shows a busy city avenue at street level - pedestrians crossing, a yellow taxi passing close to camera, blurred traffic lights and buildings. The prompt asked for a busy New York avenue from a delivery worker handlebar perspective with taxis and pedestrians blurring past. There is no visible handlebar or bike, but the main subject - fast, blurred avenue traffic with taxi and pedestrians - is present, so this is near enough and a PASS.",
+    "reply": "s5_2 | PASS | The clip shows a busy city avenue at street level - pedestrians crossing, a yellow taxi passing close to camera, blurred traffic lights and buildings. The prompt asked for a busy New York avenue from a delivery worker handlebar perspective with taxis and pedestrians blurring past. There is no visible handlebar or bike, but the main subject - fast, blurred avenue traffic with taxi and pedestrians - is present, so this is near enough and a PASS.",
+    "delivered_at": "2026-12-20T15:51:48-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_2_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_2_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D914 at 2.47s/12.33s/22.2s of the 24.67s 1920x1080 clip (sha256 0aeb1e7e60aa0af0d71afc6b4881008523c5285ac6f58594e2007043b8517abc): low blurred street-level crossing, pedestrian legs, yellow taxi wheel and body, traffic light bokeh; no handlebar visible, no readable signs or identifiable faces."
+}

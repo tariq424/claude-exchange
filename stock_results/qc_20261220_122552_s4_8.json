@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s4_8",
+    "status": "delivered",
+    "verdict": "REJECT",
+    "reason": "The clip shows a smiling courier in a cap and glasses holding a tablet at the open rear doors of a van stacked with FRAGILE-labelled boxes. The prompt asked for a wide street shot of a small independent delivery company office exterior - a nondescript one-story building with a glass door and several unmarked vans parked out front. The deciding point is that the main subject, the office building exterior with parked vans, is entirely missing; a courier portrait at a loaded van is a different subject, so this is a REJECT.",
+    "reply": "s4_8 | REJECT | The clip shows a smiling courier in a cap and glasses holding a tablet at the open rear doors of a van stacked with FRAGILE-labelled boxes. The prompt asked for a wide street shot of a small independent delivery company office exterior - a nondescript one-story building with a glass door and several unmarked vans parked out front. The deciding point is that the main subject, the office building exterior with parked vans, is entirely missing; a courier portrait at a loaded van is a different subject, so this is a REJECT.",
+    "delivered_at": "2026-12-20T15:51:48-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_8_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_8_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D914 at 1.79s/8.95s/16.11s of the 17.9s 1920x1080 clip (sha256 fdd90f21b29c5c6aa7ad4e462bce9e14ce461ca9b89f77da3f6456b6a1a1c5e3): courier with tablet at open van rear doors, stacked FRAGILE boxes, plain wall behind; no office exterior, no glass door, no row of parked vans, no street wide shot."
+}

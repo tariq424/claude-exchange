@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s4_10",
+    "status": "delivered",
+    "verdict": "PASS",
+    "reason": "The clip shows a delivery driver in a yellow reflective vest holding a single brown cardboard package in the cab of her van, seen through the side mirror. The prompt asked for a driver in a reflective vest carrying a single brown package toward a plain white van on a city street. The walking-toward-the-van framing differs, but the main subject - vested delivery driver, single package, van - is all present, so this is near enough and a PASS.",
+    "reply": "s4_10 | PASS | The clip shows a delivery driver in a yellow reflective vest holding a single brown cardboard package in the cab of her van, seen through the side mirror. The prompt asked for a driver in a reflective vest carrying a single brown package toward a plain white van on a city street. The walking-toward-the-van framing differs, but the main subject - vested delivery driver, single package, van - is all present, so this is near enough and a PASS.",
+    "delivered_at": "2026-12-20T15:51:48-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_10_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_10_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D914 at 1.95s/9.73s/17.52s of the 19.47s 1920x1080 clip (sha256 c5f2a0494bb962dce41b6e492fe3b9b6b8d223a0f2ca0a6d248fd9dd59be64ba): woman in hi-vis vest in van cab holding a brown cardboard package, side-mirror framing; no walking shot, no logos."
+}

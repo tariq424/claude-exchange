@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s5_5",
+    "status": "delivered",
+    "verdict": "REJECT",
+    "reason": "The clip shows a woman with a shopping basket browsing a supermarket refrigerated meat aisle, with a large Coverr watermark across the frame. The prompt asked for the inside of a small delivery storefront office - a wooden counter with stacked parcels and the owner standing behind it. The deciding point is that the main subject is entirely missing and a different one is shown: a grocery meat aisle is not a delivery office counter, so this is a REJECT.",
+    "reply": "s5_5 | REJECT | The clip shows a woman with a shopping basket browsing a supermarket refrigerated meat aisle, with a large Coverr watermark across the frame. The prompt asked for the inside of a small delivery storefront office - a wooden counter with stacked parcels and the owner standing behind it. The deciding point is that the main subject is entirely missing and a different one is shown: a grocery meat aisle is not a delivery office counter, so this is a REJECT.",
+    "delivered_at": "2026-12-20T15:51:48-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_5_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_5_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D914 at 2.6s/13.02s/23.43s of the 26.03s 1920x1080 clip (sha256 b0093ca2100f6266c8ae640b3d6519a76e4a1fcd0973954b6907b7273fe7d1c8): woman at supermarket meat freezers with basket, visible Coverr watermark; no counter, no parcels, no storefront owner."
+}
