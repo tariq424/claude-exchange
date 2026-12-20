@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s7_5",
+ "created_at": "2026-12-20T14:30:13",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s7_5",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names City Council Speaker, Amazon spokesperson, spokesperson, Speaker, a different person shown is a wrong person. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_5_stock.mp4",
+   "clip_kind": "real",
+   "prompt": "JUDGE SUBJECT ONLY: licensed stock / real footage \u2014 score whether the clip's SUBJECT matches the beat. Never penalize archival look, grain, fuzziness, low resolution, or lack of photorealism. Beat subject: A brown UPS delivery truck and a white USPS delivery van park side by side on a quiet residential street. Midday sun, no people. The trucks are unmarked except for the expected branded liveries: brown for UPS, white and blue for USPS. Wide shot from across the street, 35mm lens, slightly lower angle. The scene is mundane and everyday, showing different delivery networks coexisting.",
+   "narration": "but not a long one. That's not a blip; it's framed as a structural exit. Council Speaker Menin, who backed the bill, keeps it colder: she says she doesn't want to get into the head of what Amazon will or will not do. That's less reassuring than it sounds. Each path costs money, and for Amazon,",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_5_stock.mp4"
+  }
+ ]
+}
