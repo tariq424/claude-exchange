@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_093402_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T09:53:27-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_093402\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482024,
+    "sha256":  "6a2aae20ebd097887187138a40fd2def377ad90ae1c403993a5652847d7e035e",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clash%20Defiant.mp3 Title: Clash Defiant by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Clash Defiant Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with acoustic guitar and soft percussion, opening cue ending on a clean hit (Long hook). Claude decides include/exclude."
+}

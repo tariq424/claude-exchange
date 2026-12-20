@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_093402_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T09:53:52-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_093402\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162198,
+    "sha256":  "33e009cb211c25e6b91115b42b34108a69f8ab06a4a2f6eb4575084b653895f1",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3 Title: Bittersweet by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Bittersweet Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with electric piano and brushed drums, quiet background under narrator, steady no sudden loud peaks (Long bed). Claude decides include/exclude."
+}
