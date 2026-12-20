@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s7_1",
+    "status": "delivered",
+    "verdict": "REJECT",
+    "reason": "The clip shows a heavily defocused night scene of bridge and city lights as soft bokeh circles against a dark sky in all three frames. The prompt asked for a wall calendar showing a twelve-month span of abstract month grids hanging on a plain office wall, in soft natural light. The deciding point is that the main subject - the wall calendar - is entirely missing; this is an out-of-focus night-lights shot, so this is a REJECT.",
+    "reply": "s7_1 | REJECT | The clip shows a heavily defocused night scene of bridge and city lights as soft bokeh circles against a dark sky in all three frames. The prompt asked for a wall calendar showing a twelve-month span of abstract month grids hanging on a plain office wall, in soft natural light. The deciding point is that the main subject - the wall calendar - is entirely missing; this is an out-of-focus night-lights shot, so this is a REJECT.",
+    "delivered_at": "2026-12-20T16:25:52-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_1_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_1_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D926 at 2.8s/14s/25.2s of the 28s 1920x1080 clip (sha256 61b1e3c2a0e5b84c9cf7a1789b2011bac6ddfb4bc6679639285a6c2912c057a5): defocused suspension-bridge and traffic lights as bokeh at night in every frame; no calendar, no month grids, no office wall."
+}

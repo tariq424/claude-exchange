@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s7_5",
+    "status": "delivered",
+    "verdict": "PASS",
+    "reason": "The clip shows a white USPS delivery van in close view on a sunny, tree-lined residential street with brownstone buildings, then receding down that street past parked cars. The prompt asked for a brown UPS truck and a white USPS van parked side by side on a quiet residential street at midday with no people. No UPS truck is visible, but the main subject - a branded delivery van on a quiet residential street in midday sun - is clearly present, so this is near enough and a PASS.",
+    "reply": "s7_5 | PASS | The clip shows a white USPS delivery van in close view on a sunny, tree-lined residential street with brownstone buildings, then receding down that street past parked cars. The prompt asked for a brown UPS truck and a white USPS van parked side by side on a quiet residential street at midday with no people. No UPS truck is visible, but the main subject - a branded delivery van on a quiet residential street in midday sun - is clearly present, so this is near enough and a PASS.",
+    "delivered_at": "2026-12-20T16:25:52-05:00",
+    "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_5_stock.mp4",
+    "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s7_5_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D926 at 2s/10s/18s of the 20s 1920x1080 clip (sha256 f61cf1813b51e9f629a647c17abdb11954f3080d1ce56cbcb290f1828ed168ec): white USPS van with eagle livery filling the first frame on a brownstone residential street, then seen receding in the distance past parked cars and bare trees; no brown UPS truck in any frame."
+}
