@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s0_4",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:19:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s0_4_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/rally/",
+    "download_url":  "https://assets.mixkit.co/videos/50396/50396-1080.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  13.1,
+    "bytes":  49556944,
+    "sha256":  "ea786d785979283431367133226e4fbaadc7978f22327f93238a8111674ea966",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D827 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=False; subject label: rally"
+}

@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_short_b0",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:18:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\short_b0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=city%20council%20chamber",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-a-young-man-walking-around-the-city-4143/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.5,
+    "bytes":  5581346,
+    "sha256":  "358d1f071c1c5e3272bd39eb384696f6f926b28983482042b8316a1bad647e15",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D827 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-a-young-man-walking-around-the-city-4143"
+}

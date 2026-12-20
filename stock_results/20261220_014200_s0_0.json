@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s0_0",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:18:45-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s0_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=city%20council%20voting",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-lake-in-panama-city-4651/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.3,
+    "bytes":  3612422,
+    "sha256":  "0b9b78afd14a8c7ca57cb3aee6a6814853f462d1ca1facff382e3b4bc822260f",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D827 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-a-lake-in-panama-city-4651"
+}
