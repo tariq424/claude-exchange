@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s5_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:28:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s5_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=weathered%20hands%20holding%20paper",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-a-man-scattering-weed-from-a-grinder-into-rolling-paper-2262/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.3,
+    "bytes":  5374751,
+    "sha256":  "03b6b73dae2d6db71793851429fefd8e7ab3963e23320eb7a8a229cc638b1b7c",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D830 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-a-man-scattering-weed-from-a-grinder-into-rolling-paper-2262"
+}

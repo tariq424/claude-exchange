@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s4_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:27:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s4_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=woman%20speaking%20podium",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-smiling-woman-taking-selfie-in-park/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.6,
+    "bytes":  5559043,
+    "sha256":  "73f18ba7af591d63f0d53518b6b8e0a12e727119bdf4991091d92b8bb12b6e2e",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D830 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-smiling-woman-taking-selfie-in-park"
+}

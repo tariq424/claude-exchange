@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s5_11",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:28:10-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s5_11_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hand%20credit%20card%20payment",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-giving-cashier-a-credit-card-9719/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15.2,
+    "bytes":  4795927,
+    "sha256":  "963a18f5ecd345ee0be165b0f36e7675a7afa88283fce2452a8be585a65e16c4",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D830 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-giving-cashier-a-credit-card-9719"
+}
