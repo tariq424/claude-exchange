@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s6_1",
+ "created_at": "2026-12-20T14:24:24",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s6_1",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names City Council Speaker, Amazon spokesperson, spokesperson, Speaker, a different person shown is a wrong person. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_1_stock.mp4",
+   "clip_kind": "real",
+   "prompt": "JUDGE SUBJECT ONLY: licensed stock / real footage \u2014 score whether the clip's SUBJECT matches the beat. Never penalize archival look, grain, fuzziness, low resolution, or lack of photorealism. Beat subject: A giant illuminated number 250,000 rendered as glowing white blocks floats above a civic backdrop, seen from a low angle. The backdrop is a generic American city plaza with columns and steps, out of focus. No people or text. The light is dusk, giving the digits an artificial glow. 24mm lens, dramatic perspective, .",
+   "narration": "Notably, the city already caps delivery-app fees at 15% for restaurants\u2014so New York has a track record of telling platforms what they can charge. Our take: that precedent makes Amazon\u2019s \u2018$5 per order\u2019 threat look more like a negotiating tactic than an inevitability. Amazon says more than 250,000 constituents contacted City Council and Speaker Menin to voice concerns. That is a lot",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_1_stock.mp4"
+  }
+ ]
+}
