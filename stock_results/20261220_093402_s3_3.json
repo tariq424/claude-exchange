@@ -1,0 +1,167 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_093402_s3_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T10:39:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_093402\\assets\\s3_3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+    "download_url":  "https://assets.mixkit.co/videos/17412/17412-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  13.6,
+    "bytes":  4828090,
+    "sha256":  "d6f0cab98f5dbc02b825b58b86fc2fe9f0fccc803cd8433d835d74bd46a044cf",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D839 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: calendar",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/calendar/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=calendar%20desk%20lamp",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=calendar%20desk%20lamp",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=calendar%20desk%20lamp",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=calendar%20desk%20lamp",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=calendar%20desk%20lamp",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desk%20calendar%20office",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desk%20calendar%20office",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desk%20calendar%20office",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=lamp%20desk%20dark",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=lamp%20desk%20dark",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=lamp%20desk%20dark",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=lamp%20desk%20dark",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=lamp%20desk%20dark",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
