@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s8_9",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip is night highway traffic seen from above, opening and closing out of focus as bokeh taillights and sharpening mid-clip to dense cars on a multi-lane road under streetlights; no pedestrian, coffee cup, intersection, crosswalk, or delivery vans appear in any frame. The prompt asked for a busy New York City intersection at eye level, with a lone sharp pedestrian holding coffee in the foreground while blurry delivery vans pass behind him. The deciding point is that the still pedestrian - the beat main subject and its stillness-versus-flow contrast - is entirely missing, so this is the wrong subject.",
+    "reply":  "s8_9 | REJECT | The clip is night highway traffic seen from above, opening and closing out of focus as bokeh taillights and sharpening mid-clip to dense cars on a multi-lane road under streetlights; no pedestrian, coffee cup, intersection, crosswalk, or delivery vans appear in any frame. The prompt asked for a busy New York City intersection at eye level, with a lone sharp pedestrian holding coffee in the foreground while blurry delivery vans pass behind him. The deciding point is that the still pedestrian - the beat main subject and its stillness-versus-flow contrast - is entirely missing, so this is the wrong subject.",
+    "delivered_at":  "2026-12-20T14:31:29-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s8_9_koda.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s8_9_koda.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D886 at 1.69s/8.45s/15.21s of the 16.9s 1920x1080 clip (sha256 2751f945c1db68de7083df9e9d49c6ee801eab71c5928a863d378ab5ab62fb21): night highway traffic bokeh/sharp/bokeh, no people, no pedestrian or coffee cup, no intersection or delivery vans."
+}
