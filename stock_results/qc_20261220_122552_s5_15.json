@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s5_15",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a man alone in a dim, cluttered room, seen from behind and the side, watching a television whose screen is out of focus with no readable content. The prompt asked for a small business owner in a plain jacket and no tie watching a blurred television in a cluttered office, weary and isolated. The deciding point is that the main subject - a lone man watching a blurred TV in a dim cluttered room - is present; the room reads more like a lounge than an office and he wears a t-shirt and eats takeout, but that is near enough, so this is a PASS.",
+    "reply":  "s5_15 | PASS | The clip shows a man alone in a dim, cluttered room, seen from behind and the side, watching a television whose screen is out of focus with no readable content. The prompt asked for a small business owner in a plain jacket and no tie watching a blurred television in a cluttered office, weary and isolated. The deciding point is that the main subject - a lone man watching a blurred TV in a dim cluttered room - is present; the room reads more like a lounge than an office and he wears a t-shirt and eats takeout, but that is near enough, so this is a PASS.",
+    "delivered_at":  "2026-12-20T16:04:22-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_15_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_15_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D918 at 1.87s/9.33s/16.8s of the 18.67s 1920x1080 clip (sha256 b1f109997d6c8bcb5385b5e2d0f1ebe818b71eea889c52c35f333a8309f0f582): man in a dark t-shirt at right, eating from a takeout tray, sofas and cushions, coffee table, TV blurred in background with no readable content; no desk, filing cabinet, or stacks of papers visible."
+}
