@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s8_2",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip is a close aerial pan around the corner of a modern glass office tower facade, with large FWD signage visible mid-clip; no street, garage, roll-up door, or delivery vans appear in any frame. The prompt asked for a wide eye-level establishing shot capturing both a sleek corporate tower and a modest single-story subcontractor garage with vans in one frame to emphasize their contrast. The deciding point is that the garage half of that contrast - the beat main subject - is entirely missing, so this is the wrong subject despite the tower matching.",
+    "reply":  "s8_2 | REJECT | The clip is a close aerial pan around the corner of a modern glass office tower facade, with large FWD signage visible mid-clip; no street, garage, roll-up door, or delivery vans appear in any frame. The prompt asked for a wide eye-level establishing shot capturing both a sleek corporate tower and a modest single-story subcontractor garage with vans in one frame to emphasize their contrast. The deciding point is that the garage half of that contrast - the beat main subject - is entirely missing, so this is the wrong subject despite the tower matching.",
+    "delivered_at":  "2026-12-20T14:26:43-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s8_2_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s8_2_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D884 at 1.78s/8.88s/15.99s of the 17.77s 1920x1080 clip (sha256 aa8d76e5a3738e0d225b1096aaaa639c45a58ce04d902db80ce9b9300471aab5): glass tower facade corner throughout, FWD logo at 8.88s, no garage/vans/street, no people."
+}
