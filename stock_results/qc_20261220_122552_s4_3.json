@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s4_3",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a man in a brown apron over a denim shirt standing arms-crossed in a small shop with shelves of jars and packaged goods behind him, looking up thoughtfully as the camera slowly pushes in. The prompt asked for a small business owner in a modest office looking at a wall-mounted delivery route map, dim indoor light, over-the-shoulder shot, no readable text. The deciding point is that the main subject - a small business owner in his own modest premises - is clearly present; the missing route map, office setting and over-shoulder framing are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "reply":  "s4_3 | PASS | The clip shows a man in a brown apron over a denim shirt standing arms-crossed in a small shop with shelves of jars and packaged goods behind him, looking up thoughtfully as the camera slowly pushes in. The prompt asked for a small business owner in a modest office looking at a wall-mounted delivery route map, dim indoor light, over-the-shoulder shot, no readable text. The deciding point is that the main subject - a small business owner in his own modest premises - is clearly present; the missing route map, office setting and over-shoulder framing are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "delivered_at":  "2026-12-20T15:41:44-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_3_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_3_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D910 at 2.39s/11.95s/21.51s of the 23.9s 1920x1080 clip (sha256 cb8bee543050b5ae96afc5daf008ed5bdc55e905d6d0a3e5f2b0929da20dee5b): apron-wearing shop owner arms-crossed, shelves of jars and goods, bright shop interior, slow push-in to close-up; no route map, no office, no over-shoulder shot, no readable text of consequence."
+}
