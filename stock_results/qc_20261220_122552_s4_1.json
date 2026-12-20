@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s4_1",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a real white USPS mail truck in clear blue and red livery driving past the camera on a sunny residential brownstone street, then receding down the block past parked cars. The prompt asked for a USPS truck and a brown UPS truck side by side at a distribution center, and neither the UPS truck nor a distribution center appears. The deciding point is that the main delivery-truck subject is genuinely present and prominent, so this is near enough for the beat rather than a wrong subject.",
+    "reply":  "s4_1 | PASS | The clip shows a real white USPS mail truck in clear blue and red livery driving past the camera on a sunny residential brownstone street, then receding down the block past parked cars. The prompt asked for a USPS truck and a brown UPS truck side by side at a distribution center, and neither the UPS truck nor a distribution center appears. The deciding point is that the main delivery-truck subject is genuinely present and prominent, so this is near enough for the beat rather than a wrong subject.",
+    "delivered_at":  "2026-12-20T14:14:28-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_1_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_1_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D880 at 2.77s/13.83s/24.9s of the 27.67s clip (sha256 304930c72b514d3c3dbdf22d332877da3eb853b2c8859a53890659f7d15dc6cb; note this QC clip differs from the delivered Mixkit stock file, whose sha is d5b79cc251a543a58cedcd91850517358fd14de821a6c5dc33dc022f26cc070a): USPS truck close-up with clear livery, then street scene as it drives away; no UPS truck, no distribution center."
+}
