@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s6_4",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a person brushing yellow paint onto flat cut pieces of cardboard laid out on a table, with a yellow paint pot beside them. The prompt asked for a pile of brown cardboard delivery boxes stacked on a metal cart, parked outside an urban apartment building entrance in harsh midday sun. The deciding point is that the main subject - stacked delivery boxes on a cart at a building entrance - is entirely missing; this is a painting/craft scene, so this is a REJECT.",
+    "reply":  "s6_4 | REJECT | The clip shows a person brushing yellow paint onto flat cut pieces of cardboard laid out on a table, with a yellow paint pot beside them. The prompt asked for a pile of brown cardboard delivery boxes stacked on a metal cart, parked outside an urban apartment building entrance in harsh midday sun. The deciding point is that the main subject - stacked delivery boxes on a cart at a building entrance - is entirely missing; this is a painting/craft scene, so this is a REJECT.",
+    "delivered_at":  "2026-12-20T16:15:28-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_4_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_4_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D922 at 1.71s/8.57s/15.42s of the 17.13s 1920x1080 clip (sha256 d19ed6366202780b45153e3293b8049fe359c3314a812b7a739bbbc66e73699f): hands with a brush applying yellow paint to flat cardboard shapes on a table, yellow paint pot at right; no pile of delivery boxes, no metal cart, and no apartment building entrance in any frame."
+}
