@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s0_5",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip is a night waterfront view of the Brooklyn Bridge and the lit Manhattan skyline, with silhouetted people standing along a promenade; no delivery van, avenue, red light, crossing pedestrians, or driver appears in any frame. The prompt asked for a delivery van stopped at a red light on a busy Manhattan avenue in late-afternoon sunlight, with pedestrians crossing in front and the driver visible behind the windshield. The deciding point is that the delivery van - the beat main subject - is entirely missing, so this is the wrong subject.",
+    "reply":  "s0_5 | REJECT | The clip is a night waterfront view of the Brooklyn Bridge and the lit Manhattan skyline, with silhouetted people standing along a promenade; no delivery van, avenue, red light, crossing pedestrians, or driver appears in any frame. The prompt asked for a delivery van stopped at a red light on a busy Manhattan avenue in late-afternoon sunlight, with pedestrians crossing in front and the driver visible behind the windshield. The deciding point is that the delivery van - the beat main subject - is entirely missing, so this is the wrong subject.",
+    "delivered_at":  "2026-12-20T14:36:56-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_5_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_5_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D888 at 1.36s/6.8s/12.24s of the 13.6s 1920x1080 clip (sha256 e55d5b9549a21d11f2497a41225ed5a9643d5dfe1157f09772ea108bbea82989): Brooklyn Bridge and Manhattan skyline at night over the water, silhouetted people on a waterfront promenade, no van, avenue, red light, or crossing pedestrians."
+}
