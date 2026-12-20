@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s6_8",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:33:59-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s6_8_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=worker%20badge%20close%20up",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-woman-with-blue-nails-typing-on-a-laptop-805/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.8,
+    "bytes":  3622754,
+    "sha256":  "3062879bb1aede137d10aa5ac45095ba988c02b051741c69079482eac6102b59",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D831 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-woman-with-blue-nails-typing-on-a-laptop-805"
+}
