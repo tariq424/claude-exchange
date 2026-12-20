@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s4_8",
+ "created_at": "2026-12-20T14:17:12",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s4_8",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names City Council Speaker, Amazon spokesperson, spokesperson, Speaker, a different person shown is a wrong person. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_8_stock.mp4",
+   "clip_kind": "real",
+   "prompt": "JUDGE SUBJECT ONLY: licensed stock / real footage \u2014 score whether the clip's SUBJECT matches the beat. Never penalize archival look, grain, fuzziness, low resolution, or lack of photorealism. Beat subject: A wide shot from the street of a small independent delivery company office exterior in an American city, late afternoon light. The building is a nondescript one-story with a glass door, no visible signage, and several unmarked white and gray vans parked out front. A worn sidewalk and a chain-link fence edge the frame. The mood is low-key and anonymous. Shot on a 24mm lens, eye level from across the street, .",
+   "narration": "chase a small logistics company, while Amazon, the company that actually dictates how the work gets done, stays one legal layer removed. The law's backers say this structure exists precisely because it lets Amazon avoid direct accountability. Whether a court agrees is a different question. The Act requires Amazon to take responsibility",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_8_stock.mp4"
+  }
+ ]
+}
