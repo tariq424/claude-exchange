@@ -1,0 +1,95 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_122552_s5_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T13:25:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\assets\\s5_2_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+    "download_url":  "https://assets.mixkit.co/videos/40893/40893-1080.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  8.1,
+    "bytes":  26234910,
+    "sha256":  "38925dbbec2f2f7df5939c0595600e0368d5a50b5441b8b888db9971562b02d9",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D848 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: bicycle",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=bicycle%20handlebar%20city%20avenue",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=bicycle%20handlebar%20city%20avenue",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=bicycle%20handlebar%20city%20avenue",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=bicycle%20handlebar%20city%20avenue",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/bicycle/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
