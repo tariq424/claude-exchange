@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s2_2",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows glowing green and white block shapes against a black background with a partly obscured yellow 10, and clear on-screen text reading AMAZON SPEND / Over Ten Million in the top left; no readable giant dollar figure or dollar sign appears in any frame. The prompt asked for a giant illuminated ten-million dollar figure as glowing blocks against a dark civic backdrop, with strict no on-screen text and no diagrams or infographics. The deciding point is that the dollar figure itself is missing or unreadable and the on-screen text breaks the strict no-text demand, so this is the wrong subject.",
+    "reply":  "s2_2 | REJECT | The clip shows glowing green and white block shapes against a black background with a partly obscured yellow 10, and clear on-screen text reading AMAZON SPEND / Over Ten Million in the top left; no readable giant dollar figure or dollar sign appears in any frame. The prompt asked for a giant illuminated ten-million dollar figure as glowing blocks against a dark civic backdrop, with strict no on-screen text and no diagrams or infographics. The deciding point is that the dollar figure itself is missing or unreadable and the on-screen text breaks the strict no-text demand, so this is the wrong subject.",
+    "delivered_at":  "2026-12-20T15:19:00-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_2_stage.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_2_stage.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D900 at 2.58s/12.9s/23.22s of the 25.8s 1920x1080 clip (sha256 503ddf3bad6cab04be8ed92839c5dc9b2500cda3bf2590a0b904d320ea29965e): glowing green/white blocks, partly obscured yellow 10, AMAZON SPEND / Over Ten Million text top-left, no dollar sign or readable ten-million figure, no people."
+}
