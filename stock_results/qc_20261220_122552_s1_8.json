@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s1_8",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a stack of brown cardboard delivery boxes with FRAGILE and FOOD labels inside the open rear/side of a white cargo van, sitting on red-lidded storage bins, while a worker\u0027s hands reach in and steady the boxes in bright daylight. The prompt asked for a stack of brown delivery boxes beside a hand truck in a van\u0027s open side door, midday side light, vertical close detail. The deciding point is that the core subject - stacked brown delivery boxes at a van\u0027s open door in daylight - is clearly present; no hand truck is visible and the shot is landscape rather than vertical, but that is near enough, not a wrong subject.",
+    "reply":  "s1_8 | PASS | The clip shows a stack of brown cardboard delivery boxes with FRAGILE and FOOD labels inside the open rear/side of a white cargo van, sitting on red-lidded storage bins, while a worker\u0027s hands reach in and steady the boxes in bright daylight. The prompt asked for a stack of brown delivery boxes beside a hand truck in a van\u0027s open side door, midday side light, vertical close detail. The deciding point is that the core subject - stacked brown delivery boxes at a van\u0027s open door in daylight - is clearly present; no hand truck is visible and the shot is landscape rather than vertical, but that is near enough, not a wrong subject.",
+    "delivered_at":  "2026-12-20T15:06:06-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_8_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_8_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D896 at 1.69s/8.45s/15.21s of the 16.9s 1920x1080 clip (sha256 0dde52b5a298b6e8528973b539d560417e15523d3310878d863d29e614e3f3a4): stacked brown boxes labelled FRAGILE/FOOD on red-lidded bins inside an open white van, worker handling boxes; no hand truck visible."
+}
