@@ -1,0 +1,71 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_093402_s1_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T10:35:10-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_093402\\assets\\s1_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=auction%20bidding%20paddle",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-women-playing-paddle-ball-6910/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  7.8,
+    "bytes":  2346091,
+    "sha256":  "b8d04150f8420eeace155f7ef1a3e1278da23a36e399d5d13e209fe14f5844fe",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D838 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-women-playing-paddle-ball-6910",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidding%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidder%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidder%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidder%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidder%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=auction%20bidding%20paddle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
