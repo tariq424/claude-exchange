@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s1_10",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip is a top-down close-up of hands handling and beginning to open an Amazon Prime cardboard box indoors on a dark surface, dominated by a white UN3481 lithium-battery label with barcodes. The prompt asked for a delivery driver scanning a package at a residential front door in soft morning light, shot from the sidewalk by suburban house steps. The deciding point is that no driver, scanning action, front door, or house steps appear at all - only an indoor package close-up - so the main subject is missing and this is a wrong subject, not near enough.",
+    "reply":  "s1_10 | REJECT | The clip is a top-down close-up of hands handling and beginning to open an Amazon Prime cardboard box indoors on a dark surface, dominated by a white UN3481 lithium-battery label with barcodes. The prompt asked for a delivery driver scanning a package at a residential front door in soft morning light, shot from the sidewalk by suburban house steps. The deciding point is that no driver, scanning action, front door, or house steps appear at all - only an indoor package close-up - so the main subject is missing and this is a wrong subject, not near enough.",
+    "delivered_at":  "2026-12-20T15:10:31-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_10_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s1_10_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D898 at 2.2s/11s/19.8s of the 22s 1920x1080 clip (sha256 efab3b10aeda07244f0583331b0e9802716e6157be9e0b37572047bf3bc47bf8): top-down hands on an Amazon Prime box with UN3481 battery label, green cutter visible in later frame; no driver, door, or scanning."
+}
