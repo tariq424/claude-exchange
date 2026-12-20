@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s2_4",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:22:50-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s2_4_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=hand%20signing%20paper%20forms",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-wrapping-hand-with-a-bandage-444/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  19.9,
+    "bytes":  6296391,
+    "sha256":  "9c41105a78e45209a64471837fd1717540db9d00bf2af03b207aa9e28a01898f",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D828 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-wrapping-hand-with-a-bandage-444"
+}

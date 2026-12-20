@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s3_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:23:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s3_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/discover/warehouse/",
+    "download_url":  "https://assets.mixkit.co/videos/23010/23010-720.mp4",
+    "licence":  "Mixkit License",
+    "license":  "Mixkit License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  21.5,
+    "bytes":  6730647,
+    "sha256":  "4c956baf6eb1e136c14ae425179a7492938a848f1fbf3697bf40e6a145ba9217",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D828 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=False; subject label: warehouse"
+}

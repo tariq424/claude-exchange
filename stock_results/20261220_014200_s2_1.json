@@ -1,0 +1,20 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_014200_s2_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T02:22:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\assets\\s2_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=city%20council%20speaker%20podium",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-smiling-woman-using-smartphone-in-city/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  30.4,
+    "bytes":  9189414,
+    "sha256":  "a0d363e4cf5482b04f7549a4b37927567f1301e69c148574b920e560648b55d2",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D828 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-smiling-woman-using-smartphone-in-city"
+}
