@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s0_0",
+ "created_at": "2026-12-20T13:55:37",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s0_0",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT, City Council Speaker, Amazon spokesperson, spokesperson, Speaker included (an AI likeness of a named person is not allowed); a described, unnamed person type is fine. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_0_stage.mp4",
+   "clip_kind": "ai",
+   "prompt": "The New York City Council chamber during a roll call vote, rows of polished wooden desks with green leather chairs, city council members raising hands, a large public gallery overhead, muted tension, soft overhead chandelier light, wide establishing shot from the gallery, , , Keep strict demands: no on-screen text, no diagrams/infographics. AI-made: ANY recognisable real person is REJECT.",
+   "narration": "hands the industry a compliance checklist it can already game. On Thursday, the City Council passed the Delivery Protection Act forty-one to eight with no abstentions, making New York the first American city to license and regulate last-mile delivery companies like Amazon.",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_0_stage.mp4"
+  }
+ ]
+}
