@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s2_5",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a brown cardboard parcel with a large white shipping label and barcode, leaning with a yellow envelope and a brown Amazon mailer on a stone stoop in front of a brick facade, in a close minimalist composition across all three frames. The prompt asked for a stack of brown cardboard parcels on a city stoop, one with a small barcode sticker, early morning light raking across the brick facade. The deciding point is that the main subject matches - delivered cardboard parcels with barcode on a brick stoop - so this is near enough for a PASS.",
+    "reply":  "s2_5 | PASS | The clip shows a brown cardboard parcel with a large white shipping label and barcode, leaning with a yellow envelope and a brown Amazon mailer on a stone stoop in front of a brick facade, in a close minimalist composition across all three frames. The prompt asked for a stack of brown cardboard parcels on a city stoop, one with a small barcode sticker, early morning light raking across the brick facade. The deciding point is that the main subject matches - delivered cardboard parcels with barcode on a brick stoop - so this is near enough for a PASS.",
+    "delivered_at":  "2026-12-20T15:23:19-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_5_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_5_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D902 at 2.39s/11.95s/21.51s of the 23.9s 1920x1080 clip (sha256 bdfc66c502f6c23a06270b1fc6fa11e28c78c86b8260ce6e0551fd556e1e6076): brown cardboard box with white USPS Express Mail label and barcode, yellow envelope and brown Amazon mailer leaning beside it on stone steps, brick facade behind, purple flowers at left, no people."
+}
