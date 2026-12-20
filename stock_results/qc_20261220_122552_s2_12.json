@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s2_12",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a formal government office desk with a tufted leather chair, US flag and small desk flags, a desk phone, computer, globe and a window with blinds, slowly pushing in across all three frames. The prompt asked for a mayoral office desk with a nameplate, a phone off the hook and a city map in late-afternoon light through blinds, hushed bureaucratic tension, medium shot, no readable text. The deciding point is that the main subject - an empty mayoral-style office desk in a hushed bureaucratic setting - is clearly present; the missing nameplate and city map and the phone resting on its base are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "reply":  "s2_12 | PASS | The clip shows a formal government office desk with a tufted leather chair, US flag and small desk flags, a desk phone, computer, globe and a window with blinds, slowly pushing in across all three frames. The prompt asked for a mayoral office desk with a nameplate, a phone off the hook and a city map in late-afternoon light through blinds, hushed bureaucratic tension, medium shot, no readable text. The deciding point is that the main subject - an empty mayoral-style office desk in a hushed bureaucratic setting - is clearly present; the missing nameplate and city map and the phone resting on its base are detail differences, not a wrong subject, so this is a near-enough PASS.",
+    "delivered_at":  "2026-12-20T15:33:02-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_12_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_12_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D906 at 1.94s/9.7s/17.46s of the 19.4s 1920x1080 clip (sha256 e8167ce3800b54d9baa479f36271a85154c9c265954009fcef8cfa980c66556a): polished wood desk with keyboard, monitor, mouse, papers, glasses and pencil cups, burgundy tufted leather chair, US flag at left, small flags and a chest on a rear table, globe at right, curtained window with blinds; no nameplate or city map visible, phone on its base, no readable text, no people."
+}
