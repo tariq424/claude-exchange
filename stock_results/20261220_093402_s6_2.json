@@ -1,0 +1,55 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_093402_s6_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T10:44:25-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_093402\\assets\\s6_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=shipping%20containers%20dusk",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-silhouette-of-a-girl-at-dusk-9855/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  9,
+    "bytes":  2807665,
+    "sha256":  "49edadfec9fa73e71b81b78a829a4346c03f522cd06a1676014366778d1c1c09",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D841 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-silhouette-of-a-girl-at-dusk-9855",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=shipping%20containers%20dusk",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=shipping%20containers%20dusk",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=shipping%20containers%20dusk",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=shipping%20containers%20dusk",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
