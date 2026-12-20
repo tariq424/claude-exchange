@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_014200_s0_0",
+ "created_at": "2026-12-20T03:14:47",
+ "job_id": "20261220_014200",
+ "requests": [
+  {
+   "request_id": "qc_20261220_014200_s0_0",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names City Council Speaker, Amazon spokesperson, spokesperson, Speaker, a different person shown is a wrong person. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_014200\\build\\video_qc\\s0_0_koda.mp4",
+   "clip_kind": "real",
+   "prompt": "JUDGE SUBJECT ONLY: licensed stock / real footage \u2014 score whether the clip's SUBJECT matches the beat. Never penalize archival look, grain, fuzziness, low resolution, or lack of photorealism. Beat subject: Wide shot of the New York City Council chamber in session, rows of dark wooden desks with legislators seated and raising hands to vote, warm overhead lighting, generic elected officials in business attire, no recognizable faces, flags and wooden paneling in background, , , , slight high angle from public gallery, muted colors, dignified atmosphere",
+   "narration": "nation to license and regulate Amazon's last-mile delivery. Forty-one to eight, zero abstentions That is how decisively the New York City Council passed the Delivery Protection Act on Thursday, a margin so lopsided it suggests the real fight was never in the chamber. The bill is sponsored",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_014200\\build\\video_qc\\s0_0_koda.mp4"
+  }
+ ]
+}
