@@ -1,0 +1,27 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261220_122552_124751_7",
+ "created_at": "2026-12-20T12:47:52",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "20261220_122552_s6_9_recon",
+   "beat": "s6_9",
+   "kind": "explainer",
+   "generate": true,
+   "reconstruct": true,
+   "event": "chemistry",
+   "want": "video",
+   "media": "video",
+   "query": "A concerned New Yorker looking at a delivery app",
+   "shot": "A concerned New Yorker looking at a delivery app, brow furrowed, city skyline visible through a window, cool indoor light, medium close shot, 16:9, photorealistic. show the whole arc in a lab: before, the reaction or colour change happening, and the result after. A factual reconstruction of the real event from public data, photorealistic, no text.",
+   "orient": "landscape",
+   "people_allowed": true,
+   "ask": "Conjure one 16:9 landscape AI reconstruction video (8-15 s, one continuous shot) of this real event, from public data: A concerned New Yorker looking at a delivery app, brow furrowed, city skyline visible through a window, cool indoor light, medium close shot, 16:9, photorealistic. show the whole arc in a lab: before, the reaction or colour change happening, and the result after. A factual reconstruction of the real event from public data, photorealistic, no text. No text or captions burned in (the studio adds the AI RECONSTRUCTION label).",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\assets\\s6_9_recon.mp4",
+   "batch": "20261220_122552_124751_7",
+   "sent_at": 1797788871.9287813
+  }
+ ]
+}
