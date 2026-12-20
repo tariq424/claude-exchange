@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s4_6",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a warehouse worker in a beige-and-brown uniform and gloves carrying a plain cardboard box through warehouse aisles, with shelving and a forklift behind him. The prompt asked for a dispatcher in a modest warehouse office pointing at a large wall map covered with colored delivery zones, wearing a navy polo, khakis and a lanyard, with boxes and a metal desk nearby. The deciding point is that the main subject - the dispatcher pointing at the delivery-zone wall map in his office - is entirely missing; a box-carrying warehouse worker is a different subject and action, so this is a REJECT.",
+    "reply":  "s4_6 | REJECT | The clip shows a warehouse worker in a beige-and-brown uniform and gloves carrying a plain cardboard box through warehouse aisles, with shelving and a forklift behind him. The prompt asked for a dispatcher in a modest warehouse office pointing at a large wall map covered with colored delivery zones, wearing a navy polo, khakis and a lanyard, with boxes and a metal desk nearby. The deciding point is that the main subject - the dispatcher pointing at the delivery-zone wall map in his office - is entirely missing; a box-carrying warehouse worker is a different subject and action, so this is a REJECT.",
+    "delivered_at":  "2026-12-20T15:47:07-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_6_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s4_6_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D912 at 1.67s/8.33s/15s of the 16.67s 1920x1080 clip (sha256 d1801e7f0549ad12d8221a186cf935c2bc5227bc4374e1a5dc37331cb842665f): uniformed worker carrying a cardboard box, warehouse shelving and forklift; no dispatcher, no office, no wall map, no pointing, no navy polo or lanyard."
+}
