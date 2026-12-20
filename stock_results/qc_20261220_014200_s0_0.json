@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_014200_s0_0",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows an outdoor waterfront with palm trees and a distant city skyline, then pans up into green treetops against a cloudy sky. The prompt asked for a wide shot of the New York City Council chamber in session, with legislators at dark wooden desks raising hands to vote. No chamber, desks, or people appear at any point, so the main subject is entirely missing.",
+    "reply":  "s0_0 | REJECT | The clip shows an outdoor waterfront with palm trees and a distant city skyline, then pans up into green treetops against a cloudy sky. The prompt asked for a wide shot of the New York City Council chamber in session, with legislators at dark wooden desks raising hands to vote. No chamber, desks, or people appear at any point, so the main subject is entirely missing.",
+    "delivered_at":  "2026-12-20T03:23:47-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_014200\\build\\video_qc\\s0_0_koda.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_014200\\build\\video_qc\\s0_0_koda.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D833 at 3.25s/16.25s/29.25s of the 32.5s 1920x1080 clip (sha256 7d3ffcc61fc83e457009534ca2b6c23bdb02d1fa153152f8f3ffd11886c95944): waterfront skyline/palms then treetops/sky throughout."
+}
