@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s6_1",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a modern city skyline at night across a wide river, with blue and purple building lights reflecting on the water. The prompt asked for a giant illuminated number 250,000 as glowing white blocks floating above a generic American city plaza with columns and steps at dusk, seen from a low angle. The deciding point is that the main subject - the glowing 250,000 digits over a civic plaza - is entirely missing; this is only a night waterfront skyline, so this is a REJECT.",
+    "reply":  "s6_1 | REJECT | The clip shows a modern city skyline at night across a wide river, with blue and purple building lights reflecting on the water. The prompt asked for a giant illuminated number 250,000 as glowing white blocks floating above a generic American city plaza with columns and steps at dusk, seen from a low angle. The deciding point is that the main subject - the glowing 250,000 digits over a civic plaza - is entirely missing; this is only a night waterfront skyline, so this is a REJECT.",
+    "delivered_at":  "2026-12-20T16:08:56-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_1_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_1_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D920 at 3.56s/17.82s/32.07s of the 35.63s 1920x1080 clip (sha256 3542988a5e538688440007f02bd61a13e315e5742b2b674d0b3fae4cc26c94a3): night skyline across a river, blue/purple reflections, slow zoom; no 250,000 digits, no civic plaza, no columns or steps in any frame."
+}
