@@ -1,0 +1,15 @@
+{
+    "request_id":  "qc_20261220_122552_s6_9",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_9_flow.mp4",
+    "bytes":  1125493,
+    "sha256":  "80df6978a3a325d4c376a212f304f8283e64106539754fc1656d9a5988aba0cf",
+    "duration_sec":  19.966667,
+    "width":  1280,
+    "height":  720,
+    "frames":  [
+                   "f1.jpg@2s:41530",
+                   "f2.jpg@9.98s:41114",
+                   "f3.jpg@17.97s:40301"
+               ],
+    "extracted_at":  "2026-12-20T16:18:40-05:00"
+}
