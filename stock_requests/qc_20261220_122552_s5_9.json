@@ -1,0 +1,22 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261220_122552_s5_9",
+ "created_at": "2026-12-20T14:20:57",
+ "job_id": "20261220_122552",
+ "requests": [
+  {
+   "request_id": "qc_20261220_122552_s5_9",
+   "kind": "video_qc",
+   "account": "koda",
+   "ask": "VIDEO CHECK (Koda judges). Open the clip at clip_path and judge PROMPT CORRECTNESS against the beat prompt below yourself - use any tool you like; no ChatGPT login is needed. Does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone; if the beat names City Council Speaker, Amazon spokesperson, spokesperson, Speaker, a different person shown is a wrong person. Your verdict is final. Write the stock-result/1 JSON with status 'delivered', 'verdict' (PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and 'notes' (any tool's opinion you used). Do not edit, move or delete the clip.",
+   "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_9_stock.mp4",
+   "clip_kind": "real",
+   "prompt": "JUDGE SUBJECT ONLY: licensed stock / real footage \u2014 score whether the clip's SUBJECT matches the beat. Never penalize archival look, grain, fuzziness, low resolution, or lack of photorealism. Beat subject: A corporate law library with floor-to-ceiling shelves filled with legal volumes, a long conference table, and leather chairs. Cool fluorescent light from recessed fixtures. No people. Wide shot, 24mm lens, symmetrical composition. The room feels formal, privileged, and distant from a small business owner. No readable book titles or logos. .",
+   "narration": "model, one that turns a distribution job into a second chance. But Artus says the new law threatens it. His biggest concern right now is all those rules that he can't legally understand. I'm a business owner, not a lawyer. That is the real asymmetry here. Our take: big networks can absorb regulatory complexity; a small",
+   "avoid": "",
+   "people_named": "City Council Speaker, Amazon spokesperson, spokesperson, Speaker",
+   "deliver": "the stock-result/1 JSON only (verdict + reason)",
+   "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_9_stock.mp4"
+  }
+ ]
+}
