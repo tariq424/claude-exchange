@@ -1,0 +1,13 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "qc_20261220_122552_s6_9",
+ "status": "delivered",
+ "verdict": "PASS",
+ "reason": "The clip shows a concerned man in a dark jacket, brow furrowed, looking down at a phone in both hands beside a large window with a New York city skyline and brick buildings outside, in cool indoor light, medium close shot. The prompt asked for a concerned New Yorker looking at a delivery app with the skyline visible through a window and no on-screen text. The deciding point is that the main subject matches in all three frames, there is no text, and the man is a generic unnamed person, not a recognisable real individual, so this is a PASS.",
+ "reply": "s6_9 | PASS | The clip shows a concerned man in a dark jacket, brow furrowed, looking down at a phone in both hands beside a large window with a New York city skyline and brick buildings outside, in cool indoor light, medium close shot. The prompt asked for a concerned New Yorker looking at a delivery app with the skyline visible through a window and no on-screen text. The deciding point is that the main subject matches in all three frames, there is no text, and the man is a generic unnamed person, not a recognisable real individual, so this is a PASS.",
+ "delivered_at": "2026-12-20T16:19:23-05:00",
+ "clip_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_9_flow.mp4",
+ "target_path": "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_9_flow.mp4",
+ "source": "koda-video-qc",
+ "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D924 at 2s/9.98s/17.97s of the 19.97s 1280x720 clip (sha256 80df6978a3a325d4c376a212f304f8283e64106539754fc1656d9a5988aba0cf): same concerned man with phone by skyline window in all frames; phone screen not legible as a delivery app and no text visible; generic unnamed person."
+}
