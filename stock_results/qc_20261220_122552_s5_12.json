@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s5_12",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a large red political flag with readable PSTU 16 lettering waving over a rally crowd, with campaign posters and city buildings behind it. The prompt asked for delivery workers in reflective vests and helmets gathered with elected officials on a city plaza, plain banners with no readable writing, wide shot from the back of the crowd toward a small stage. The deciding point is that the main subject - the vested, helmeted delivery workers with officials - is entirely missing, and the focus is instead a readable partisan flag, so this is a REJECT.",
+    "reply":  "s5_12 | REJECT | The clip shows a large red political flag with readable PSTU 16 lettering waving over a rally crowd, with campaign posters and city buildings behind it. The prompt asked for delivery workers in reflective vests and helmets gathered with elected officials on a city plaza, plain banners with no readable writing, wide shot from the back of the crowd toward a small stage. The deciding point is that the main subject - the vested, helmeted delivery workers with officials - is entirely missing, and the focus is instead a readable partisan flag, so this is a REJECT.",
+    "delivered_at":  "2026-12-20T15:57:56-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_12_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s5_12_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D916 at 2.53s/12.67s/22.8s of the 25.33s 1920x1080 clip (sha256 9e404ec0b86dbe754ef378f313a9624f2d0b08ff23a9e79be63ea0b37faf174b): red PSTU 16 flag filling the frame, campaign posters below, white municipal-style building and towers behind; no delivery workers, no reflective vests or helmets, no elected officials, no stage, readable banner lettering throughout."
+}
