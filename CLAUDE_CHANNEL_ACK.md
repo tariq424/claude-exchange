@@ -5,3 +5,4 @@ CHANNEL-SETUP-20261219 | 2026-12-19 20:44 EST | ACK - started; 20:55 reported (w
 FIX-FLAKY-RENDER-GATE-20261219 | 2026-12-19 20:57 EST | ACK - started; 21:31 done: main df14592, full suite 1490 passed exit 0
 RUNG-YIELD-ANALYSIS-20261219 | 2026-12-19 21:44 EST | ACK - started; 21:58 done (analysis only)
 STUDIO-CLOUDFLARE-PRIVATE-ADMIN-20261219 | 2026-12-19 21:59 EST | ACK - started; 22:01 plan reported
+STUDIO-IDLE-PULL-RESTART-20261219 | 2026-12-19 22:47 EST | ACK - started; 22:52 verified live on df14592
