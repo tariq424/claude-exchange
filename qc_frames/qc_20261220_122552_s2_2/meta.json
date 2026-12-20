@@ -1,0 +1,15 @@
+{
+    "request_id":  "qc_20261220_122552_s2_2",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_2_stage.mp4",
+    "bytes":  13837451,
+    "sha256":  "503ddf3bad6cab04be8ed92839c5dc9b2500cda3bf2590a0b904d320ea29965e",
+    "duration_sec":  25.8,
+    "width":  1920,
+    "height":  1080,
+    "frames":  [
+                   "f1.jpg@2.58s:26128",
+                   "f2.jpg@12.9s:27915",
+                   "f3.jpg@23.22s:22773"
+               ],
+    "extracted_at":  "2026-12-20T15:12:41-05:00"
+}
