@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s0_0",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows an animated empty room with a wooden floor and white columns, a \"VOTE COUNT 41-8 Passed\" overlay, and a large brown crown-like shape labelled \"CHAMBER\". The prompt asked for the New York City Council chamber during a roll call vote, with rows of wooden desks, green leather chairs, council members raising hands, and a public gallery overhead, with no on-screen text. No chamber seating, desks, gallery, or people appear, so the main subject is missing and the overlay also breaks the no-text demand.",
+    "reply":  "s0_0 | REJECT | The clip shows an animated empty room with a wooden floor and white columns, a \"VOTE COUNT 41-8 Passed\" overlay, and a large brown crown-like shape labelled \"CHAMBER\". The prompt asked for the New York City Council chamber during a roll call vote, with rows of wooden desks, green leather chairs, council members raising hands, and a public gallery overhead, with no on-screen text. No chamber seating, desks, gallery, or people appear, so the main subject is missing and the overlay also breaks the no-text demand.",
+    "delivered_at":  "2026-12-20T14:00:48-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_0_stage.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_0_stage.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D855 at 1.9s/9.52s/17.13s of the 19.03s 1920x1080 clip (sha256 f33ab4138424a00ae9a9781a4f80cee5ff37b0d2e3bc69aed32456d0f5da3aa7): empty animated floor/columns with vote-count overlay, then a brown crown-like shape labelled CHAMBER; no people at any sampled point."
+}
