@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s6_6",
+    "status":  "delivered",
+    "verdict":  "PASS",
+    "reason":  "The clip shows a generic woman in her 40s with shoulder-length brown hair, wearing a dark blazer, speaking behind a simple podium with two gooseneck microphones against a neutral gray backdrop, with no on-screen text. The prompt asked for an Amazon spokesperson at a press event in exactly that setup, and the composition matches it. The deciding point is that the woman is not recognisable as Kelly Nantel or any other known real person - she reads as a described, unnamed spokesperson type - so the AI-likeness bar is not triggered and this passes.",
+    "reply":  "s6_6 | PASS | The clip shows a generic woman in her 40s with shoulder-length brown hair, wearing a dark blazer, speaking behind a simple podium with two gooseneck microphones against a neutral gray backdrop, with no on-screen text. The prompt asked for an Amazon spokesperson at a press event in exactly that setup, and the composition matches it. The deciding point is that the woman is not recognisable as Kelly Nantel or any other known real person - she reads as a described, unnamed spokesperson type - so the AI-likeness bar is not triggered and this passes.",
+    "delivered_at":  "2026-12-20T14:21:04-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_6_animated_still.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s6_6_animated_still.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D882 at 2.35s/11.75s/21.15s of the 23.5s 1280x720 clip (sha256 1682a8aa5fefe8b4a138dbcf7ab3713e5c5f2a9825c497d72dfe8ab1c362a724): same animated still throughout, generic woman at podium, neutral gray backdrop, no text or logos."
+}
