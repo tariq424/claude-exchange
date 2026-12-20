@@ -1,0 +1,15 @@
+{
+    "request_id":  "qc_20261220_122552_s8_9",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s8_9_koda.mp4",
+    "bytes":  12851341,
+    "sha256":  "2751f945c1db68de7083df9e9d49c6ee801eab71c5928a863d378ab5ab62fb21",
+    "duration_sec":  16.9,
+    "width":  1920,
+    "height":  1080,
+    "frames":  [
+                   "f1.jpg@1.69s:24304",
+                   "f2.jpg@8.45s:48709",
+                   "f3.jpg@15.21s:33839"
+               ],
+    "extracted_at":  "2026-12-20T14:30:15-05:00"
+}
