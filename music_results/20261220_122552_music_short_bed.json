@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261220_122552_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-20T13:11:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162156,
+    "sha256":  "df4738cec5c008a952fe1723e7fb1da62a1e806731c4f6d39d45d8bfd03cd62f",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3 Title: Life of Riley by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Life of Riley Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: upbeat modern news-style background, light percussion and plucked synths, energetic but quiet, loopable, with world percussion and flute, quiet background under narrator for a short vertical news video, steady no sudden loud peaks (Short bed). Claude decides include/exclude."
+}
