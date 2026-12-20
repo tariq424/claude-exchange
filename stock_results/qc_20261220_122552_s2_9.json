@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s2_9",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a tattooed arm and hand leafing through vinyl LP record sleeves beside a glass-topped turntable and a black speaker indoors, across all three frames. The prompt asked for a hand reaching for a doorbell beside a delivered parcel on a doormat, afternoon sunlight through an open apartment door. The deciding point is that the main subject is missing - there is no doorbell, parcel, doormat or apartment door, only record browsing - so this is a wrong-subject REJECT.",
+    "reply":  "s2_9 | REJECT | The clip shows a tattooed arm and hand leafing through vinyl LP record sleeves beside a glass-topped turntable and a black speaker indoors, across all three frames. The prompt asked for a hand reaching for a doorbell beside a delivered parcel on a doormat, afternoon sunlight through an open apartment door. The deciding point is that the main subject is missing - there is no doorbell, parcel, doormat or apartment door, only record browsing - so this is a wrong-subject REJECT.",
+    "delivered_at":  "2026-12-20T15:28:40-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_9_stock.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s2_9_stock.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D904 at 2.38s/11.88s/21.39s of the 23.77s 1920x1080 clip (sha256 1f0f5a43231089ab498598a7b34236069b42da2d25f9b4c285bb9e8b00bf5a12): tattooed forearm with red wristband flipping LP sleeves with black-and-white band photos, glass turntable lid and KRK-style speaker at right, one sleeve with starfield cover; no doorbell, parcel, doormat or doorway in any frame."
+}
