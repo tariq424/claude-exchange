@@ -1,0 +1,13 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "qc_20261220_122552_s0_3",
+    "status":  "delivered",
+    "verdict":  "REJECT",
+    "reason":  "The clip shows a bearded man in glasses and a dark suit at a wooden podium clustered with news microphones, US and New York City flags behind him in a wood-panelled City Hall room. The composition matches the prompt\u0027s press-conference setup, but the man is a recognisable AI likeness of Zohran Mamdani, and the prompt\u0027s strict demand bars any recognisable real person in an AI-made clip. That likeness is the deciding point, so the clip is rejected despite the otherwise correct setting.",
+    "reply":  "s0_3 | REJECT | The clip shows a bearded man in glasses and a dark suit at a wooden podium clustered with news microphones, US and New York City flags behind him in a wood-panelled City Hall room. The composition matches the prompt\u0027s press-conference setup, but the man is a recognisable AI likeness of Zohran Mamdani, and the prompt\u0027s strict demand bars any recognisable real person in an AI-made clip. That likeness is the deciding point, so the clip is rejected despite the otherwise correct setting.",
+    "delivered_at":  "2026-12-20T14:06:23-05:00",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_animated_still.mp4",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_122552\\build\\video_qc\\s0_3_animated_still.mp4",
+    "source":  "koda-video-qc",
+    "notes":  "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D871 at 2.56s/12.8s/23.04s of the 25.6s 1280x720 clip (sha256 0e6d84c9a3bfe9d09d93b55d3ddb0afe76d115500bf36f235e4afb9f4fe36702): same animated still throughout, Mamdani-like figure at podium with microphones and flags."
+}
