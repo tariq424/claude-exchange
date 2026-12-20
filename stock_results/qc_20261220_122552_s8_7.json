@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s8_7",
+    "status": "delivered",
+    "verdict": "PASS",
+    "reason": "The clip shows stacks of plain brown cardboard delivery boxes on a concrete loading area beside an open white delivery van, with a courier wheeling more boxes in on a hand truck, lit by low warm side light against a grey industrial building. The prompt asked for a close-up stack of plain brown cardboard delivery boxes on a concrete loading dock in dramatic late-afternoon side light with a dark industrial background. It is wider than a close-up and a van and courier share the frame, with small FRAGILE labels on a couple of boxes, but the main subject - stacked brown delivery boxes on a loading dock in low side light - is clearly present, so this is near enough and a PASS.",
+    "reply": "s8_7 | PASS | The clip shows stacks of plain brown cardboard delivery boxes on a concrete loading area beside an open white delivery van, with a courier wheeling more boxes in on a hand truck, lit by low warm side light against a grey industrial building. The prompt asked for a close-up stack of plain brown cardboard delivery boxes on a concrete loading dock in dramatic late-afternoon side light with a dark industrial background. It is wider than a close-up and a van and courier share the frame, with small FRAGILE labels on a couple of boxes, but the main subject - stacked brown delivery boxes on a loading dock in low side light - is clearly present, so this is near enough and a PASS.",
+    "delivered_at": "2026-12-20T16:38:41-05:00",
+    "clip_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s8_7_stock.mp4",
+    "target_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s8_7_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D931 at 1.68s/8.42s/15.15s of the 16.83s 1920x1080 clip (sha256 834251a7333ebd68926a296bf01f232e404254b23a69e80738bd8a1131277a0b): stacks of brown cardboard boxes on concrete by an open white van, courier with hand truck loading boxes, low warm side light, grey industrial building behind."
+}
