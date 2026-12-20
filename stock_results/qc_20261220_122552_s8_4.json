@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s8_4",
+    "status": "delivered",
+    "verdict": "REJECT",
+    "reason": "The clip shows a smiling man in a cap and printed white t-shirt sitting inside the open doorway of a teal camper-style van, looking at his phone and then grinning at the camera, with surfboard fins visible behind him. The prompt asked for a courier in plain unbranded work clothes leaning against a plain white delivery van on a quiet Queens residential block in early evening, staring at his phone with a worried expression and no logos anywhere. The deciding point is that the main subject - a delivery courier with his delivery van - is missing; this is a leisure/surf van scene with the opposite mood, so this is a REJECT.",
+    "reply": "s8_4 | REJECT | The clip shows a smiling man in a cap and printed white t-shirt sitting inside the open doorway of a teal camper-style van, looking at his phone and then grinning at the camera, with surfboard fins visible behind him. The prompt asked for a courier in plain unbranded work clothes leaning against a plain white delivery van on a quiet Queens residential block in early evening, staring at his phone with a worried expression and no logos anywhere. The deciding point is that the main subject - a delivery courier with his delivery van - is missing; this is a leisure/surf van scene with the opposite mood, so this is a REJECT.",
+    "delivered_at": "2026-12-20T16:32:28-05:00",
+    "clip_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s8_4_stock.mp4",
+    "target_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s8_4_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D929 at 2.68s/13.38s/24.09s of the 26.77s 1920x1080 clip (sha256 2f461bc668844c9d33aa6d4e47ec2aac53485b3fe56f01d4e4447e819478ea01): man in cap and 'EYES ON' t-shirt seated in teal van doorway with phone, smiling broadly in later frames, surfboard fins behind him; no delivery van, parcels, brick row houses, or worried expression."
+}

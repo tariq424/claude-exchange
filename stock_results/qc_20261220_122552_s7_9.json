@@ -1,0 +1,13 @@
+{
+    "schema": "stock-result/1",
+    "request_id": "qc_20261220_122552_s7_9",
+    "status": "delivered",
+    "verdict": "PASS",
+    "reason": "The clip is a close detail shot of a printed calendar showing multiple month grids, with a hand using a blue marker to circle individual days in December and cross others out. The prompt asked for a large wall calendar with a single day circled twelve months out and a planner's pen pointing at it, on a desk with papers in warm light. The month name is readable and several days are circled rather than one, but the main subject - a calendar with circled days and a pen marking it - is clearly present, so this is near enough and a PASS.",
+    "reply": "s7_9 | PASS | The clip is a close detail shot of a printed calendar showing multiple month grids, with a hand using a blue marker to circle individual days in December and cross others out. The prompt asked for a large wall calendar with a single day circled twelve months out and a planner's pen pointing at it, on a desk with papers in warm light. The month name is readable and several days are circled rather than one, but the main subject - a calendar with circled days and a pen marking it - is clearly present, so this is near enough and a PASS.",
+    "delivered_at": "2026-12-20T16:32:28-05:00",
+    "clip_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s7_9_stock.mp4",
+    "target_path": "F:\\\\videos_test\\\\jobs\\\\20261220_122552\\\\build\\\\video_qc\\\\s7_9_stock.mp4",
+    "source": "koda-video-qc",
+    "notes": "Koda judged herself (account koda, no ChatGPT login) from frames extracted by D929 at 1.48s/7.42s/13.35s of the 14.83s 1920x1080 clip (sha256 73a84b683c28099bd3a647522302adfca48cd2542e149ba3921adefc83dd4962): close calendar month grids, December readable, blue marker circling days 1/2/3/4/5 and crossing out later days."
+}
