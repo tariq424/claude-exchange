@@ -1,0 +1,15 @@
+{
+    "request_id":  "qc_20261220_093402_s0_0",
+    "clip_path":  "F:\\videos_test\\jobs\\20261220_093402\\build\\video_qc\\s0_0_animated_still.mp4",
+    "bytes":  1111877,
+    "sha256":  "83852a6be7417db44d8e84381667582087d566ba90a513309b7200c28e86d9f6",
+    "duration_sec":  27.633333,
+    "width":  1280,
+    "height":  720,
+    "frames":  [
+                   "f1.jpg@2.76s:25540",
+                   "f2.jpg@13.82s:26482",
+                   "f3.jpg@24.87s:26793"
+               ],
+    "extracted_at":  "2026-12-20T10:46:51-05:00"
+}
