@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s9_3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T00:03:02-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s9_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=army%20checkpoint%20city%20street",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-army-recruitment-flag-2086/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.1,
+    "bytes":  3483524,
+    "sha256":  "4f92842a0ee7c69e8ef20b4a835db8069239b91bed5c551777c9cf625c683e7c",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D941 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-army-recruitment-flag-2086",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=army%20checkpoint%20city%20street",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
