@@ -1,0 +1,79 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_173541_s0_6",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T18:03:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_173541\\assets\\s0_6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-surfer-near-a-desert-island-8912/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  674,
+    "duration_sec":  7.9,
+    "bytes":  2518027,
+    "sha256":  "983b11cb4e9cfa89ca0ae47281bebc629795a1f840ac2e7d167933b223b18c72",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1012 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-surfer-near-a-desert-island-8912",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=desert%20industrial%20buildings%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=data%20center%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=data%20center%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}

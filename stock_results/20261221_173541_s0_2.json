@@ -1,0 +1,71 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_173541_s0_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T18:02:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_173541\\assets\\s0_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=gpu%20graphics%20card",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-writing-on-a-graphics-tablet-2744/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.3,
+    "bytes":  3491971,
+    "sha256":  "bfd2609bce924195a2de45d2bcbde5254a7810c24ad03709b9d986f8c22068b5",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1012 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-writing-on-a-graphics-tablet-2744",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/computer/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/computer/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/computer/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/computer/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/computer/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=gpu%20graphics%20card",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
