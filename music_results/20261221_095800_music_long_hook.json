@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261221_095800_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-21T10:13:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_095800\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "8237e399174683479c63c9b039aa53e2445364d8543487a8ed44fa41a0060788",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3 Title: Volatile Reaction by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Volatile Reaction Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with strings and low piano, opening cue ending on a clean hit (Long hook). Claude decides include/exclude."
+}
