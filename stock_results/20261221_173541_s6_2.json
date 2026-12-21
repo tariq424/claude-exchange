@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_173541_s6_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T18:14:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_173541\\assets\\s6_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20data%20center%20corridor",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-walking-to-work-office-corridor-stroll/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.8,
+    "bytes":  3732930,
+    "sha256":  "66fb6cdcf5bdaa129e85973ce8e90aae2b0d865f27ddd131090b85bc5577a0c8",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1015 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-walking-to-work-office-corridor-stroll",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=empty%20data%20center%20corridor",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
