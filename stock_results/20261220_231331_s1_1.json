@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s1_1",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T23:47:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s1_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=stack%20papers%20gavel%20desk",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-workers-make-copies-of-documents-on-the-printer-8865/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  16.2,
+    "bytes":  5035750,
+    "sha256":  "630f0412487f296d70336c673379341da496d02e18ffb9db129e9d6bf910620b",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D937 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-workers-make-copies-of-documents-on-the-printer-8865",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=stack%20papers%20gavel%20desk",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
