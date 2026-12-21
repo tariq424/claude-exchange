@@ -1,0 +1,199 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s7_6",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T23:59:13-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s7_6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  17.1,
+    "bytes":  5352266,
+    "sha256":  "e846ff869b888abce9742284dc5183573dd49c7f97fa177542b9e5af4ebdba92",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D940 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-ben-gurion-airport-5950",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/airport/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/airport/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/airport/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/airport/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/airport/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=airport%20terminal%20families%20suitcases",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=busy%20airport%20departure%20terminal",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
