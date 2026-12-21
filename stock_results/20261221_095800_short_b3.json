@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_095800_short_b3",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T10:24:59-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_095800\\assets\\short_b3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=data%20center%20aerial",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-ai-generated-aerial-view-of-a-dubai-like-modern-cityscape/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  710,
+    "duration_sec":  8.7,
+    "bytes":  2460004,
+    "sha256":  "a99c0e194acb1932ba098c79179e3df1901f0b6693626611d162ddb2a988f654",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1004 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-ai-generated-aerial-view-of-a-dubai-like-modern-cityscape",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=data%20center%20aerial",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
