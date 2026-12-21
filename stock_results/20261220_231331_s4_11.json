@@ -1,0 +1,71 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s4_11",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T23:53:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s4_11_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=nasal%20swab%20patient%20test",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-patient-donating-blood-1467/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10.6,
+    "bytes":  3270510,
+    "sha256":  "32e1c98c4a76b201661ad7bdf11fea41a11d3957c78f877454a4277c45280ec2",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D939 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-patient-donating-blood-1467",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/pharmacy/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/pharmacy/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/pharmacy/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/pharmacy/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=nasal%20swab%20patient%20test",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/pharmacy/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
