@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261221_095800_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-21T10:17:28-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_095800\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "1efa4d3e56d0089f46a23b4c68db49150d93a6900a2231eaeed5fab4aa8f0548",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3 Title: Five Armies by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Five Armies Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with strings and low piano, opening cue of a short vertical news video ending on a clean hit (Short hook). Claude decides include/exclude."
+}

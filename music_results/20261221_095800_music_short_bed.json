@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261221_095800_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-21T10:17:40-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_095800\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2324558,
+    "sha256":  "ded5c7aac7df3284a3ef53cbb9136042388c97a86d7f6405d3895790435138b3",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3 Title: Heartbreaking by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Heartbreaking Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with electric piano and brushed drums, quiet background under narrator for a short vertical news video, steady no sudden loud peaks (Short bed). Claude decides include/exclude."
+}
