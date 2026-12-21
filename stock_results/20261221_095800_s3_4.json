@@ -1,0 +1,30 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_095800_s3_4",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-21T10:30:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261221_095800\\assets\\s3_4_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "D1005 no-restrictions search (private Opera address-bar search + free-stock/Commons candidates) found no downloadable free clip or licensed still at all for: industrial corridor server farm vanishing point; made-image rung not done in this job",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=server%20farm%20corridor",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at; download failed or not a usable MP4/still"
+                    }
+                ],
+    "attribution":  ""
+}
