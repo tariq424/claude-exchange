@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s3_7",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-20T23:51:30-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s3_7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=secure%20logistics%20container",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-berries-in-containers-4909/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  2274,
+    "duration_sec":  10.2,
+    "bytes":  3205862,
+    "sha256":  "2f751f29fb52f3a20180bbd5f868337a8d4579112cb9490f12587a5c85da48be",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D938 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-berries-in-containers-4909",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=secure%20logistics%20container",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
