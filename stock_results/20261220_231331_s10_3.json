@@ -1,0 +1,23 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261220_231331_s10_3",
+    "status":  "not_found",
+    "delivered_at":  "2026-12-20T23:43:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261220_231331\\assets\\s10_3_stock.mp4",
+    "source":  "",
+    "page_url":  "",
+    "download_url":  "",
+    "licence":  "",
+    "license":  "",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "",
+    "notes":  "D936 no-restrictions search (private Opera address-bar search + free-stock/Commons candidates) found no downloadable free clip or licensed still at all for: Strait of Hormuz oil tanker aerial desert coast; made-image rung not done in this job",
+    "options":  [
+
+                ],
+    "attribution":  ""
+}
