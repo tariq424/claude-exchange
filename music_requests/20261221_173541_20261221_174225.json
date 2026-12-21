@@ -1,0 +1,19 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261221_173541_20261221_174225",
+ "job_id": "20261221_173541",
+ "requests": [
+  {
+   "request_id": "20261221_173541_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with strings and low piano. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: The AI Data Center Bubble Is a Panic, Not a Plan.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261221_173541\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261221_173541_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: somber, reflective ambient underscore, soft piano and pads, slow, loopable, with synth pads and pulsing bass. It is quiet background music under a narrator for the whole of a narrated news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: The AI Data Center Bubble Is a Panic, Not a Plan.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261221_173541\\assets\\music_long_bed.mp3"
+  }
+ ]
+}
