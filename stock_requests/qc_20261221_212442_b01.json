@@ -1,0 +1,57 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "qc_20261221_212442_b01",
+ "created_at": "2026-12-21T21:24:54",
+ "job_id": "qc_20261221_212442",
+ "requests": [
+  {
+   "request_id": "qc_20261221_212442_b01",
+   "kind": "video_qc_batch",
+   "ask": "VIDEO CHECK, 4 clip(s) in ONE ChatGPT message. Attach every clip, each labelled with its beat_id and line, and judge each one against its own prompt by its own criteria (in 'criteria'). You (Koda) are the final judge. Answer with EXACTLY one line per clip and nothing else, in this form:\n<beat_id> | PASS or REJECT | <2-3 sentences: what the clip shows, what the prompt asked for, the deciding point>\nPut those lines in the stock-result/1 JSON's 'reply' (status 'delivered'), and ChatGPT's own answer in 'notes'. Do not edit, move or delete the clips.",
+   "clips": [
+    {
+     "beat_id": "s20",
+     "clip_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_20.mp4",
+     "clip_kind": "ai",
+     "prompt": "A data center hall at night, rows of server racks with blinking status lights stretching into the distance. In the foreground, banked monitors show a jagged red line of rising debt climbing steadily on the right half of the screen while the capacity bars along the bottom stay flat and short, leaving the screen half empty. Cool blue-white overhead lighting, faint haze between the racks, long rows of dark glass doors. Low-angle wide shot through the aisle, 35mm lens, hard digital daylight balance, mood of overbuilt emptiness and quiet excess. Cinematic, photorealistic, 16:9. Not: people, logos, legible text on screens, cartoon.",
+     "line": "If demand were real, capacity would match usage. It does not.",
+     "avoid": "people, logos, legible text on screens, cartoon",
+     "people_named": "",
+     "criteria": "Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown, e.g. a high-school diploma for a building certificate), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT; a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip."
+    },
+    {
+     "beat_id": "s02",
+     "clip_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_02.jpg",
+     "clip_kind": "ai",
+     "prompt": "A hand-drawn courtroom-sketch-artist illustration, charcoal and soft pastel on cream paper, loose quick strokes, visible paper grain, not a photograph. Only the drawing style is a courtroom sketch: the setting is where the story happens, never a courtroom, judge or trial. The person drawn: male, light skin tone, slim build, oval face, short gray hair, no facial hair (age and clothing as fits the scene's time). Scene: the person, a white man in his early sixties with short gray hair and a solid build, in a dark navy suit, white shirt and dark tie, speaks seriously behind a wooden podium on a stage in Washington, D.C. in September 2026. Press cameras with bright lights and a dim seated audience surround him; flags hang behind the stage. Evening interior light, warm key light on his face, medium close-up from slightly below, 85mm lens, tense and sober atmosphere. 16:9. Not: text, captions, ",
+     "line": "In September twenty twenty-six, Treasury Secretary Scott Bessent gave a blunt warning onstage: if China wins the artificial intelligence race, the United States has no day after tomorrow. He called China the biggest artificial intelligence risk.",
+     "avoid": "text, captions, flags with readable logos, smiling crowd",
+     "people_named": "Scott Bessent",
+     "criteria": "Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown, e.g. a high-school diploma for a building certificate), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This clip is AI-made: ANY recognisable real, known person is a REJECT, Scott Bessent included (an AI likeness of a named person is not allowed); a described, unnamed person type is fine. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip."
+    },
+    {
+     "beat_id": "s16",
+     "clip_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_16.mp4",
+     "clip_kind": "real",
+     "prompt": "A photorealistic 16:9 view down a data-center aisle, late evening, seen through a glass partition: tall black GPU server racks stand in uneven rows, many with cool blue idle indicator lights flickering and only a few green active lights, their ventilation fans turning slowly. Overhead, white ceiling panels and cable trays recede into depth. A red exit sign glows at the far end, casting a faint warm reflection on the glass. No people, no branding or readable text anywhere. Slightly low camera angle, 35mm lens, shallow depth, cool flickering light, uneasy, almost deserted mood. Not: people, logos, readable text, busy active hardware.",
+     "line": "So when a sales deck says chip scarcity, ask the harder question: why are seventy-nine percent of chips already bought sitting half idle?",
+     "avoid": "people, logos, readable text, busy active hardware",
+     "people_named": "",
+     "criteria": "Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown, e.g. a high-school diploma for a building certificate), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip."
+    },
+    {
+     "beat_id": "s17",
+     "clip_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_17.mp4",
+     "clip_kind": "real",
+     "prompt": "A photorealistic wide shot inside a modern conference room at dusk: a glowing holographic-style world map projected above a polished dark wood table, surrounded by miniature data-center models \u2014 small white server racks with tiny blinking indicator lights \u2014 arranged like pieces on a war board. Silhouetted executives in dark suits stand around the table, one leaning forward with a hand hovering over a model, backs to camera. Cool blue light fills the room from the map and floor-to-ceiling windows showing a dim city skyline. 16:9, low-angle 35mm lens, tense, speculative mood. Not: readable text, logos, charts with labels, AGI robot imagery, cartoon style, bright daylight.",
+     "line": "The capacity is pre-leased before it exists because builders believe whoever controls compute will control artificial general intelligence. Use case has nothing to do with it.",
+     "avoid": "readable text, logos, charts with labels, AGI robot imagery, cartoon style, bright daylight",
+     "people_named": "",
+     "criteria": "Open the clip at clip_path, show it to ChatGPT with the beat prompt below, and judge PROMPT CORRECTNESS: does the clip fit the prompt? Not strictly - near enough is a PASS. REJECT only for a wrong subject (the prompt's main subject is missing or something else is shown, e.g. a high-school diploma for a building certificate), a wrong person (e.g. a different man in the same suit), or an avoid-list item that is clearly the focus. This is licensed real footage: a known or famous person in it is fine (GREEN) - never reject for recognisability alone. You (Koda) are the final judge: ChatGPT's verdict is advice; if the clip is good enough, give PASS. Write the stock-result/1 JSON with status 'delivered', 'verdict' (your final PASS or REJECT), 'reason' (2-3 sentences: what the clip shows, what the prompt asked for, the deciding point) and ChatGPT's own verdict and reason in 'notes'. Do not edit, move or delete the clip."
+    }
+   ],
+   "deliver": "the stock-result/1 JSON with 'reply' (one line per clip)",
+   "target_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_20.mp4"
+  }
+ ]
+}
