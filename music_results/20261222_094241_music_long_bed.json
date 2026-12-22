@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261222_094241_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-22T09:51:36-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261222_094241\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2393164,
+    "sha256":  "d323de2a658b6a1c56fc02eceb213af2bbe145fddd56ee9d5e23f23a1409a311",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3 Title: Meditation Impromptu 01 by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Meditation Impromptu 01 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: calm lo-fi hip hop instrumental, mellow keys and soft vinyl texture, relaxed, loopable, with strings and low piano, quiet background under narrator, steady no sudden loud peaks (Long bed); video: The Great AI Chip Hoarding Problem. Claude decides include/exclude."
+}
