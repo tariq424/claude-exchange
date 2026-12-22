@@ -1,0 +1,48 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261221_231500_s0_6",
+    "status":  "error",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T23:05:55-05:00",
+    "target_path":  "G:\\claude_work\\tmp\\smoke\\jobs\\20261221_231500\\assets\\s0_6_stock.mp4",
+    "image_path":  "G:\\claude_work\\tmp\\smoke\\jobs\\20261221_231500\\assets\\s0_6_stock.jpg",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/7/71/Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+    "licence":  "CC BY-SA 4.0",
+    "license":  "CC BY-SA 4.0",
+    "attribution":  "Tedder, via Wikimedia Commons, CC BY-SA 4.0",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "no people; aerial datacenter campus",
+    "notes":  "download/verify failed: The remote server returned an error: (429) Too many requests. Please contact bot-traffic@wikimedia.org (fceb99d).",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Tedder",
+                        "verdict":  "used",
+                        "why":  "actual datacenter campus (three AWS datacenters, fourth under construction) in arid landscape, 6000x4000 still; animated-still MP4 made mechanically"
+                    },
+                    {
+                        "page_url":  "https://videohive.net/item/aerial-view-of-meta-eagle-mountain-data-center-united-states/66058427",
+                        "source":  "Videohive",
+                        "licence":  "paid Envato licence ($73)",
+                        "attribution":  "AmazingAerial",
+                        "verdict":  "rejected",
+                        "why":  "exact desert campus video but paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Crescent_Dunes_solar_plant,_June_2017.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0 / GFDL",
+                        "attribution":  "Pi.1415926535",
+                        "verdict":  "rejected",
+                        "why":  "desert aerial but solar plant, not a data center - wrong subject"
+                    }
+                ]
+}
