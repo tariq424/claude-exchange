@@ -1,0 +1,33 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "qc_20261221_212442_b02",
+ "status": "delivered",
+ "verdict": "REJECT",
+ "reply": "s19 | REJECT | The clip is a blue-lit close-up of network cables plugged into a switch, with green status lights, throughout. The prompt asked for a dark data-center corridor receding to a bright open exit, racks and empty drive bays on both sides, a reflective floor and a silhouetted security guard by the door. The corridor, exit and guard that make the scene are missing, so this is a REJECT.\ns21 | REJECT | The clip shows a deck of blue-backed playing cards and a Joker card on a red patterned table. The prompt asked for an empty financial trading floor at dusk, paper cards toppling with a collapsed house-of-cards image, and a wall of amber monitors with debt curves behind. Playing cards alone do not make the trading-floor scene, and the monitors and toppling house of cards are missing, so this is a REJECT.\ns22 | PASS | The image shows one enormous open black server rack isolated at the centre of a wide blue-lit data-center aisle, its doors open on packed processor boards, with shorter rack rows on both sides. A lone unnamed technician crouches in the foreground checking at its base, as the prompt asked. This is near enough in subject, setting and mood, so it is a PASS.\ns23 | PASS | The image shows a single tall black server rack alone in a cool blue data-center aisle, amber warning lights flickering across it, neighbouring racks unlit beside it and an equipment cart with coiled cables in the left foreground. The prompt asked for that failing rack, darkening neighbours, cart and reflective aisle floor. The lower lights are still on, but the subject and scene match near enough, so it is a PASS.",
+ "results": [
+  {
+   "beat_id": "s19",
+   "verdict": "REJECT",
+   "reason": "The clip is a blue-lit close-up of network cables plugged into a switch, with green status lights, throughout. The prompt asked for a dark data-center corridor receding to a bright open exit, racks and empty drive bays on both sides, a reflective floor and a silhouetted security guard by the door. The corridor, exit and guard that make the scene are missing, so this is a REJECT."
+  },
+  {
+   "beat_id": "s21",
+   "verdict": "REJECT",
+   "reason": "The clip shows a deck of blue-backed playing cards and a Joker card on a red patterned table. The prompt asked for an empty financial trading floor at dusk, paper cards toppling with a collapsed house-of-cards image, and a wall of amber monitors with debt curves behind. Playing cards alone do not make the trading-floor scene, and the monitors and toppling house of cards are missing, so this is a REJECT."
+  },
+  {
+   "beat_id": "s22",
+   "verdict": "PASS",
+   "reason": "The image shows one enormous open black server rack isolated at the centre of a wide blue-lit data-center aisle, its doors open on packed processor boards, with shorter rack rows on both sides. A lone unnamed technician crouches in the foreground checking at its base, as the prompt asked. This is near enough in subject, setting and mood, so it is a PASS."
+  },
+  {
+   "beat_id": "s23",
+   "verdict": "PASS",
+   "reason": "The image shows a single tall black server rack alone in a cool blue data-center aisle, amber warning lights flickering across it, neighbouring racks unlit beside it and an equipment cart with coiled cables in the left foreground. The prompt asked for that failing rack, darkening neighbours, cart and reflective aisle floor. The lower lights are still on, but the subject and scene match near enough, so it is a PASS."
+  }
+ ],
+ "delivered_at": "2026-12-21T21:41:02-05:00",
+ "target_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_19.mp4",
+ "source": "koda-video-qc",
+ "notes": "Koda judged herself as sole/final QC (no ChatGPT - ChatGPT/Yahoo QC shut down Dec 20, 2026) from frames extracted by D1030 and pushed to qc_frames/qc_20261221_212442_b02/: s19 23.55s 1920x1080 sha256 5a5040d37c438c2af2db31f6dc8f19bff4a48de70c331af77cc0a2f638911a80 frames 2.36/11.78/21.2s; s21 3.65s 1920x1080 sha256 da95e390bf853ee789beaa11a8228bfc38b784afab43b01a8045ae5b8a0c7b82 frames 0.36/1.82/3.28s; s22 1920x1080 jpg sha256 aee8ccd25250cb22992fb0689364464519e119d976aed91223973203fdf99407; s23 1920x1080 jpg sha256 954d759171607345e67c60a47652a6a23acde20f2661515861c8a436af2484ed. Overall verdict REJECT because s19 and s21 reject; s22 and s23 pass individually. Clips not edited, moved or deleted."
+}
