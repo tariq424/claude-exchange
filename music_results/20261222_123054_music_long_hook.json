@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261222_123054_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-22T12:39:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261222_123054\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482036,
+    "sha256":  "0a2e089f08378d770c722cdcbe94af99ab14d59d8108f72a30a289c719269f1a",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Failing%20Defense.mp3 Title: Failing Defense by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Failing Defense Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with electric piano and brushed drums, opening cue ending on a clean hit (Long hook); video: Are AI Chips the New Toilet Paper?. Claude decides include/exclude."
+}
