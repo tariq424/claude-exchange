@@ -1,0 +1,87 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261221_192421_s03",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T19:33:20-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=think-tank%20conference%20room%20empty",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-empty-room-with-a-window-8154/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  14.2,
+    "bytes":  4323722,
+    "sha256":  "c91411b19e850feb0d6126ef178dfbde376ed4653c5d4d066d7c4537e0f225aa",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1016 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-empty-room-with-a-window-8154",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=think-tank%20conference%20room%20empty",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=think-tank%20conference%20room%20empty",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=think%20tank%20conference",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/conference/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/conference/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/conference/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/conference/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/conference/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}

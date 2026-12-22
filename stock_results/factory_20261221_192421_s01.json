@@ -1,0 +1,39 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261221_192421_s01",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T19:32:44-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s01.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=empty%20data%20center%20server%20racks",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-city-center-in-mexico-city-9057/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  15,
+    "bytes":  4938638,
+    "sha256":  "eaeca694d554b05e1252971d15142af02a0cddd25ca93e991d14f804024b7e21",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1016 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-city-center-in-mexico-city-9057",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=empty%20data%20center%20server%20racks",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=empty%20data%20center",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}

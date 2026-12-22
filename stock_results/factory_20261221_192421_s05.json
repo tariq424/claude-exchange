@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261221_192421_s05",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T19:34:01-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=U%20S%20Capitol%20dome%20dusk%20clouds",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-premium-ai-generated-volcanic-eruption-at-dusk-7732/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  710,
+    "duration_sec":  8.7,
+    "bytes":  2481416,
+    "sha256":  "edbfd23502eeb595de2bee74ef1021fc5ecb04faaf1a7ca2ff4ae580906ad102",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1016 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-premium-ai-generated-volcanic-eruption-at-dusk-7732",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=U%20S%20Capitol%20dome%20dusk%20clouds",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    }
+                ],
+    "attribution":  ""
+}
