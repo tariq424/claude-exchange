@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261222_083733_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-22T08:47:01-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261222_083733\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162212,
+    "sha256":  "45bcb3a558c6b2d6d81e43ce9c526b0bf168334e23509d49be34de3dc435b216",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3 Title: Carefree by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Carefree Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: light, bouncy dance groove, soft four-on-the-floor beat, warm synths, unobtrusive, loopable, with ambient textures and a slow cello, quiet background under narrator, steady no sudden loud peaks (Long bed); video: Your AI chips are sitting around doing nothing. Claude decides include/exclude."
+}
