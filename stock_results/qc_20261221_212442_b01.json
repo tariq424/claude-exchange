@@ -1,0 +1,33 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "qc_20261221_212442_b01",
+ "status": "delivered",
+ "verdict": "REJECT",
+ "reply": "s20 | REJECT | The clip is a flat animated graphic of three stylised server towers under large legible 'Capacity vs Usage', 'USAGE', 'DEMAND' and 'CAPACITY' text, with simple gauges. The prompt asked for a photorealistic data-center hall at night, rows of racks stretching away and banked monitors showing a jagged red rising-debt line beside flat capacity bars, with no legible text or cartoon style. The capacity-versus-usage idea is there, but the hall, rows and debt monitors are missing and the avoid-list legible text is the focus, so this is a REJECT.\ns02 | REJECT | The image is a photorealistic portrait of a recognisable Scott Bessent likeness in a dark suit and green tie, posed before US and Treasury-style flags with blurred side panels. The prompt asked for a hand-drawn courtroom-sketch illustration of a described, unnamed gray-haired man speaking at a wooden podium on a Washington stage, with press cameras and a seated audience. An AI likeness of the named person is a REJECT on its own, and the sketch style, podium and stage scene are also absent.\ns16 | REJECT | The clip is an abstract tunnel of blurred green dots and streaks on black throughout, suggesting a digital matrix rather than any physical place. The prompt asked for a photorealistic data-center aisle seen through glass, tall black GPU racks with mostly cool blue idle lights, a few green active lights, ceiling cable trays and a red exit sign. No racks, aisle, glass partition or exit sign appear, so the main subject is missing and this is a REJECT.\ns17 | REJECT | The clip is a blue digital world map lying flat under vertical light beams, with faint network lines and no people or furniture. The prompt asked for a photorealistic conference room at dusk, a holographic world map above a polished table surrounded by miniature data-center models, with silhouetted executives standing around it like a war board. Only a generic world map is present; the conference room, table, models and executives that make the scene are missing, so this is a REJECT.",
+ "results": [
+  {
+   "beat_id": "s20",
+   "verdict": "REJECT",
+   "reason": "The clip is a flat animated graphic of three stylised server towers under large legible 'Capacity vs Usage', 'USAGE', 'DEMAND' and 'CAPACITY' text, with simple gauges. The prompt asked for a photorealistic data-center hall at night, rows of racks stretching away and banked monitors showing a jagged red rising-debt line beside flat capacity bars, with no legible text or cartoon style. The capacity-versus-usage idea is there, but the hall, rows and debt monitors are missing and the avoid-list legible text is the focus, so this is a REJECT."
+  },
+  {
+   "beat_id": "s02",
+   "verdict": "REJECT",
+   "reason": "The image is a photorealistic portrait of a recognisable Scott Bessent likeness in a dark suit and green tie, posed before US and Treasury-style flags with blurred side panels. The prompt asked for a hand-drawn courtroom-sketch illustration of a described, unnamed gray-haired man speaking at a wooden podium on a Washington stage, with press cameras and a seated audience. An AI likeness of the named person is a REJECT on its own, and the sketch style, podium and stage scene are also absent."
+  },
+  {
+   "beat_id": "s16",
+   "verdict": "REJECT",
+   "reason": "The clip is an abstract tunnel of blurred green dots and streaks on black throughout, suggesting a digital matrix rather than any physical place. The prompt asked for a photorealistic data-center aisle seen through glass, tall black GPU racks with mostly cool blue idle lights, a few green active lights, ceiling cable trays and a red exit sign. No racks, aisle, glass partition or exit sign appear, so the main subject is missing and this is a REJECT."
+  },
+  {
+   "beat_id": "s17",
+   "verdict": "REJECT",
+   "reason": "The clip is a blue digital world map lying flat under vertical light beams, with faint network lines and no people or furniture. The prompt asked for a photorealistic conference room at dusk, a holographic world map above a polished table surrounded by miniature data-center models, with silhouetted executives standing around it like a war board. Only a generic world map is present; the conference room, table, models and executives that make the scene are missing, so this is a REJECT."
+  }
+ ],
+ "delivered_at": "2026-12-21T21:32:54-05:00",
+ "target_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_20.mp4",
+ "source": "koda-video-qc",
+ "notes": "Koda judged herself as sole/final QC (no ChatGPT - ChatGPT/Yahoo QC shut down Dec 20, 2026) from frames extracted by D1028 and pushed to qc_frames/qc_20261221_212442_b01/: s20 4.4s 1920x1080 sha256 9e29488edfe2f4dba2a3f8bcda7f65c6616a008490b315d4e1986c94214ecee7 frames 0.44/2.2/3.96s; s02 1920x1080 jpg sha256 55d2d9235c3c7550a40ae1e1de07099d7a3ed59f7214e00777977adbcb25d264; s16 15.75s 1920x1080 sha256 12762d845b18499b13ea63383559a973c09a24bd9e47fab7d81c5daf7a68292d frames 1.57/7.87/14.17s; s17 30.03s 1920x1080 sha256 8f8e90a97550556630adba5a3a15412fa671b77709a8c67b63e3859230c6cf3b frames 3/15.02/27.03s. Clips not edited, moved or deleted."
+}
