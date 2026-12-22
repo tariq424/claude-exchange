@@ -1,0 +1,47 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "factory_20261221_192421_s08",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-21T19:37:26-05:00",
+    "target_path":  "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s08.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/s?q=server%20racks%20data%20center%20aisle",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-world-trade-center-memorial-3738/720p.mp4",
+    "licence":  "Coverr License",
+    "license":  "Coverr License",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  11.2,
+    "bytes":  3460182,
+    "sha256":  "93548f14b56fc0422a347ca40137b6031a937ce312d004ba638e5e9fb14a71a6",
+    "people_check":  "licensed free stock; faces allowed; delivered per no-restrictions rule, Claude decides inclusion",
+    "notes":  "D1017 (best free clip found; may be generic/weak or unverified for exact shot - Claude decides); core_match=True; subject label: coverr-world-trade-center-memorial-3738",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/s?q=server%20racks%20data%20center%20aisle",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "used",
+                        "why":  "delivered: best free clip found; honest label in notes"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=server%20racks%20data",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/s?q=server%20racks%20data",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "candidate looked at, not selected; best free clip delivered per no-restrictions, Claude decides inclusion"
+                    }
+                ],
+    "attribution":  ""
+}
