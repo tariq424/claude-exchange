@@ -1,0 +1,71 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261222_083733_s0_2",
+    "status":  "delivered",
+    "kind":  "video",
+    "delivered_at":  "2026-12-22T08:55:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261222_083733\\assets\\s0_2_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-uhd_2560_1440_25fps.mp4",
+    "licence":  "Pexels License",
+    "license":  "Pexels License",
+    "attribution":  "ALL IZ Well via Pexels",
+    "width":  2560,
+    "height":  1440,
+    "duration_sec":  31.57,
+    "bytes":  31449980,
+    "sha256":  "0609ad5edbb9e6d7fb0f1c3e241d3c0a03d987bd71fe5dcb3f54c726b51b7d18",
+    "people_check":  "no people expected; generic server/storage racks per title and description evidence, Koda subject check",
+    "notes":  "Koda fielded and judged this herself; helper mechanically downloaded the exact file she selected, no searching or browser window. Shot asked: slow dolly forward through a dark data center corridor past idle server cabinets, single maintenance light swinging overhead. Delivered clip is generic licence-free server/storage-rack footage; corridor dolly and swinging light are NOT verified - Claude decides include/exclude. Attempts: ",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well via Pexels",
+                        "verdict":  "used",
+                        "why":  "Koda-selected: licence-free storage/server-rack footage, generic idle server cabinets for the dark data-center beat; corridor dolly and swinging light not verified from title/description evidence, labelled honestly for Claude include/exclude call"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/1085656/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Dima Krivoy via Pexels",
+                        "verdict":  "rejected",
+                        "why":  "fallback only if first clip fails download/verify: licence-free server-cable close-up, weaker fit (no corridor/cabinets wide shot); not needed, first choice delivered"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/server/?page=5",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit License (per clip)",
+                        "attribution":  "",
+                        "verdict":  "rejected",
+                        "why":  "server search page returned waiters/pizza/tennis serving clips - wrong subject"
+                    },
+                    {
+                        "page_url":  "https://videohive.net/item/data-center-server-rack-with-blinking-lights-processing-cloud-data/66035015",
+                        "source":  "Videohive",
+                        "licence":  "paid Envato licence ($38)",
+                        "attribution":  "DragonImages",
+                        "verdict":  "rejected",
+                        "why":  "exact subject but paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://www.createthat.ai/free-b-roll/ai-tech",
+                        "source":  "createthat.ai",
+                        "licence":  "free for personal and commercial projects, no credit needed, no resell (site terms)",
+                        "attribution":  "createthat.ai",
+                        "verdict":  "rejected",
+                        "why":  "lists a dark data center server corridor AI clip, but exact clip file URL was not exposed in page text Koda could verify; not selected over a verifiable Pexels file"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo via Pexels",
+                        "verdict":  "rejected",
+                        "why":  "close-up of a CPU / server rack blue light, not a corridor or cabinets wide shot"
+                    }
+                ]
+}
