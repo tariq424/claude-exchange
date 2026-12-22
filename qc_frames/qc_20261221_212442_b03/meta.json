@@ -1,0 +1,56 @@
+{
+    "request_id":  "qc_20261221_212442_b03",
+    "clips":  [
+                  {
+                      "beat_id":  "s27",
+                      "clip_path":  "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_27.mp4",
+                      "bytes":  3103699,
+                      "sha256":  "169dcf1077ba0b5f8d8a281ac2e6dbd463274fc7999f9978a7185a1399df4a6a",
+                      "duration_sec":  10.281667,
+                      "width":  1920,
+                      "height":  1080,
+                      "frames":  [
+                                     "s27_f1.jpg@1.03s:28390",
+                                     "s27_f2.jpg@5.14s:26524",
+                                     "s27_f3.jpg@9.25s:28000"
+                                 ]
+                  },
+                  {
+                      "beat_id":  "s31",
+                      "clip_path":  "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_31.jpg",
+                      "bytes":  402999,
+                      "sha256":  "f03bea5573159c6eb8d0532127babc15985ccd38e38d297dba062173c66600da",
+                      "duration_sec":  0.04,
+                      "width":  1920,
+                      "height":  1080,
+                      "frames":  [
+                                     "s31_f1.jpg:76778"
+                                 ]
+                  },
+                  {
+                      "beat_id":  "s41",
+                      "clip_path":  "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_41.jpg",
+                      "bytes":  320885,
+                      "sha256":  "48ea5047bb32ae6778056f2b65854e66a325a2f14eaae7f500185a32af21fb1e",
+                      "duration_sec":  0.04,
+                      "width":  1920,
+                      "height":  1080,
+                      "frames":  [
+                                     "s41_f1.jpg:63667"
+                                 ]
+                  },
+                  {
+                      "beat_id":  "s42",
+                      "clip_path":  "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_42.jpg",
+                      "bytes":  709140,
+                      "sha256":  "0c8b46c82ca36ab3cbc49830258296cdbb57be0cf9fd7c7a8ea584b086f9fe93",
+                      "duration_sec":  0.04,
+                      "width":  1920,
+                      "height":  1080,
+                      "frames":  [
+                                     "s42_f1.jpg:32621"
+                                 ]
+                  }
+              ],
+    "extracted_at":  "2026-12-21T21:48:47-05:00"
+}
