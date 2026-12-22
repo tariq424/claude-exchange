@@ -1,0 +1,33 @@
+{
+ "schema": "stock-result/1",
+ "request_id": "qc_20261221_212442_b03",
+ "status": "delivered",
+ "verdict": "REJECT",
+ "reply": "s27 | REJECT | The clip pans across a bright modern office desk with two large monitors showing charts, a keyboard and mouse, throughout. The prompt asked for a compact small-form-factor desktop computer in a silver aluminum case with a single green LED, sitting on a light wooden desk beside a wall outlet. No compact desktop case, green LED or wooden desk appears, so the main subject is missing and this is a REJECT.\ns31 | PASS | The image shows a vast data-center hall at night with long rows of server racks and green status lights running to a vanishing point, mirrored on a polished floor. The prompt asked for exactly that calm, orderly hall with moderate load indicators and no technicians. Subject, setting and mood match, so it is a PASS.\ns41 | REJECT | The image shows a rounded stone tower with narrow vertical windows, a man in a dark coat with a folder, a parked dark sedan, a red line on the pavement and a glass building opposite, closely matching the scene. The prompt, however, barred logos and lettering on buildings, and a large legible 'BASSET' sign dominates the glass building, with further lettering across the tower windows. That avoid-list lettering is a clear focus, so this is a REJECT.\ns42 | REJECT | The image is a pop-up book illustration with paper cut-outs labelled 'Investor', 'Vehicle' and 'Bank' beside large readable headline text. The prompt asked for a photorealistic shadowy bank boardroom with a scale model of a data center and three mirrored financial folders, with no readable text. The boardroom, model and folders are missing and readable text is the focus, so this is a REJECT.",
+ "results": [
+  {
+   "beat_id": "s27",
+   "verdict": "REJECT",
+   "reason": "The clip pans across a bright modern office desk with two large monitors showing charts, a keyboard and mouse, throughout. The prompt asked for a compact small-form-factor desktop computer in a silver aluminum case with a single green LED, sitting on a light wooden desk beside a wall outlet. No compact desktop case, green LED or wooden desk appears, so the main subject is missing and this is a REJECT."
+  },
+  {
+   "beat_id": "s31",
+   "verdict": "PASS",
+   "reason": "The image shows a vast data-center hall at night with long rows of server racks and green status lights running to a vanishing point, mirrored on a polished floor. The prompt asked for exactly that calm, orderly hall with moderate load indicators and no technicians. Subject, setting and mood match, so it is a PASS."
+  },
+  {
+   "beat_id": "s41",
+   "verdict": "REJECT",
+   "reason": "The image shows a rounded stone tower with narrow vertical windows, a man in a dark coat with a folder, a parked dark sedan, a red line on the pavement and a glass building opposite, closely matching the scene. The prompt, however, barred logos and lettering on buildings, and a large legible 'BASSET' sign dominates the glass building, with further lettering across the tower windows. That avoid-list lettering is a clear focus, so this is a REJECT."
+  },
+  {
+   "beat_id": "s42",
+   "verdict": "REJECT",
+   "reason": "The image is a pop-up book illustration with paper cut-outs labelled 'Investor', 'Vehicle' and 'Bank' beside large readable headline text. The prompt asked for a photorealistic shadowy bank boardroom with a scale model of a data center and three mirrored financial folders, with no readable text. The boardroom, model and folders are missing and readable text is the focus, so this is a REJECT."
+  }
+ ],
+ "delivered_at": "2026-12-21T21:50:11-05:00",
+ "target_path": "F:\\videos\\google-flow-videos\\video_qc\\20261221_212442\\scene_27.mp4",
+ "source": "koda-video-qc",
+ "notes": "Koda judged herself as sole/final QC (no ChatGPT - ChatGPT/Yahoo QC shut down Dec 20, 2026) from frames extracted by D1032 and pushed to qc_frames/qc_20261221_212442_b03/: s27 10.28s 1920x1080 sha256 169dcf1077ba0b5f8d8a281ac2e6dbd463274fc7999f9978a7185a1399df4a6a frames 1.03/5.14/9.25s; s31 1920x1080 jpg sha256 f03bea5573159c6eb8d0532127babc15985ccd38e38d297dba062173c66600da; s41 1920x1080 jpg sha256 48ea5047bb32ae6778056f2b65854e66a325a2f14eaae7f500185a32af21fb1e; s42 1920x1080 jpg sha256 0c8b46c82ca36ab3cbc49830258296cdbb57be0cf9fd7c7a8ea584b086f9fe93. Overall verdict REJECT because s27, s41 and s42 reject; s31 passes individually. Clips not edited, moved or deleted."
+}
