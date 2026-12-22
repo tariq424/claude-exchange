@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_8",
+ "created_at": "2026-12-21T19:24:22",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s46",
+   "beat": "s46",
+   "kind": "explainer",
+   "query": "data center under construction exterior",
+   "shot": "Late-afternoon view of a half-built data center complex on a flat midwestern site: long rows of concrete pads, steel framing and white prefabricated server modules lined up on gravel, cooling units stacked in rows beside them, a construction crane parked idle, the St. Louis skyline faint and hazy fa",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center under construction exterior that allows commercial use. If there is none, find a still of data center under construction exterior by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center under construction exterior. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s46.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s46.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s47",
+   "beat": "s47",
+   "kind": "explainer",
+   "query": "empty trading floor monitors glowing",
+   "shot": "A wide, high-angle view down a long trading floor in Amsterdam at night, 2026: rows of dark desks with monitors glowing red and amber, keyboards untouched, empty ergonomic chairs pushed in. A single wall of blank screens at the far end shows a bidder list thinning out as no new entries appear. Floor",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty trading floor monitors glowing that allows commercial use. If there is none, find a still of empty trading floor monitors glowing by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty trading floor monitors glowing. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s47.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s47.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s48",
+   "beat": "s48",
+   "kind": "explainer",
+   "query": "financial auction room empty chairs",
+   "shot": "A financial auction room in Amsterdam, November 2026, in the evening: a polished boardroom-style auction floor with a long table, a small podium, and a wall of large display panels showing a stalled loan-auction status with red-amber counters \u2014 no readable text. A handful of empty leather chairs, sc",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of financial auction room empty chairs that allows commercial use. If there is none, find a still of financial auction room empty chairs by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of financial auction room empty chairs. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s48.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s48.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s49",
+   "beat": "s49",
+   "kind": "explainer",
+   "query": "banker holding loan document desk",
+   "shot": "A lone investment banker in a dark suit stands on a glass-walled office floor at dusk, holding a printed loan document with a discounted price circled in pen, shoulders slumped in quiet resignation. Behind him, floor-to-ceiling windows reflect the pale glow of a nearly empty trading floor, computer ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of banker holding loan document desk that allows commercial use. If there is none, find a still of banker holding loan document desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of banker holding loan document desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s49.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s49.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s50",
+   "beat": "s50",
+   "kind": "explainer",
+   "query": "banker reviewing risk documents dealing room",
+   "shot": "A large bank's dealing room in London, Canary Wharf, mid-afternoon in flat grey daylight: rows of desks with multiple screens, a broad-shouldered man in his forties in a dark suit and tie leans over a colleague's monitor, one hand resting on the desk, his expression intent. Paper risk sheets and fol",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of banker reviewing risk documents dealing room that allows commercial use. If there is none, find a still of banker reviewing risk documents dealing room by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of banker reviewing risk documents dealing room. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s50.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s50.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s51",
+   "beat": "s51",
+   "kind": "explainer",
+   "query": "businesswoman carrying documents across office plaza",
+   "shot": "The same grey late-afternoon light over Canary Wharf, London, outside a glass bank tower: an open briefcase and stacked document folders on a stone ledge in the foreground, a woman in her early forties in a navy business suit carrying a folder walks across the plaza away from the entrance, seen from",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of businesswoman carrying documents across office plaza that allows commercial use. If there is none, find a still of businesswoman carrying documents across office plaza by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of businesswoman carrying documents across office plaza. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s51.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s51.jpg"
+  }
+ ]
+}

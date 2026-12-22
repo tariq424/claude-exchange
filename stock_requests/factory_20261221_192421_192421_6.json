@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_6",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s33",
+   "beat": "s33",
+   "kind": "explainer",
+   "query": "investors circular money loop diagram",
+   "shot": "Overhead close-up of a circular flowchart drawn on a large whiteboard in a dim, modern investment office at night, the diagram's arrows looping from investors through lenders and back to the start; a man in his forties in a rolled-sleeve white shirt points a marker at the looping arrow while a woman",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of investors circular money loop diagram that allows commercial use. If there is none, find a still of investors circular money loop diagram by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of investors circular money loop diagram. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s33.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s33.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s34",
+   "beat": "s34",
+   "kind": "explainer",
+   "query": "stacked financial documents calculator desk",
+   "shot": "Close-up at desk level in a dim bank back office at night: a metal calculator, coiled telephone cord, and stacked financial documents with no legible writing sit on the desk, alongside a small clear glass sphere reflecting twisted, duplicated paperwork to convey circularity, and two hands in thin la",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of stacked financial documents calculator desk that allows commercial use. If there is none, find a still of stacked financial documents calculator desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of stacked financial documents calculator desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s34.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s34.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s35",
+   "beat": "s35",
+   "kind": "explainer",
+   "query": "euro sign sculpture glass tower plaza",
+   "shot": "Low-angle exterior of a modern glass-and-steel tower on an overcast day, with the large blue euro sign sculpture standing on the plaza in front, its metallic surfaces catching the flat gray sky. The camera looks upward along the reflective facade; a few pedestrians in summer clothing walk through th",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of euro sign sculpture glass tower plaza that allows commercial use. If there is none, find a still of euro sign sculpture glass tower plaza by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of euro sign sculpture glass tower plaza. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s35.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s35.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s36",
+   "beat": "s36",
+   "kind": "explainer",
+   "query": "glass skyscraper facade reflections dusk",
+   "shot": "A large glass office tower facade at dusk, its dark reflective surface showing faint mirrored reflections of winding escalator-like lines and financial chart shapes receding into the building's depth, subtly distorted as if stretched out of proportion. Rows of dim windows glow faintly along the stru",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of glass skyscraper facade reflections dusk that allows commercial use. If there is none, find a still of glass skyscraper facade reflections dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of glass skyscraper facade reflections dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s36.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s36.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s37",
+   "beat": "s37",
+   "kind": "explainer",
+   "query": "empty trading desk monitors glowing",
+   "shot": "High angle over an empty dark trading floor at night, six curved monitors glowing pale blue along one long desk, displaying abstract unlabeled market curves and rising bands of light. Rows of vacant black mesh chairs sit beneath, and a wide glass wall behind catches faint reflections of the screens.",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty trading desk monitors glowing that allows commercial use. If there is none, find a still of empty trading desk monitors glowing by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty trading desk monitors glowing. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s37.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s37.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s38",
+   "beat": "s38",
+   "kind": "explainer",
+   "query": "unfinished data center under construction dusk",
+   "shot": "Wide high-angle view at dusk of a half-finished data center shell, bare concrete and steel framing with open bays and no glass in the windows. In the gravel yard, stacks of unstarted building materials and unused steel beams sit under tarps, construction floodlights on tall poles glowing warm agains",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of unfinished data center under construction dusk that allows commercial use. If there is none, find a still of unfinished data center under construction dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of unfinished data center under construction dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s38.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s38.jpg"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_1",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s02",
+   "beat": "s02",
+   "kind": "explainer",
+   "query": "Scott Bessent 2026",
+   "shot": "Scott Bessent, a white man in his early sixties with short gray hair and a solid build, in a dark navy suit, white shirt and dark tie, speaks seriously behind a wooden podium on a stage in Washington, D.C. in September 2026. Press cameras with bright lights and a dim seated audience surround him; fl",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still"
+   ],
+   "ask": "Find a free video of Scott Bessent - Scott Bessent 2026 - that allows commercial use (public domain, CC0 or CC BY; government / press-pool / archive footage is ideal) or else a found photo of Scott Bessent under such a licence. It must show Scott Bessent themself, never a lookalike or an actor, and never a made image. Say its kind (video / still), source_url and licence. It will be used with credit.",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s02.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s02.jpg",
+   "person": "Scott Bessent",
+   "must_show": "Scott Bessent",
+   "unmodified": true
+  },
+  {
+   "request_id": "factory_20261221_192421_s01",
+   "beat": "s01",
+   "kind": "explainer",
+   "query": "empty data center server racks",
+   "shot": "A long, dimly lit server-hall corridor in a modern data center, rows of tall black server racks receding into the distance, green and amber indicator lights blinking. Several cabinets stand open and half-populated, cables coiled on the floor, dust sheets over empty frames waiting for hardware. A sin",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty data center server racks that allows commercial use. If there is none, find a still of empty data center server racks by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty data center server racks. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s01.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s01.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s03",
+   "beat": "s03",
+   "kind": "explainer",
+   "query": "think-tank conference room empty",
+   "shot": "A dim Washington, D.C. think-tank conference room at night, curtains drawn, no people present. On the far wall a large screen displays a map of China dotted with red data-center markers. A long polished conference table holds papers, water glasses and a few closed laptops in cool blue light, while a",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of think-tank conference room empty that allows commercial use. If there is none, find a still of think-tank conference room empty by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of think-tank conference room empty. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s03.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s04",
+   "beat": "s04",
+   "kind": "explainer",
+   "query": "military briefing room empty screens",
+   "shot": "A military command briefing room in Washington, D.C., 2026, after dark. A wide wall display shows a map of China with red data-center markers and thin overlaid targeting rings, plus schematic outlines of an extreme maneuver; a second screen beside it holds a blurred abstract globe. No people. Cold b",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of military briefing room empty screens that allows commercial use. If there is none, find a still of military briefing room empty screens by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of military briefing room empty screens. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s04.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s05",
+   "beat": "s05",
+   "kind": "explainer",
+   "query": "U S Capitol dome dusk clouds",
+   "shot": "Dusk over Washington, D.C.: the U.S. Capitol dome rises in the middle distance, its white stone turned amber-gray by the last low light, long shadows stretching across the lawn and the streets below, heavy dark clouds banking behind the building and pressing down on the skyline, tense and brooding a",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of U S Capitol dome dusk clouds that allows commercial use. If there is none, find a still of U S Capitol dome dusk clouds by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of U S Capitol dome dusk clouds. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s05.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s06",
+   "beat": "s06",
+   "kind": "explainer",
+   "query": "idle data center server racks",
+   "shot": "A wide interior view down a long modern data center aisle, rows of tall black GPU server racks stretching into the distance, most status lights dim or dark with only a few small blue LEDs glowing, sparse activity. In the mid-ground a lone technician in a dark zip-up jacket and jeans walks away from ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of idle data center server racks that allows commercial use. If there is none, find a still of idle data center server racks by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of idle data center server racks. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s06.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s06.jpg"
+  }
+ ]
+}

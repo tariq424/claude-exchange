@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_5",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s26",
+   "beat": "s26",
+   "kind": "explainer",
+   "query": "person writing document laptop home",
+   "shot": "Over-the-shoulder view of a person's hands at the same compact aluminum laptop on the wooden desk in the same cozy home room, soft window daylight, warm tones, blurred background, . The user is mid-work on a simple writing and code-editing interface: a plain document page with a blinking cursor, a s",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of person writing document laptop home that allows commercial use. If there is none, find a still of person writing document laptop home by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of person writing document laptop home. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s26.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s26.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s27",
+   "beat": "s27",
+   "kind": "explainer",
+   "query": "compact desktop computer power light",
+   "shot": "A compact desktop computer with a small silver aluminum case sits on a light wooden desk beside a white wall outlet, a thin power cable looping down to it. Its single small LED glows green, and the case is compact and neatly built, the kind of efficient small form factor machine used in a modern hom",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of compact desktop computer power light that allows commercial use. If there is none, find a still of compact desktop computer power light by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of compact desktop computer power light. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s27.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s27.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s28",
+   "beat": "s28",
+   "kind": "explainer",
+   "query": "data center construction site aerial",
+   "shot": "Wide aerial view of a vast data center complex under construction in an open green field, several large windowless concrete shells in various stages of completion, tower cranes rising above the rooftops, stacks of steel and construction materials scattered around cleared earth. Harsh midday sun from",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center construction site aerial that allows commercial use. If there is none, find a still of data center construction site aerial by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center construction site aerial. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s28.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s28.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s29",
+   "beat": "s29",
+   "kind": "explainer",
+   "query": "laptop progress bar loading screen",
+   "shot": "A woman in her early thirties, dark hair tied back, wearing a soft grey knit sweater, sits at a wooden desk beside a laptop in a quiet home office in the late afternoon. On the laptop screen a glowing progress bar fills slowly while a document scrolls past; her hands hover over the keyboard, then re",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of laptop progress bar loading screen that allows commercial use. If there is none, find a still of laptop progress bar loading screen by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of laptop progress bar loading screen. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s29.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s29.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s30",
+   "beat": "s30",
+   "kind": "explainer",
+   "query": "spreadsheet open laptop desk",
+   "shot": "A woman in her early thirties, dark hair tied back, in the same soft grey knit sweater, leans back in a wooden desk chair with one hand resting on the desk as a spreadsheet with rows and columns sits open on the laptop screen; she waits, sipping from a ceramic mug, unhurried and unbothered. Same qui",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of spreadsheet open laptop desk that allows commercial use. If there is none, find a still of spreadsheet open laptop desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of spreadsheet open laptop desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s30.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s30.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s32",
+   "beat": "s32",
+   "kind": "explainer",
+   "query": "data center under construction crane",
+   "shot": "A newly erected data center building still under construction at dusk, its steel frame and concrete walls rising beside a yellow construction crane, not a bird. A long row of rental boundary markers and a blank lease sign stand along the fence line, no readable letters. Warm floodlights contrast wit",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center under construction crane that allows commercial use. If there is none, find a still of data center under construction crane by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center under construction crane. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s32.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s32.jpg"
+  }
+ ]
+}

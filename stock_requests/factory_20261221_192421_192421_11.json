@@ -1,0 +1,31 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_11",
+ "created_at": "2026-12-21T19:24:22",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s66",
+   "beat": "s66",
+   "kind": "explainer",
+   "query": "data center campus sunrise empty",
+   "shot": "A wide, dawn view across a silent data center campus: long low white-and-gray server buildings stand in an empty grass field, transmission towers and power lines receding into pale pink haze, no people anywhere. In the near foreground, a single sealed paper envelope lies on a weathered metal mailbox",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center campus sunrise empty that allows commercial use. If there is none, find a still of data center campus sunrise empty by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center campus sunrise empty. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s66.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s66.jpg"
+  }
+ ]
+}

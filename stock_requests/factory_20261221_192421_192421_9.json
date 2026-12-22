@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_9",
+ "created_at": "2026-12-21T19:24:22",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s52",
+   "beat": "s52",
+   "kind": "explainer",
+   "query": "credit default swap price screen rising",
+   "shot": "A close view of a broker's trading desk screen in a modern New York or London dealing room, mid-2020s, the monitor glowing with a sharply rising line graph climbing steeply toward the upper right, a credit-risk analyst's dimly lit workstation around it, keyboard and coffee cup blurred, cool blue scr",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of credit default swap price screen rising that allows commercial use. If there is none, find a still of credit default swap price screen rising by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of credit default swap price screen rising. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s52.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s52.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s53",
+   "beat": "s53",
+   "kind": "explainer",
+   "query": "oracle headquarters austin office building",
+   "shot": "Oracle headquarters in Austin, Texas, in the mid-2020s: long, low glass-and-concrete office buildings reflecting in a still rectangular reflecting pool, overcast flat daylight, an empty paved walkway with a few bare young trees, no people, no signage or logos, the camera low and wide across the wate",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of oracle headquarters austin office building that allows commercial use. If there is none, find a still of oracle headquarters austin office building by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of oracle headquarters austin office building. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s53.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s53.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s55",
+   "beat": "s55",
+   "kind": "explainer",
+   "query": "new server pallets data center delivery",
+   "shot": "Same dark data center hall, now seen at a slight angle from the end of an aisle: a small stack of sealed cardboard boxes and wrapped pallets of new servers sits at the threshold of a bay, cash-style bundles of shrink-wrapped pallets pushed in behind them, while on the near black rack beside it a sin",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of new server pallets data center delivery that allows commercial use. If there is none, find a still of new server pallets data center delivery by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of new server pallets data center delivery. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s55.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s55.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s56",
+   "beat": "s56",
+   "kind": "explainer",
+   "query": "empty bank desk loan documents",
+   "shot": "Interior of a bank's corporate lending office at dusk: a glossy dark wood desk under one low green-shaded lamp, scattered red-sealed syndicated loan documents, an empty in-tray, a dormant desk phone, and a blank monitor turned away. At the window, a banker's silhouette, a man in his forties in a whi",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty bank desk loan documents that allows commercial use. If there is none, find a still of empty bank desk loan documents by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty bank desk loan documents. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s56.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s56.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s57",
+   "beat": "s57",
+   "kind": "explainer",
+   "query": "data center building exterior dusk",
+   "shot": "A vast, newly built data center building seen from outside at dusk, concrete fa\u00e7ade still raw and unfinished, a construction crane in silhouette beside it, the grounds quiet and empty, no workers present, long shadows across gravel and asphalt, cold blue-grey light, wide-angle exterior shot from a l",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center building exterior dusk that allows commercial use. If there is none, find a still of data center building exterior dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center building exterior dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s57.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s57.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s58",
+   "beat": "s58",
+   "kind": "explainer",
+   "query": "empty data center server racks corridor",
+   "shot": "Interior of an empty data center corridor, long rows of server racks seen in perspective, sealed metal doors along concrete walls, harsh fluorescent overhead light, faint mist of cold air drifting low, no people, dust and stillness, shot down the corridor with a wide-angle lens at eye level, mood of",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty data center server racks corridor that allows commercial use. If there is none, find a still of empty data center server racks corridor by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty data center server racks corridor. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s58.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s58.jpg"
+  }
+ ]
+}

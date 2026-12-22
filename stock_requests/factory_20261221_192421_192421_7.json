@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_7",
+ "created_at": "2026-12-21T19:24:22",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s39",
+   "beat": "s39",
+   "kind": "explainer",
+   "query": "signed contracts boardroom table",
+   "shot": "Interior of a dim corporate boardroom at dusk in a contemporary office tower, glass wall behind showing city lights beginning to glow. A polished conference table holds stacks of signed lease documents and folders, a few pin-shaded pens, and two coffee cups; chairs neatly pushed in. Warm low lamp li",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of signed contracts boardroom table that allows commercial use. If there is none, find a still of signed contracts boardroom table by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of signed contracts boardroom table. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s39.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s39.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s40",
+   "beat": "s40",
+   "kind": "explainer",
+   "query": "accountant weighing stacks documents",
+   "shot": "A corporate accounting office at night, lit by a single green-shaded desk lamp and the glow of a forgotten monitor. On a wide oak desk, a small balance scale sits tipped low under two thin stacks of paper, while a second, much heavier brass scale beside it bends sharply downward beneath thick, bulgi",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of accountant weighing stacks documents that allows commercial use. If there is none, find a still of accountant weighing stacks documents by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of accountant weighing stacks documents. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s40.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s40.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s41",
+   "beat": "s41",
+   "kind": "explainer",
+   "query": "Bank International Settlements tower Basel",
+   "shot": "The Bank for International Settlements in Basel, Switzerland: a rounded stone tower with narrow vertical windows rises on a quiet street in early morning light, low angle looking up past the curved masonry facade, soft pale sky behind it, dew on the cobbles below. In front of the building, the visib",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of Bank International Settlements tower Basel that allows commercial use. If there is none, find a still of Bank International Settlements tower Basel by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of Bank International Settlements tower Basel. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s41.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s41.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s43",
+   "beat": "s43",
+   "kind": "explainer",
+   "query": "shell game dealer walnut shells table",
+   "shot": "Inside the warm dark of an old upstairs betting room at night, a dealer in his thirties with short dark hair and a plain grey waistcoat, sleeves rolled to the elbow, spins a set of three worn walnut shells across a green felt table under a low brass lamp; small wooden chips and folded paper notes si",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of shell game dealer walnut shells table that allows commercial use. If there is none, find a still of shell game dealer walnut shells table by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of shell game dealer walnut shells table. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s43.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s43.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s44",
+   "beat": "s44",
+   "kind": "explainer",
+   "query": "empty concert stage microphone spotlight",
+   "shot": "The same dark concert stage at night: an upright piano stands at the left in shadow with its lid closed and stool empty, a tall microphone stand alone at center caught by a single overhead spotlight that pools on the bare wooden floor, heavy velvet curtains to the rear and thin haze drifting in the ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty concert stage microphone spotlight that allows commercial use. If there is none, find a still of empty concert stage microphone spotlight by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty concert stage microphone spotlight. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s44.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s44.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s45",
+   "beat": "s45",
+   "kind": "explainer",
+   "query": "construction cranes data center building site",
+   "shot": "Low-angle exterior of the St. Louis Federal Reserve Bank, a weathered neoclassical stone building with tall columns and an iron fence, downtown St. Louis, late-afternoon sun raking across the facade. As the narration cites the Fed's finding, a dense cluster of construction cranes and unfinished conc",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of construction cranes data center building site that allows commercial use. If there is none, find a still of construction cranes data center building site by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of construction cranes data center building site. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s45.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s45.jpg"
+  }
+ ]
+}

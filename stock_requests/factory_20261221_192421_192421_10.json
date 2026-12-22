@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_10",
+ "created_at": "2026-12-21T19:24:22",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s59",
+   "beat": "s59",
+   "kind": "explainer",
+   "query": "abandoned data center construction site",
+   "shot": "Wide, low-angle view across a desert data-center construction site at sunset, the half-finished concrete shell of a huge server hall rising with exposed steel beams, open doorways and torn scaffolding sheeting flapping in the wind. A tall construction crane stands frozen and idle above the roofline,",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of abandoned data center construction site that allows commercial use. If there is none, find a still of abandoned data center construction site by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of abandoned data center construction site. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s59.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s59.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s60",
+   "beat": "s60",
+   "kind": "explainer",
+   "query": "data center construction site dusk",
+   "shot": "The same desert data-center site at deeper dusk, now seen along a row of halffinished server shells, each surrounded by cranes, concrete footings and stacks of steel, dust skimming the ground as the light goes purple and gold. Foreground: a tangle of unfinished power lines and pipes snaking toward t",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center construction site dusk that allows commercial use. If there is none, find a still of data center construction site dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center construction site dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s60.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s60.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s62",
+   "beat": "s62",
+   "kind": "explainer",
+   "query": "empty bank office corridor night",
+   "shot": "Modern bank office corridor at night, rows of empty desks in the foreground, one red indicator light blinking on a standing console at the far end. Through the floor-to-ceiling glass on the right, a city skyline glows with scattered lights. The corridor is dim, lit only by cool blue-gray ambient lig",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty bank office corridor night that allows commercial use. If there is none, find a still of empty bank office corridor night by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty bank office corridor night. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s62.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s62.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s63",
+   "beat": "s63",
+   "kind": "explainer",
+   "query": "empty suburban street dusk",
+   "shot": "A quiet suburban street at late dusk, modest single-family houses with porch lights glowing, overhead power transmission lines and utility poles receding into the distance. No people are visible anywhere; the street is empty, the windows dark or softly lit. The sky is a deep blue-violet fading to a ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty suburban street dusk that allows commercial use. If there is none, find a still of empty suburban street dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty suburban street dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s63.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s63.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s64",
+   "beat": "s64",
+   "kind": "explainer",
+   "query": "idle data center campus night",
+   "shot": "At night, an empty, finished data center campus under cold blue light \u2014 several large low-rise server buildings with hundreds of lit and unlit windows, rows of parked or idle power equipment, quiet backup generators and empty loading bays. High-voltage transmission towers and cables run along the ho",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of idle data center campus night that allows commercial use. If there is none, find a still of idle data center campus night by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of idle data center campus night. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s64.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s64.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s65",
+   "beat": "s65",
+   "kind": "explainer",
+   "query": "bank loan documents stack table",
+   "shot": "Same night data center campus after the music has stopped: the buildings stand complete and dark in cold blue light, rows of completed but unused server halls, high-voltage lines overhead, a silent empty road. In the foreground, a bank's loan documents and a thick stack of repayment papers lie on a ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of bank loan documents stack table that allows commercial use. If there is none, find a still of bank loan documents stack table by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of bank loan documents stack table. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s65.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s65.jpg"
+  }
+ ]
+}

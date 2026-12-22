@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_2",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s07",
+   "beat": "s07",
+   "kind": "explainer",
+   "query": "executives pointing capacity chart screen",
+   "shot": "A dim glass-walled office meeting room at dusk in the early 2020s, city lights glowing through the windows. Four executives in smart business-casual clothing stand around a large wall screen showing a rising capacity chart; one man in his thirties points at the steep upward curve while a woman in a ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of executives pointing capacity chart screen that allows commercial use. If there is none, find a still of executives pointing capacity chart screen by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of executives pointing capacity chart screen. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s07.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s07.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s08",
+   "beat": "s08",
+   "kind": "explainer",
+   "query": "server racks data center aisle",
+   "shot": "A sprawling data center server hall at night in the mid-2020s, rows of tall black racks stretching into the distance under cool white overhead strip lights. On each rack, small status lights flicker green and amber, and bundled blue and yellow network cables run along the ceiling. A broad aisle betw",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of server racks data center aisle that allows commercial use. If there is none, find a still of server racks data center aisle by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of server racks data center aisle. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s08.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s08.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s09",
+   "beat": "s09",
+   "kind": "explainer",
+   "query": "GPU utilization monitoring dashboard screen",
+   "shot": "A dark monitoring dashboard fills a screen in a dim network operations room at night, . Flat GPU utilization graphs sit low near the bottom of the display, crossed by amber and red warning bands, with faint gridded axes. In the foreground a bank of rack-mounted hardware and a small desk fan sit in s",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of GPU utilization monitoring dashboard screen that allows commercial use. If there is none, find a still of GPU utilization monitoring dashboard screen by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of GPU utilization monitoring dashboard screen. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s09.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s09.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s11",
+   "beat": "s11",
+   "kind": "explainer",
+   "query": "idle server racks blinking lights",
+   "shot": "Wide interior of a dimly lit data center hall at night, rows of tall server cabinets receding into the distance, most racks dark and silent with power cables hanging loose, yet small green and amber status LEDs still blinking on abandoned units. Thin white mist from the cooling system drifts between",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of idle server racks blinking lights that allows commercial use. If there is none, find a still of idle server racks blinking lights by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of idle server racks blinking lights. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s11.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s11.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s12",
+   "beat": "s12",
+   "kind": "explainer",
+   "query": "aerial data center construction site",
+   "shot": "Wide aerial drone view, late afternoon golden light, of a vast data center construction site in Texas: rows of concrete shell buildings under steel framing, tall lattice-boom tower cranes (construction cranes, not birds) standing over them, long high-voltage transmission lines on steel pylons marchi",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of aerial data center construction site that allows commercial use. If there is none, find a still of aerial data center construction site by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of aerial data center construction site. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s12.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s12.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s13",
+   "beat": "s13",
+   "kind": "explainer",
+   "query": "power transmission towers Texas plains",
+   "shot": "A wide aerial view of the Texas plains at dusk, a vast flat scrubland of dry grass and mesquite under a fading orange-pink sky, covered by a dense lattice of steel high-voltage transmission towers marching in parallel lines toward a glowing data-center complex on the far horizon, its cooling fans an",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of power transmission towers Texas plains that allows commercial use. If there is none, find a still of power transmission towers Texas plains by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of power transmission towers Texas plains. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s13.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s13.jpg"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_3",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s14",
+   "beat": "s14",
+   "kind": "explainer",
+   "query": "electrical substation transformers dusk",
+   "shot": "A row of large gray high-voltage electricity transformers and substation steel gantries stand in a fenced yard on the outskirts of Dallas at dusk, power lines strung overhead against a deep blue-orange sky. In the middle distance, the downtown Dallas skyline rises behind the grid hardware. A utility",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of electrical substation transformers dusk that allows commercial use. If there is none, find a still of electrical substation transformers dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of electrical substation transformers dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s14.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s14.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s15",
+   "beat": "s15",
+   "kind": "explainer",
+   "query": "empty supermarket shelves bare aisle",
+   "shot": "An empty supermarket aisle with bare metal shelves, almost stripped clean, a few scattered household goods and a lone pack of paper products sitting at odd angles. Harsh fluorescent strip lighting hums overhead, casting a flat greenish-white light on the scuffed linoleum floor. No people in frame. S",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty supermarket shelves bare aisle that allows commercial use. If there is none, find a still of empty supermarket shelves bare aisle by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty supermarket shelves bare aisle. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s15.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s15.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s16",
+   "beat": "s16",
+   "kind": "explainer",
+   "query": "idle server racks data center",
+   "shot": "A view down a data-center aisle, late evening, seen through a glass partition: tall black GPU server racks stand in uneven rows, many with cool blue idle indicator lights flickering and only a few green active lights, their ventilation fans turning slowly. Overhead, white ceiling panels and cable tr",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of idle server racks data center that allows commercial use. If there is none, find a still of idle server racks data center by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of idle server racks data center. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s16.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s16.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s17",
+   "beat": "s17",
+   "kind": "explainer",
+   "query": "executives leaning data center models table",
+   "shot": "A wide shot inside a modern conference room at dusk: a glowing holographic-style world map projected above a polished dark wood table, surrounded by miniature data-center models \u2014 small white server racks with tiny blinking indicator lights \u2014 arranged like pieces on a war board. Silhouetted executiv",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of executives leaning data center models table that allows commercial use. If there is none, find a still of executives leaning data center models table by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of executives leaning data center models table. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s17.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s17.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s18",
+   "beat": "s18",
+   "kind": "explainer",
+   "query": "power station bank tower dusk",
+   "shot": "Dusk at an industrial riverside site: a hulking concrete-and-steel power station with a tall flue stack stands left of frame, while a glass bank tower rises beside it to the right, both lit by the last sickly amber light bleeding under heavy, low charcoal storm clouds. A construction crane arm, not ",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of power station bank tower dusk that allows commercial use. If there is none, find a still of power station bank tower dusk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of power station bank tower dusk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s18.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s18.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s19",
+   "beat": "s19",
+   "kind": "explainer",
+   "query": "empty data center corridor server racks",
+   "shot": "A dark data center corridor receding into shadow, one bright exit at the far end, reflective wet floor, shot from low eye level with a 24mm wide-angle lens in style. Server racks line both sides, crowded with cables and a few amber and red status lights; the floor mirrors the exit glow in long strea",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of empty data center corridor server racks that allows commercial use. If there is none, find a still of empty data center corridor server racks by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of empty data center corridor server racks. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s19.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s19.jpg"
+  }
+ ]
+}

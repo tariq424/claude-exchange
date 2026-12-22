@@ -1,0 +1,146 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "factory_20261221_192421_192421_4",
+ "created_at": "2026-12-21T19:24:21",
+ "job_id": "factory_20261221_192421",
+ "requests": [
+  {
+   "request_id": "factory_20261221_192421_s20",
+   "beat": "s20",
+   "kind": "explainer",
+   "query": "data center server racks monitors",
+   "shot": "A data center hall at night, rows of server racks with blinking status lights stretching into the distance. In the foreground, banked monitors show a jagged red line of rising debt climbing steadily on the right half of the screen while the capacity bars along the bottom stay flat and short, leaving",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of data center server racks monitors that allows commercial use. If there is none, find a still of data center server racks monitors by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of data center server racks monitors. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s20.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s20.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s21",
+   "beat": "s21",
+   "kind": "explainer",
+   "query": "house cards collapsing desk",
+   "shot": "A financial trading floor at dusk, empty of people, where a stack of paper cards has begun to topple off a desk, one card showing a simple house-of-cards pyramid that has just collapsed. Behind it, a wall of amber-lit monitors glows with tangled debt curves and blurred charts; a glass partition reve",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of house cards collapsing desk that allows commercial use. If there is none, find a still of house cards collapsing desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of house cards collapsing desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s21.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s21.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s22",
+   "beat": "s22",
+   "kind": "explainer",
+   "query": "giant server rack data center",
+   "shot": "Inside a vast, dim data center hall in the present day, one single enormous black server rack stands isolated at the center of a wide aisle of polished concrete, its front doors open to reveal densely packed processor boards, ribbon cable trays and thick power buses, while the racks on either side a",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of giant server rack data center that allows commercial use. If there is none, find a still of giant server rack data center by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of giant server rack data center. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s22.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s22.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s23",
+   "beat": "s23",
+   "kind": "explainer",
+   "query": "server rack lights turning off power",
+   "shot": "A single tall black server rack standing alone in a cool blue data center aisle begins to fail and go dark: the top half still flickers with rapid amber warning lights while the lower half and the neighboring short racks beside it are completely unpowered, their fans motionless and their indicator L",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of server rack lights turning off power that allows commercial use. If there is none, find a still of server rack lights turning off power by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of server rack lights turning off power. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s23.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s23.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s24",
+   "beat": "s24",
+   "kind": "explainer",
+   "query": "researchers testing computers desk",
+   "shot": "A compact silver aluminum desktop computer and a slim laptop sit side by side on a wooden desk in a quiet home office, their screens glowing with plain, textless interface panels as small language model runs are underway. Two researchers, a woman in her early thirties with dark hair tied back in a s",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of researchers testing computers desk that allows commercial use. If there is none, find a still of researchers testing computers desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of researchers testing computers desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s24.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s24.jpg"
+  },
+  {
+   "request_id": "factory_20261221_192421_s25",
+   "beat": "s25",
+   "kind": "explainer",
+   "query": "laptop hands typing cozy desk",
+   "shot": "Over-the-shoulder view of a person's hands typing on a compact aluminum laptop keyboard on a wooden desk in a cozy home room, soft daylight from a nearby window, blurred warm background, . On the laptop screen, a simple visual comparison panel shows two rows of small task icons with green check mark",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "kinds": [
+    "video",
+    "still",
+    "made"
+   ],
+   "ask": "Find a free stock video of laptop hands typing cozy desk that allows commercial use. If there is none, find a still of laptop hands typing cozy desk by any search (Wikimedia Commons or other) under a licence that allows commercial use. If there is none of those either, make an image of laptop hands typing cozy desk. Send ONE: say its kind (video / still / made), its source_url, and its licence (found) or origin \"made\".",
+   "people_allowed": true,
+   "fallback_used": "planned",
+   "target_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s25.mp4",
+   "target_image_path": "F:\\videos\\google-flow-videos\\topic_tmp\\koda\\koda_s25.jpg"
+  }
+ ]
+}
