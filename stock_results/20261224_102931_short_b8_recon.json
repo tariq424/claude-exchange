@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_102931_short_b8_recon",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T11:07:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_102931\\assets\\short_b8_recon.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_twistlock_connector.agr.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Container_twistlock_connector.agr.jpg/960px-Container_twistlock_connector.agr.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "ArnoldReinhold",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  972836,
+    "sha256":  "b17fdf4451e3899712302637c17cc58c44d263c68ae0ee13e731abdee6ccd5ec",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container corner fitting. RECON MIS-TAG: shot/context is container corner fitting and standards, NO fire event; delivered twistlock/corner-fitting stock still animated instead of a fire reconstruction, no AI fire. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_twistlock_connector.agr.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "ArnoldReinhold",
+                        "verdict":  "used",
+                        "why":  "RECON MIS-TAG: shot/context is container corner fitting and standards, NO fire event; delivered twistlock/corner-fitting stock still animated instead of a fire reconstruction, no AI fire"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

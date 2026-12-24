@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_102931_s6_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T11:07:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_102931\\assets\\s6_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg/960px-Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Wilfredo Rodriguez (Wilfredor)",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2225077,
+    "sha256":  "46bbf20e99a4f9d87ac13861422f335bd389031aec9c68a48993da1b14dd62bf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: supermarket produce aisle pan. Fresh produce shelves in supermarket still animated; produce aisle subject, bananas/shoes/furniture not all shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Wilfredo Rodriguez (Wilfredor)",
+                        "verdict":  "used",
+                        "why":  "Fresh produce shelves in supermarket still animated; produce aisle subject, bananas/shoes/furniture not all shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

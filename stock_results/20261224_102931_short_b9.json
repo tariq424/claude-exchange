@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_102931_short_b9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T11:05:39-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_102931\\assets\\short_b9_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Phone_Assembly_Line.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Phone_Assembly_Line.jpg/960px-Phone_Assembly_Line.jpg",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Encik Tekateki",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  959951,
+    "sha256":  "2bf0ac94525cfbe1fe955e54a891b91e24c6091a3c48e1daafa0b2ecce049a00",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: factory assembly workers. Phone assembly line Tamil Nadu still animated, CC0; electronics factory workers subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Phone_Assembly_Line.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Encik Tekateki",
+                        "verdict":  "used",
+                        "why":  "Phone assembly line Tamil Nadu still animated, CC0; electronics factory workers subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}
