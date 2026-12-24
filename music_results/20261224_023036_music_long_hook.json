@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_023036_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T02:45:25-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481987,
+    "sha256":  "bab651ea171b4a7ade7560608fa2ecf32b20b362b3b87aeeecda5bfe37e1e909",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3 Title: Impact Prelude by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Impact Prelude Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, strings and low piano, opening cue under first lines ending on a clean hit (Long hook); video: The Steel Box That Quietly Built Your Entire Life. Koda pick: Impact Prelude (dramatic orchestral prelude built for an opener hit) over Rites and Prelude and Action. Claude decides include/exclude."
+}

@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_023036_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T02:45:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162171,
+    "sha256":  "afaae969fc72e7bea4e9110edfa8a5563459a339fd3aa147f09c4d59a20a2e82",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Beachfront%20Celebration.mp3 Title: Beachfront Celebration by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Beachfront Celebration Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: cheerful sunny acoustic pop instrumental, ukulele claps glockenspiel, loopable, world percussion and flute, quiet background under narrator steady no sudden loud peaks (Long bed); video: The Steel Box That Quietly Built Your Entire Life. Koda pick: Beachfront Celebration (bright sunny Latin/world-percussion feel) over Fluffing a Duck (flute/percussion, bouncy bright) and Carefree (ukulele). Claude decides include/exclude."
+}
