@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_183340_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T18:45:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_183340\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481945,
+    "sha256":  "1ae37a2a91ba8ecd5922a30f6459cb3b63d5c5c6db15548a6589f916b5d3f9a1",
+    "notes":  "Free library track (D1084; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3 Title: Heroic Age by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Heroic Age Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Claude decides include/exclude."
+}
