@@ -1,0 +1,48 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_175246_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T18:04:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_175246\\assets\\s1_0_stock.mp4",
+    "source":  "Pexels",
+    "clip_id":  "3929080",
+    "title":  "Supermarket Empty Shelves",
+    "page_url":  "https://www.pexels.com/video/supermarket-empty-shelves-3929080/",
+    "download_url":  "https://videos.pexels.com/video-files/3929080/3929080-hd_1920_1080_30fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "CityXcape",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2059432,
+    "sha256":  "9c8861533d6466df7bf97c6c734415b746ea3cebe622468cb1c808b715d666c6",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: empty supermarket aisle bare shelves. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/supermarket-empty-shelves-3929080/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "CityXcape",
+                        "verdict":  "used",
+                        "why":  "Real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: empty supermarket aisle bare shelves. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude."
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Maksym Kozlenko",
+                        "verdict":  "rejected",
+                        "why":  "still image; real licence-free video preferred"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}
