@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_102931_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T11:50:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_102931\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482037,
+    "sha256":  "0046d8c025da56fb2c5407c062e7cd75db8381fff3fabc1882dd00779119fbf3",
+    "notes":  "Free library track (retry D1066 after D1059/D1060-music timeouts; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Big%20Mojo.mp3 Title: Big Mojo by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Big Mojo Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Claude decides include/exclude."
+}
