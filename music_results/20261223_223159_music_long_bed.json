@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261223_223159_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-23T22:45:36-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223159\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2283925,
+    "sha256":  "76282473cd26eaf2ee35c59814d1f55adaf0fef7cbed9c83ba2071b72ccc31a8",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3 Title: Eternal Hope by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Eternal Hope Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: inspiring, hopeful cinematic underscore, piano and soft strings, slowly rising, loopable, with choir pads and deep drums, quiet background under narrator, steady no sudden loud peaks (Long bed); video: The Box That Ate the World. Claude decides include/exclude."
+}
