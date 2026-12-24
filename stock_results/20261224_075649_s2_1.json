@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_075649_s2_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T09:14:29-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_075649\\assets\\s2_1_stock.mp4",
+    "source":  "Wikimedia Commons / NOAA",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Line3176_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Line3176_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Line3176_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Captain Albert E. Theberge, NOAA Corps (ret.)",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2081832,
+    "sha256":  "153ea049cc3b8479970e83b19e16b811666ee3842805778e277091e045f4559e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: newark container port aerial. Thousands of containers Port Elizabeth NJ terminal still animated; actual Newark/Elizabeth area. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Line3176_-_Flickr_-_NOAA_Photo_Library.jpg",
+                        "source":  "Wikimedia Commons / NOAA",
+                        "licence":  "Public domain",
+                        "attribution":  "Captain Albert E. Theberge, NOAA Corps (ret.)",
+                        "verdict":  "used",
+                        "why":  "Thousands of containers Port Elizabeth NJ terminal still animated; actual Newark/Elizabeth area"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

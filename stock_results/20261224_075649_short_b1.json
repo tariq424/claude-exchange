@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_075649_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T09:09:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_075649\\assets\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Man_Welding_a_Metal_Gate.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Man_Welding_a_Metal_Gate.jpg/960px-Man_Welding_a_Metal_Gate.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Johnnybam",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  2441006,
+    "sha256":  "9f45f072068e7c2699cfea2bcb7ddda8b01625d650e61daf781e991ee6668890",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: steel welding close-up. Man welding metal gate, portrait still animated; welded steel subject, not a shipyard. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Man_Welding_a_Metal_Gate.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Johnnybam",
+                        "verdict":  "used",
+                        "why":  "Man welding metal gate, portrait still animated; welded steel subject, not a shipyard"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

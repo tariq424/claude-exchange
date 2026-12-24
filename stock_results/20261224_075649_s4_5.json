@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_075649_s4_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T09:14:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_075649\\assets\\s4_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Sneakers,_Rotterdam_(2018)_02.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sneakers%2C_Rotterdam_%282018%29_02.jpg/960px-Sneakers%2C_Rotterdam_%282018%29_02.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Donald Trung Quoc Don",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1104132,
+    "sha256":  "a7e65c0630ed686d8def7b6ed1e02be32bcae967a781cb745bd088d920ec5aa0",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: running shoes store shelf. Sneakers on display Rotterdam 2018 still animated; retail shoes subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Sneakers,_Rotterdam_(2018)_02.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Donald Trung Quoc Don",
+                        "verdict":  "used",
+                        "why":  "Sneakers on display Rotterdam 2018 still animated; retail shoes subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}
