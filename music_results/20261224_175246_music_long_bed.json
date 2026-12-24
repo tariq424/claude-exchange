@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_175246_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T18:04:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_175246\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162213,
+    "sha256":  "b835a9ca1535af305f7141995cdcf376af0cf5267c85943d477ac029a56474e6",
+    "notes":  "Free library track (D1081; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3 Title: Immersed by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Immersed Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
