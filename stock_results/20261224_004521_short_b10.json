@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_004521_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T01:20:36-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_004521\\assets\\short_b10_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Barisan_pemasangan_pembuatan_iPhone_oleh_Tata_Electronics_di_India.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Barisan_pemasangan_pembuatan_iPhone_oleh_Tata_Electronics_di_India.jpg/960px-Barisan_pemasangan_pembuatan_iPhone_oleh_Tata_Electronics_di_India.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Encik Tekateki",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1109653,
+    "sha256":  "427db1c7959a4e5f41fc20706744ff68f2566b7c11eeb6c61d37fe1355806ac6",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: factory assembly line. Tata Electronics iPhone assembly line India still animated, close detail crop. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Barisan_pemasangan_pembuatan_iPhone_oleh_Tata_Electronics_di_India.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Encik Tekateki",
+                        "verdict":  "used",
+                        "why":  "Tata Electronics iPhone assembly line India still animated, close detail crop"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

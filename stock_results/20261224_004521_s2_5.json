@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_004521_s2_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T01:21:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_004521\\assets\\s2_5_stock.mp4",
+    "source":  "Wikimedia Commons / NASA",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_(GRC-1942-C-01188).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_%28GRC-1942-C-01188%29.jpg/960px-Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_%28GRC-1942-C-01188%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "NASA Glenn Research Center",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1240067,
+    "sha256":  "5cfdcf2b439132e45824fb2e71a80431a047a2c6cf84a46d504008a9566ea1e5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: engineers drawing blueprints. Engineers/draftsmen at drawing tables 1942 animated still; drawings are aircraft-lab not container cross-sections, nobody presented as a named person. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_(GRC-1942-C-01188).jpg",
+                        "source":  "Wikimedia Commons / NASA",
+                        "licence":  "Public domain",
+                        "attribution":  "NASA Glenn Research Center",
+                        "verdict":  "used",
+                        "why":  "Engineers/draftsmen at drawing tables 1942 animated still; drawings are aircraft-lab not container cross-sections, nobody presented as a named person"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}
