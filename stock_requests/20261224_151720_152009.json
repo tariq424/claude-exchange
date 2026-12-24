@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261224_151720_152009",
+ "created_at": "2026-12-24T15:20:09",
+ "job_id": "20261224_151720",
+ "requests": [
+  {
+   "request_id": "20261224_151720_s0_0",
+   "beat": "s0_0",
+   "kind": "explainer",
+   "query": "A vast dimly lit data center corridor with rows",
+   "shot": "A vast, dimly lit data center corridor with rows of server racks stretching into darkness, a few blinking status lights, cool blue ambient lighting, wide shot",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A vast dimly lit data center corridor with rows that allows commercial use.",
+   "people_allowed": true,
+   "context": "of scarcity drives overprovisioning, not real demand. Honestly, that gap between perceived shortage and actual",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_0_stock.mp4",
+   "batch": "20261224_151720_152009",
+   "sent_at": 1798143609.3447328
+  },
+  {
+   "request_id": "20261224_151720_s0_2",
+   "beat": "s0_2",
+   "kind": "explainer",
+   "query": "A slow dolly shot moving down a supermarket aisle",
+   "shot": "A slow dolly shot moving down a supermarket aisle of empty shelves with a few stray toilet paper rolls, harsh fluorescent lighting",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A slow dolly shot moving down a supermarket aisle that allows commercial use.",
+   "people_allowed": true,
+   "context": "idle silicon is the whole story\u2014we're optimizing for anxiety, not compute. Cast AI estimates that.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_2_stock.mp4",
+   "batch": "20261224_151720_152009",
+   "sent_at": 1798143609.3447328
+  }
+ ]
+}
