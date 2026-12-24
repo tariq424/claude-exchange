@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_075649_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T09:24:02-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_075649\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162223,
+    "sha256":  "a6cb241288942ebbe6a7ea5bee409e853df8fccb62edaf60ef77daf9baf817a3",
+    "notes":  "Free library track (retry D1062 after D1059/D1060-music timeouts; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3 Title: Dreams Become Real by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Dreams Become Real Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
