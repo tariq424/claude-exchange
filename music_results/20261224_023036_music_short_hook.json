@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_023036_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T02:53:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481952,
+    "sha256":  "acc6781990a3cd5ee465b08e67b37966d99b698d1de759c50ae1252b15fdddbd",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3 Title: Prelude and Action by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Prelude and Action Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with strings and low piano, opening cue ending on a clean hit (Short hook); video: One Steel Box Changed The Whole World. Koda pick: Prelude and Action (dramatic orchestral prelude built as an intro cue, distinct from long Impact Prelude) over Clash Defiant and Volatile Reaction. Claude decides include/exclude."
+}

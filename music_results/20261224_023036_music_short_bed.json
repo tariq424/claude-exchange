@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_023036_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T02:53:20-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162233,
+    "sha256":  "f3c87928bda6367746c7d17837b2e7a23506bd26d27143d7d764ee3e90be8db0",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Getting%20it%20Done.mp3 Title: Getting it Done by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Getting it Done Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: light bouncy dance groove, soft four-on-the-floor beat, warm synths, unobtrusive, loopable, with world percussion and flute, quiet background under narrator, steady no sudden loud peaks (Short bed); video: One Steel Box Changed The Whole World. Koda pick: Getting it Done (clean bloopy synths in a light dance context, bright/grooving/relaxed) over Digital Lemonade (analog synths, jaunty beat, bouncy/bright/relaxed) and Overcast. Claude decides include/exclude."
+}
