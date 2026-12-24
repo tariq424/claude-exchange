@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_004521_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T01:10:29-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_004521\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "67d2055da0df54f2b49b9be02fdc02ee579d51650eae7f0c96d423498f00365b",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3 Title: Five Armies by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Five Armies Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s with fade (trimmed=True). Requested mood: dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with choir pads and deep drums, opening cue ending on a clean hit (Short hook); video: The Steel Box That Quietly Rebuilt The World. Koda pick: Five Armies (big building piece, soaring brass, percussion; action/epic/intense) over Clash Defiant and Volatile Reaction. Claude decides include/exclude."
+}

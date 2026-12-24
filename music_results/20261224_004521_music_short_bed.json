@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_004521_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T01:10:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_004521\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162156,
+    "sha256":  "df4738cec5c008a952fe1723e7fb1da62a1e806731c4f6d39d45d8bfd03cd62f",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3 Title: Life of Riley by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Life of Riley Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: upbeat modern news-style background, light percussion and plucked synths, energetic but quiet, loopable, with synth pads and pulsing bass, quiet background under narrator, steady no sudden loud peaks (Short bed); video: The Steel Box That Quietly Rebuilt The World. Koda pick: Life of Riley (bright/relaxed/uplifting, glockenspiel/ukulele/guitar/percussion, plucked feel). Claude decides include/exclude."
+}
