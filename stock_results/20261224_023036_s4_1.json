@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_023036_s4_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T03:06:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\s4_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Phone_Assembly_Line.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Phone_Assembly_Line.jpg/960px-Phone_Assembly_Line.jpg",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Encik Tekateki",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1256337,
+    "sha256":  "d1626e94eb35966af62af4119c61f875cc962d0be18c36b150b727929ec85bd9",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: smartphone car parts factory. iPhone pre-production assembly line Tamil Nadu still animated; smartphone parts subject, car panel not shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Phone_Assembly_Line.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Encik Tekateki",
+                        "verdict":  "used",
+                        "why":  "iPhone pre-production assembly line Tamil Nadu still animated; smartphone parts subject, car panel not shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_023036_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T03:02:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://en.wikipedia.org/wiki/SS_Ideal_X",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/9/95/Ideal_X.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Karsten Kunibert / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1152093,
+    "sha256":  "e82389e0be6b65eb1e6748634a8b2335e4f916db7a42c4d673be644b8682eabb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: converted tanker Ideal X 1956. Actual Ideal X still animated; the 58-trailer converted tanker, departing shot not proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://en.wikipedia.org/wiki/SS_Ideal_X",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Karsten Kunibert / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Actual Ideal X still animated; the 58-trailer converted tanker, departing shot not proven"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

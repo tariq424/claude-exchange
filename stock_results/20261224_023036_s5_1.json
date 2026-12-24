@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_023036_s5_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T03:06:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\s5_1_stock.mp4",
+    "source":  "Wikimedia Commons / NASA",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg/960px-Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "NASA Earth Observatory / Lauren Dauphin and Joshua Stevens, Landsat USGS",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  796950,
+    "sha256":  "b35ff1a7ddafeff82012b52903dd723375e8652101f4b8a5a06caf5d7ae1d43d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: ship blocked canal Ever Given. Actual 2021 Suez Canal obstruction (Ever Given) Landsat 8 satellite still animated; satellite view not water level. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg",
+                        "source":  "Wikimedia Commons / NASA",
+                        "licence":  "Public domain",
+                        "attribution":  "NASA Earth Observatory / Lauren Dauphin and Joshua Stevens, Landsat USGS",
+                        "verdict":  "used",
+                        "why":  "Actual 2021 Suez Canal obstruction (Ever Given) Landsat 8 satellite still animated; satellite view not water level"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_023036_short_b11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T03:02:30-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_023036\\assets\\short_b11_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_Marina_bow.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/MSC_Marina_bow.jpg/960px-MSC_Marina_bow.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Garitzko",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1008933,
+    "sha256":  "a3b3e27ca7b66108617997ffa0a22480309c139b58ab6c6ef50bfd03653193ae",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship bow water. MSC Marina bow at Bremerhaven container terminal still animated; at terminal not open water/pilot boat. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_Marina_bow.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Garitzko",
+                        "verdict":  "used",
+                        "why":  "MSC Marina bow at Bremerhaven container terminal still animated; at terminal not open water/pilot boat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}
