@@ -1,24 +1,24 @@
 {
     "schema":  "stock-result/1",
     "request_id":  "20261224_151720_s0_0",
-    "status":  "error",
-    "delivered_at":  "2026-12-24T15:46:27-05:00",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T15:48:44-05:00",
     "target_path":  "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_0_stock.mp4",
     "source":  "Pexels",
     "clip_id":  "5028622",
     "title":  "Database Storage of a Server",
     "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
-    "download_url":  "",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
     "license":  "Pexels License",
     "licence":  "Pexels License",
     "attribution":  "ALL IZ Well",
-    "width":  0,
-    "height":  0,
-    "duration_sec":  0,
-    "bytes":  0,
-    "sha256":  "",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  939686,
+    "sha256":  "b5ad560bb4712182dc6c48ae441dbc6cd2e1d0eb7fe46c8c2c52cab5bdd43f9d",
     "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
-    "notes":  "Replaces animated still; real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: data center corridor server racks. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude. ERROR: no videos.pexels.com mp4 URL in page Animated still left in place.",
+    "notes":  "Replaces animated still; real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: data center corridor server racks. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude.",
     "options":  [
                     {
                         "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
@@ -26,7 +26,7 @@
                         "licence":  "Pexels License",
                         "attribution":  "ALL IZ Well",
                         "verdict":  "used",
-                        "why":  "Replaces animated still; real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: data center corridor server racks. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude. ERROR: no videos.pexels.com mp4 URL in page Animated still left in place."
+                        "why":  "Replaces animated still; real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: data center corridor server racks. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude."
                     }
                 ]
 }

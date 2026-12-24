@@ -1,24 +1,24 @@
 {
     "schema":  "stock-result/1",
     "request_id":  "20261224_151720_s0_2",
-    "status":  "error",
-    "delivered_at":  "2026-12-24T15:46:27-05:00",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T15:48:48-05:00",
     "target_path":  "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_2_stock.mp4",
     "source":  "Pexels",
     "clip_id":  "3929080",
     "title":  "Supermarket Empty Shelves",
     "page_url":  "https://www.pexels.com/video/supermarket-empty-shelves-3929080/",
-    "download_url":  "",
+    "download_url":  "https://videos.pexels.com/video-files/3929080/3929080-hd_1920_1080_30fps.mp4",
     "license":  "Pexels License",
     "licence":  "Pexels License",
     "attribution":  "CityXcape",
-    "width":  0,
-    "height":  0,
-    "duration_sec":  0,
-    "bytes":  0,
-    "sha256":  "",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2059432,
+    "sha256":  "9c8861533d6466df7bf97c6c734415b746ea3cebe622468cb1c808b715d666c6",
     "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
-    "notes":  "Replaces animated still; real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: supermarket aisle empty shelves toilet paper. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude. ERROR: no videos.pexels.com mp4 URL in page Animated still left in place.",
+    "notes":  "Replaces animated still; real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: supermarket aisle empty shelves toilet paper. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude.",
     "options":  [
                     {
                         "page_url":  "https://www.pexels.com/video/supermarket-empty-shelves-3929080/",
@@ -26,7 +26,7 @@
                         "licence":  "Pexels License",
                         "attribution":  "CityXcape",
                         "verdict":  "used",
-                        "why":  "Replaces animated still; real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: supermarket aisle empty shelves toilet paper. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude. ERROR: no videos.pexels.com mp4 URL in page Animated still left in place."
+                        "why":  "Replaces animated still; real video. Pexels clip 3929080 \"Supermarket Empty Shelves\" by CityXcape, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: supermarket aisle empty shelves toilet paper. Trimmed/scaled to 1280x720 8s. Claude decides include/exclude."
                     }
                 ]
 }
