@@ -1,0 +1,154 @@
+{
+ "query": "data center corridor free stock video",
+ "candidates": [],
+ "mixkit": [
+  {
+   "url": "https://mixkit.co/free-stock-video/a-laptop-and-four-screens-running-green-text-scripts-50749/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/50749/50749-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/23282/23282-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/business-people-at-work-meeting-4809/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4809/4809-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/close-up-of-server-racks-lights-23215/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/23215/23215-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/cloud-information-and-processes-concept-30870/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/30870/30870-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/colorful-data-scrolling-21053/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/21053/21053-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/colorful-marketing-data-hud-graph-animation-5437/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/5437/5437-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/data-analysis-of-a-stock-subscription-47794/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/47794/47794-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/desk-level-pov-of-man-working-101554/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": null,
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/documents-with-magnifying-glass-on-a-desk-46977/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/46977/46977-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/formal-dressed-people-worked-in-an-office-4811/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4811/4811-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/hands-working-with-laptop-in-datacenter-23281/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/23281/23281-720.mp4",
+   "rejected": true
+  }
+ ],
+ "mixkit_errors": [],
+ "commons": [],
+ "commons_errors": [
+  {
+   "error": "commons: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)"
+  }
+ ],
+ "archive": [
+  {
+   "url": "https://archive.org/details/openpublica-colorado_springs-colorado-7f015dea-ba5d-471a-bdd0-fd0f144dbca2",
+   "provider": "archive.org",
+   "title": "Colorado Springs Planning Commission Meeting - Nov 12, 2025",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-bellevue-washington-e95d61df-e441-11f1-9c50-005056a84798",
+   "provider": "archive.org",
+   "title": "Bellevue Planning Commission Study Session \u2013 November 19, 2026",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-rochester-minnesota-774fdab9-406f-4141-9fd5-514dd7c21c38",
+   "provider": "archive.org",
+   "title": "Rochester City Council Study Session: 2025-11-10",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-joliet-illinois-64ff7b71-5dbb-4b44-83ff-49cdb6b77e3a",
+   "provider": "archive.org",
+   "title": "Joliet CPAC Meeting - February 4, 2026 (4:15 PM)",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-arlington-texas-da3e1aa6-8ccc-462a-a93e-fcc9164c8cc7",
+   "provider": "archive.org",
+   "title": "Arlington City Council Special Meeting - September 29, 2026: FIFA World Cup Wrap-Up, Erosion Policy, Opportunity Zones, and Future Agenda Items",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-redmond-washington-bd6f14f7-b9be-4cf4-b1cd-8e80596bb00b",
+   "provider": "archive.org",
+   "title": "Redmond City Council Business Meeting - April 21, 2026",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-lafayette-colorado-3f025717-e620-4789-949a-1d9153392ae0",
+   "provider": "archive.org",
+   "title": "Lafayette City Council Meeting \u2013 September 1, 2026",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/openpublica-detroit-michigan-cablecast-detroit-14815",
+   "provider": "archive.org",
+   "title": "Detroit City Council Regular Session: January 7, 2026 - New Term Kickoff",
+   "licence": "per-item, verify"
+  }
+ ],
+ "archive_errors": [],
+ "excluded_count": 1,
+ "excluded": [
+  {
+   "error": "search page 1: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}

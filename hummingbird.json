@@ -1,0 +1,84 @@
+{
+ "query": "hummingbird free stock video",
+ "candidates": [],
+ "mixkit": [
+  {
+   "url": "https://mixkit.co/free-stock-video/closeup-of-green-hummingbird-sitting-on-stem-8549/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/8549/8549-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/hummingbirds-fly-and-play-on-railing-8561/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/8561/8561-720.mp4",
+   "rejected": true
+  }
+ ],
+ "mixkit_errors": [],
+ "commons": [],
+ "commons_errors": [
+  {
+   "error": "commons: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)"
+  }
+ ],
+ "archive": [
+  {
+   "url": "https://archive.org/details/aacpsmd-Tasting_of_the_Rainbow_05_17_-_Cluster_Tomatoes",
+   "provider": "archive.org",
+   "title": "Tasting of the Rainbow 05/17 - Cluster Tomatoes",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/agt-humming-tamil-15mb-eecda8",
+   "provider": "archive.org",
+   "title": "TAMIL - I WISH TO BE A HUMMINGBIRD - WANGHARI MAATHAI",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/abby-and-hummingbird",
+   "provider": "archive.org",
+   "title": "Abby And Hummingbird",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/hummingbird-02-med",
+   "provider": "archive.org",
+   "title": "oldcgivids channel archive",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/La_Paz_Hummingbirds",
+   "provider": "archive.org",
+   "title": "La Paz Hummingbirds",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/grey-bird-of-the-oaks",
+   "provider": "archive.org",
+   "title": "GREY BIRD of the OAKS, part 1",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+   "url": "https://archive.org/details/grtvco-Betty_and_Eddie_Box_Jr._on_Soul_Culture_and_DNA_of_Aspen_-_Starting_with_the_Utes",
+   "provider": "archive.org",
+   "title": "Betty and Eddie Box Jr. on Soul, Culture, and DNA of Aspen: \"Starting with the Utes\"",
+   "licence": "per-item, verify"
+  },
+  {
+   "url": "https://archive.org/details/marigold-true-victory-2026-day-5-05-12-26",
+   "provider": "archive.org",
+   "title": "Marigold True Victory 2026 Day 5 05-12-26",
+   "licence": "per-item, verify"
+  }
+ ],
+ "archive_errors": [],
+ "excluded_count": 1,
+ "excluded": [
+  {
+   "error": "search page 1: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}

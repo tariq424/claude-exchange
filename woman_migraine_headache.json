@@ -1,0 +1,112 @@
+{
+ "query": "woman migraine headache free stock video",
+ "candidates": [],
+ "mixkit": [
+  {
+   "url": "https://mixkit.co/free-stock-video/backlit-woman-walking-at-sunset-4629/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4629/4629-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/blonde-woman-driving-on-road-4521/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4521/4521-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/business-partners-meeting-4813/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4813/4813-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/couple-on-the-dance-floor-having-fun-344/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/344/344-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/couple-walking-hand-in-hand-4661/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4661/4661-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/face-of-a-woman-looking-through-a-window-42734/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/42734/42734-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/girl-dancing-happily-in-a-field-of-flowers-4702/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4702/4702-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/girl-in-love-smells-a-bouquet-of-flowers-42596/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/42596/42596-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/girl-reading-a-book-in-nature-4897/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4897/4897-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/girl-regretting-regret-and-sad-4708/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/4708/4708-720.mp4",
+   "rejected": false
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/happy-woman-running-thru-a-camomile-field-46656/",
+   "provider": "mixkit.co",
+   "licence": "Restricted License",
+   "file": "https://assets.mixkit.co/videos/46656/46656-720.mp4",
+   "rejected": true
+  },
+  {
+   "url": "https://mixkit.co/free-stock-video/happy-woman-walking-on-the-beach-1213/",
+   "provider": "mixkit.co",
+   "licence": "Mixkit Free License",
+   "file": "https://assets.mixkit.co/videos/1213/1213-720.mp4",
+   "rejected": false
+  }
+ ],
+ "mixkit_errors": [],
+ "commons": [],
+ "commons_errors": [
+  {
+   "error": "commons: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)"
+  }
+ ],
+ "archive": [
+  {
+   "url": "https://archive.org/details/prkcitut-Episodic_Migraine",
+   "provider": "archive.org",
+   "title": "Episodic Migraine",
+   "licence": "per-item, verify"
+  }
+ ],
+ "archive_errors": [],
+ "excluded_count": 1,
+ "excluded": [
+  {
+   "error": "search page 1: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
