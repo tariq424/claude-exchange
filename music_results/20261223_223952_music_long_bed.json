@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261223_223952_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-23T22:51:05-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223952\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162213,
+    "sha256":  "1aded2f3b6676ccb00b6b322de8e920d26723efc4edeec92218ccbe8eea60c70",
+    "notes":  "Free library track delivered like stock (Gemini music route dropped Dec 16; YouTube Audio Library test D612 inconclusive, no browser window used). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3 Title: Inspired by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Inspired Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s with fade (trimmed=True). Requested mood: inspiring, hopeful cinematic underscore, piano and soft strings, slowly rising, loopable, with acoustic guitar and soft percussion, quiet background under narrator, steady no sudden loud peaks (Long bed); video: How a Steel Box Quietly Rebuilt the World Economy. Claude decides include/exclude."
+}
