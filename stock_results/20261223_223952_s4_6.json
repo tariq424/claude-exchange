@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261223_223952_s4_6",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-23T23:06:33-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223952\\assets\\s4_6_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/arriving-at-the-thames-river-port-4493/",
+    "download_url":  "https://assets.mixkit.co/videos/4493/4493-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  3035085,
+    "sha256":  "2b7792315e8844b0cdb08043ae500949c8bd5390ce1de7e21c69a6f6b3fb9613",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: derelict victorian street uk. WEAK: modern Thames river port London, not derelict Victorian street. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/arriving-at-the-thames-river-port-4493/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "WEAK: modern Thames river port London, not derelict Victorian street"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

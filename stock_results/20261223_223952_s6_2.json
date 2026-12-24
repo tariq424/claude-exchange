@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261223_223952_s6_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-23T23:06:39-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223952\\assets\\s6_2_stock.mp4",
+    "source":  "Wikimedia Commons / Maersk Line",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing,_Port_Newark,_1957_(7312751706).jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/3/3f/Malcolm_McLean_at_railing%2C_Port_Newark%2C_1957_%287312751706%29.jpg",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Maersk Line",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  451156,
+    "sha256":  "2e2bbc1e380229013d0cf3ba03899c08fda5146e233899f215f5c32d5a7dcc7d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Group portrait of mid-century engineers and port workers. Actual Malcolm McLean at Port Newark railing still animated; single portrait not group of engineers, 516x515. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing,_Port_Newark,_1957_(7312751706).jpg",
+                        "source":  "Wikimedia Commons / Maersk Line",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Maersk Line",
+                        "verdict":  "used",
+                        "why":  "Actual Malcolm McLean at Port Newark railing still animated; single portrait not group of engineers, 516x515"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

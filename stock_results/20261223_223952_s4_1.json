@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261223_223952_s4_1",
+    "status":  "error",
+    "delivered_at":  "2026-12-23T23:06:23-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223952\\assets\\s4_1_stock.mp4",
+    "source":  "Wikimedia Commons / Geograph",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Limekiln_Dock_-_geograph.org.uk_-_1052721.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/4/4e/Limekiln_Dock_-_geograph.org.uk_-_1052721.jpg",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Dr Neil Clifton",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: abandoned london dock basin. Limekiln Dock London, dry and disused for many years, animated still 640x480 | ERROR The remote server returned an error: (429) Too many requests. Please contact bot-traffic@wikimedia.org (fceb99d).. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Limekiln_Dock_-_geograph.org.uk_-_1052721.jpg",
+                        "source":  "Wikimedia Commons / Geograph",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Dr Neil Clifton",
+                        "verdict":  "used",
+                        "why":  "Limekiln Dock London, dry and disused for many years, animated still 640x480"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

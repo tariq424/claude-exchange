@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261223_223952_s2_5",
+    "status":  "error",
+    "delivered_at":  "2026-12-23T23:06:09-05:00",
+    "target_path":  "G:\\claude_work\\vs-sched\\jobs\\20261223_223952\\assets\\s2_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_reach_stacker,_Port_of_Rauma.webm",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Container_reach_stacker%2C_Port_of_Rauma.webm/Container_reach_stacker%2C_Port_of_Rauma.webm.1080p.vp9.webm",
+    "license":  "CC BY 3.0",
+    "licence":  "CC BY 3.0",
+    "attribution":  "Work With Sounds / Leena Ahonen",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container loading truck rail. Reach stackers load/unload trucks at Port of Rauma; rail not shown | ERROR The remote server returned an error: (429) Too many requests. Please contact bot-traffic@wikimedia.org (fceb99d).. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_reach_stacker,_Port_of_Rauma.webm",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "Work With Sounds / Leena Ahonen",
+                        "verdict":  "used",
+                        "why":  "Reach stackers load/unload trucks at Port of Rauma; rail not shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.nz/detail/video/top-down-aerial-view-of-a-container-ship-loading-berth-stock-footage/2307184848",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "primeimages",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}
