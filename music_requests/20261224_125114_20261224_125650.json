@@ -1,0 +1,19 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261224_125114_20261224_125650",
+ "job_id": "20261224_125114",
+ "requests": [
+  {
+   "request_id": "20261224_125114_music_long_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with acoustic guitar and soft percussion. It is the opening cue of a narrated news explainer: it plays under the first lines and ends on a clean hit. The video is about: How a Steel Box Rebuilt the World Economy.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261224_125114\\assets\\music_long_hook.mp3"
+  },
+  {
+   "request_id": "20261224_125114_music_long_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: upbeat modern news-style background, light percussion and plucked synths, energetic but quiet, loopable, with ambient textures and a slow cello. It is quiet background music under a narrator for the whole of a narrated news explainer: steady, no sudden loud peaks, loops cleanly. The video is about: How a Steel Box Rebuilt the World Economy.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261224_125114\\assets\\music_long_bed.mp3"
+  }
+ ]
+}
