@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_125114_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T13:10:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_125114\\assets\\short_b3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+    "download_url":  "https://assets.mixkit.co/videos/4011/4011-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1037097,
+    "sha256":  "457537aee962a2b6e79a90045e565c64bbb6a18332f4b2a75f31750caf9ff55e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship sea. Cargo ship full of containers, later segment; tracking at sea not proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Cargo ship full of containers, later segment; tracking at sea not proven"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

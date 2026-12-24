@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_125114_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T13:16:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_125114\\assets\\s0_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://en.wikipedia.org/wiki/SS_Ideal_X",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/9/95/Ideal_X.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Karsten Kunibert / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1152093,
+    "sha256":  "e82389e0be6b65eb1e6748634a8b2335e4f916db7a42c4d673be644b8682eabb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle view from the edge of a 1950s pier. Actual Ideal X still animated; converted tanker with trailers bolted on deck, real subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://en.wikipedia.org/wiki/SS_Ideal_X",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Karsten Kunibert / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Actual Ideal X still animated; converted tanker with trailers bolted on deck, real subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}
