@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_175525_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T18:11:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_175525\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162147,
+    "sha256":  "2c7cd16fae218a54859aca28ff7f1dd8bc0edf769be22673ae6c1edfabe170d7",
+    "notes":  "Free library track (D1083; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3 Title: Lightless Dawn by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Lightless Dawn Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
