@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_151720_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T15:30:57-05:00",
+    "target_path":  "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg/1280px-2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Maksym Kozlenko",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1449706,
+    "sha256":  "f8aee46f28297fef91d6c8e4c126d184432ec22e3ee97d5afa34fdf06f1d4be0",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: supermarket aisle empty shelves toilet paper. Long supermarket aisle of empty toilet-paper shelves, restriction signs, fluorescent light, still animated with slow zoom; stray rolls only far end. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Maksym Kozlenko",
+                        "verdict":  "used",
+                        "why":  "Long supermarket aisle of empty toilet-paper shelves, restriction signs, fluorescent light, still animated with slow zoom; stray rolls only far end"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "visually exact bluish corridor but Restricted/personal-only, excludes YouTube/commercial"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/datacenter-racks-7887/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shelves_usually_selling_toilet_paper_and_tissues_are_empty,_due_to_Coronavirus_panic_buying_2.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Syced",
+                        "verdict":  "rejected",
+                        "why":  "empty toilet-paper aisle but prominent Japanese signage; Sydney aisle cleaner"
+                    }
+                ]
+}

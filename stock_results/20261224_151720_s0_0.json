@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_151720_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T15:30:52-05:00",
+    "target_path":  "F:\\videos_test\\jobs_esrgan\\20261224_151720\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/1280px-Racks_Amravati_Data_Center.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "PiDatacenters",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3128445,
+    "sha256":  "14efa8bcc6096ee5ca0e235772d4335d413c666b5656b295ddeee6a46f6a5621",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: data center corridor server racks. Long data-center corridor, rows of white server-rack cabinets both sides stretching to vanishing point, still animated; bright white not dim blue, blinking lights not visible. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "PiDatacenters",
+                        "verdict":  "used",
+                        "why":  "Long data-center corridor, rows of white server-rack cabinets both sides stretching to vanishing point, still animated; bright white not dim blue, blinking lights not visible"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "visually exact bluish corridor but Restricted/personal-only, excludes YouTube/commercial"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/datacenter-racks-7887/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shelves_usually_selling_toilet_paper_and_tissues_are_empty,_due_to_Coronavirus_panic_buying_2.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Syced",
+                        "verdict":  "rejected",
+                        "why":  "empty toilet-paper aisle but prominent Japanese signage; Sydney aisle cleaner"
+                    }
+                ]
+}
