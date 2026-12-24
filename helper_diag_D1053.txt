@@ -1,0 +1,60 @@
+﻿time=2026-12-24 01:32:08 -05:00
+task PC Helper state=Running
+proc pid=22636 cmd="powershell.exe" -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "F:\code\pc-helper\pc-helper-guard.ps1"
+proc pid=44988 cmd="C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File F:\code\pc-helper\pc-helper.ps1 
+proc pid=45788 cmd="powershell.exe" -NoProfile -ExecutionPolicy Bypass -File F:\code\pc-helper\jobs-repo\jobs\D1053-helper-heartbeat-diag\run.ps1
+--- tail F:\code\pc-helper\helper.log
+[2026-12-24 01:01:51] Job D1049-music-20261224-004521: done in 46.2s, output pushed
+[2026-12-24 01:10:22] Job D1050-music-20261224-004521-short: starting
+[2026-12-24 01:10:43] git add -A: EXIT 128 after 0s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:10:43] git commit -m result D1050-music-20261224-004521-short: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:10:44] Job D1050-music-20261224-004521-short: done in 20.3s, output pushed
+[2026-12-24 01:12:49] git add -A: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:12:49] git commit -m heartbeat: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:16:08] guard: on duty (exit + stale watchdog)
+[2026-12-24 01:16:10] guard: helper started pid=44988
+[2026-12-24 01:16:13] Helper started (bounded calls). Loop: sync -> look for jobs -> run -> report -> wait.
+[2026-12-24 01:18:34] Job D1051-stock-20261224-004521: starting
+[2026-12-24 01:25:47] git add -A: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:25:48] git commit -m result D1051-stock-20261224-004521: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:25:50] Job D1051-stock-20261224-004521: done in 432s, output pushed
+[2026-12-24 01:32:08] Job D1053-helper-heartbeat-diag: starting
+--- tail F:\code\pc-helper\doc-sync.log
+[2026-12-23 23:07:08] JOB D1048-stock-20261223-223952: ran clean - script archived to the repo
+[2026-12-24 00:59:29] materialised JOB D1049-music-20261224-004521 from the Doc (held out of git until it runs)
+[2026-12-24 01:02:11] git add jobs/D1049-music-20261224-004521: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:02:11] git commit -m archive proven job D1049-music-20261224-004521: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:02:12] JOB D1049-music-20261224-004521: ran clean - script archived to the repo
+[2026-12-24 01:09:56] materialised JOB D1050-music-20261224-004521-short from the Doc (held out of git until it runs)
+[2026-12-24 01:10:48] git add jobs/D1050-music-20261224-004521-short: EXIT 128 after 0s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:10:48] git commit -m archive proven job D1050-music-20261224-004521-short: EXIT 128 after 0.1s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:10:50] JOB D1050-music-20261224-004521-short: ran clean - script archived to the repo
+[2026-12-24 01:15:59] Doc sync v2 started (bounded calls). Scripts archive only after a successful run.
+[2026-12-24 01:18:06] materialised JOB D1051-stock-20261224-004521 from the Doc (held out of git until it runs)
+[2026-12-24 01:26:28] git add jobs/D1051-stock-20261224-004521: EXIT 128 after 0.3s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:26:28] git commit -m archive proven job D1051-stock-20261224-004521: EXIT 128 after 0.3s (attempt 1/1) fatal: Unable to create 'F:/code/pc-helper/jobs-repo/.git/index.lock': File exists. Another git process seems to be running in this repository, or the lock file may be stale
+[2026-12-24 01:26:30] JOB D1051-stock-20261224-004521: ran clean - script archived to the repo
+[2026-12-24 01:31:47] materialised JOB D1053-helper-heartbeat-diag from the Doc (held out of git until it runs)
+--- repo F:\code\pc-helper\jobs-repo
+last f929739e 2026-12-22T03:08:57-05:00 heartbeat
+## main...origin/main
+ M heartbeat.txt
+?? jobs/D1030-claude-snapshot/
+?? jobs/D1036-music-20261222-083733/
+?? jobs/D1037-stock-20261222-083733-s0_2/
+?? jobs/D1038-music-20261222-094241/
+?? jobs/D1039-stock-20261222-094241-s0_0-s0_1/
+?? jobs/D1041-stock-20261222-114548-s0_2/
+?? jobs/D1042-music-20261222-123054/
+?? jobs/D1044-youtube-history-cholesterol/
+?? jobs/D1045-music-20261223-223159/
+?? jobs/D1046-music-20261223-223952/
+?? jobs/D1047-music-20261223-223952-short/
+?? jobs/D1048-stock-20261223-223952/
+?? jobs/D1049-music-20261224-004521/
+?? jobs/D1050-music-20261224-004521-short/
+?? jobs/D1051-stock-20261224-004521/
+?? results/D1030-claude-snapshot.log
+?? results/D1036-music-20261222-083733.log
+?? results/D1037-stock-20261222-083733-s0_2.log
+no git repo at F:\code\pc-jobs
