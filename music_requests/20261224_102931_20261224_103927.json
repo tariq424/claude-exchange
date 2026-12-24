@@ -1,0 +1,19 @@
+{
+ "schema": "music-request-batch/1",
+ "batch_id": "20261224_102931_20261224_103927",
+ "job_id": "20261224_102931",
+ "requests": [
+  {
+   "request_id": "20261224_102931_music_short_hook",
+   "prompt": "Make an instrumental music track, no vocals, about 20 seconds long. Style and mood: a dramatic orchestral opener, big drums and brass swell, 15-20 seconds, with electric piano and brushed drums. It is the opening cue of a short vertical news video (a YouTube Short, under 3 minutes): it plays under the first lines and ends on a clean hit. The video is about: The Metal Box That Quietly Rewired the World.",
+   "duration_sec": 20,
+   "target_path": "F:\\videos_test\\jobs\\20261224_102931\\assets\\music_short_hook.mp3"
+  },
+  {
+   "request_id": "20261224_102931_music_short_bed",
+   "prompt": "Make an instrumental music track, no vocals, about 90 seconds long. Style and mood: light, bouncy dance groove, soft four-on-the-floor beat, warm synths, unobtrusive, loopable, with strings and low piano. It is quiet background music under a narrator for the whole of a short vertical news video (a YouTube Short, under 3 minutes): steady, no sudden loud peaks, loops cleanly. The video is about: The Metal Box That Quietly Rewired the World.",
+   "duration_sec": 90,
+   "target_path": "F:\\videos_test\\jobs\\20261224_102931\\assets\\music_short_bed.mp3"
+  }
+ ]
+}
