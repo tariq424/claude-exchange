@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261225_161731_162032",
+ "created_at": "2026-12-25T16:20:32",
+ "job_id": "20261225_161731",
+ "requests": [
+  {
+   "request_id": "20261225_161731_s0_1",
+   "beat": "s0_1",
+   "kind": "explainer",
+   "query": "A vast data center hall viewed from above",
+   "shot": "A vast data center hall viewed from above, endless server racks with only scattered blue LEDs lit, most machines dark and still, a lone technician walking an aisle far below, high angle overhead shot",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A vast data center hall viewed from above that allows commercial use.",
+   "people_allowed": true,
+   "context": "means the upgrade cycle is paying for a lot of powered-on, money-burning hardware. Our take:",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261225_161731\\assets\\s0_1_stock.mp4",
+   "batch": "20261225_161731_162032",
+   "sent_at": 1798233632.6558018
+  },
+  {
+   "request_id": "20261225_161731_s0_2",
+   "beat": "s0_2",
+   "kind": "explainer",
+   "query": "A purchasing manager standing at the end of a data center aisle",
+   "shot": "A purchasing manager standing at the end of a data center aisle, looking at a rack of sealed GPU server boxes on a pallet jack, bright loading dock light behind him, low angle shot from behind the pallet",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A purchasing manager standing at the end of a data center aisle that allows commercial use.",
+   "people_allowed": true,
+   "context": "the industry has normalized waste as an insurance premium, and shareholders are footing the bill.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261225_161731\\assets\\s0_2_stock.mp4",
+   "batch": "20261225_161731_162032",
+   "sent_at": 1798233632.6558018
+  }
+ ]
+}
