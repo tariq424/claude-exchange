@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_042954_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:36:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_042954\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "67d2055da0df54f2b49b9be02fdc02ee579d51650eae7f0c96d423498f00365b",
+    "notes":  "Free library track (D1110; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3 Title: Five Armies by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Five Armies Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Claude decides include/exclude."
+}
