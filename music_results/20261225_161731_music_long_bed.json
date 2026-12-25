@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_161731_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T16:26:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_161731\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162195,
+    "sha256":  "5536d172b0c9de3ac19b7a475d54a295a74ee370c2b06cf2d79d945a91b14620",
+    "notes":  "Free library track (D1115; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thunderbird.mp3 Title: Thunderbird by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Thunderbird Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber ambient bass flute/synths/percussion; soft piano/world percussion specifically not claimed. Claude decides include/exclude."
+}

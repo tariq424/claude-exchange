@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_161731_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T16:26:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_161731\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481837,
+    "sha256":  "e6918d54ed36866bcc2bb2a9e477be81ae314aa7edc64a8976b8d948389ace84",
+    "notes":  "Free library track (D1115; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Strength%20of%20the%20Titans.mp3 Title: Strength of the Titans by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Strength of the Titans Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: epic dramatic orchestral horns/trombones/tubas/percussion; timpani specifically not claimed. Claude decides include/exclude."
+}
