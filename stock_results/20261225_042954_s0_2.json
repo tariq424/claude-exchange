@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_042954_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:37:02-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_042954\\assets\\s0_2_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+    "download_url":  "https://videos.pexels.com/video-files/7140928/7140928-hd_1920_1080_24fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "MrColo / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.37,
+    "bytes":  890446,
+    "sha256":  "202b769edd900f4719120334801e669901030158fb27e314a7ee3ba5c4e21fbf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Slow dolly forward through a data center aisle at night. Real video: server rack close-up with blue light (Close-up of a CPU, MrColo); slow dolly through aisle at night, GPU racks and green/amber blinking not proven - close hardware detail only, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: server rack close-up with blue light (Close-up of a CPU, MrColo); slow dolly through aisle at night, GPU racks and green/amber blinking not proven - close hardware detail only, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.dk/detail/video/single-server-light-turns-red-and-spreads-into-a-data-stock-footage/2306656877",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Phynart Studio",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free; red failure-alert concept wrong mood"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/blue-colored-cables-1085656/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Dima Krivoy",
+                        "verdict":  "rejected",
+                        "why":  "blue cables close-up, no aisle/racks glide; weaker fit than selected clip"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/customer-service-representatives-working-in-front-of-their-computers-8201290/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Kampus Production",
+                        "verdict":  "rejected",
+                        "why":  "wrong subject: call centre employees, no server racks"
+                    }
+                ]
+}
