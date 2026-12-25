@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_173454_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T17:42:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_173454\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162194,
+    "sha256":  "10286b8ba432f0b02028f940914fc478c91a21c6f4cb9409f7ca79e7817cc4ca",
+    "notes":  "Free library track (D1121; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3 Title: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy loopable bed, pizzicato strings and bright flutes; four-on-the-floor dance groove, warm synths and low piano not claimed. Claude decides include/exclude."
+}
