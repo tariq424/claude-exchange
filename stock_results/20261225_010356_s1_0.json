@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_010356_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T01:23:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_010356\\assets\\s1_0_stock.mp4",
+    "source":  "Unsplash",
+    "page_url":  "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1600\u0026q=80",
+    "download_url":  "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1600\u0026q=80",
+    "license":  "Unsplash License",
+    "licence":  "Unsplash License",
+    "attribution":  "CHUTTERSNAP / Unsplash",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  982688,
+    "sha256":  "d6924157b641e789b0c0431d3c6e0ac4d2288e3c9fb4e13c105f3bdd58ac5610",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: warehouse aisle shrink-wrapped pallets electronics. Warehouse aisle of tall pallet racking loaded with boxes on pallets, seen down its length, still animated; shrink-wrapped electronics hardware specifically not proven, overhead dust lighting not shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=1600\u0026q=80",
+                        "source":  "Unsplash",
+                        "licence":  "Unsplash License",
+                        "attribution":  "CHUTTERSNAP / Unsplash",
+                        "verdict":  "used",
+                        "why":  "Warehouse aisle of tall pallet racking loaded with boxes on pallets, seen down its length, still animated; shrink-wrapped electronics hardware specifically not proven, overhead dust lighting not shown"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/wide-view-of-an-industrial-warehouse-aisle-lined-with-tall-metal-storage-racks-holding-pallets-sacks-boxes-and-shrink-wrapped-goods-large-indoor-storage-facility-with-an-arched-roof/2242408033",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free, despite exact shrink-wrapped subject"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/search/2/film?phrase=traditional+warehouse+inventory\u0026sort=best\u0026license=rf%2Crr",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Warehouse_interior_showcasing_organized_shelving_and_packages.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Nenad Stojkovic / Shixart1985",
+                        "verdict":  "rejected",
+                        "why":  "portrait high shelving, weaker aisle/pallet fit than selected still; kept as download fallback only"
+                    }
+                ]
+}
