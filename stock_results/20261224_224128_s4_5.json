@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_224128_s4_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T23:11:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_224128\\assets\\s4_5_stock.mp4",
+    "source":  "Wikimedia Commons / Library of Congress",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:US_Record_Store_1963.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/US_Record_Store_1963.jpg/960px-US_Record_Store_1963.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Marion S. Trikosko / U.S. News and World Report",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1108205,
+    "sha256":  "bd4dfe4b2e50ee6c0e413fd0c9f1d2cb47fb29d4d0f478bcdb73035484efe9b5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A 1950s style general store interior in black and white. American record store interior 1963 black-and-white still animated, public domain; period store shelves subject, 1950s general store/price tags not shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:US_Record_Store_1963.jpg",
+                        "source":  "Wikimedia Commons / Library of Congress",
+                        "licence":  "Public domain",
+                        "attribution":  "Marion S. Trikosko / U.S. News and World Report",
+                        "verdict":  "used",
+                        "why":  "American record store interior 1963 black-and-white still animated, public domain; period store shelves subject, 1950s general store/price tags not shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/container-port-and-hong-kong-highway-at-night-30032/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/highway-junction-traffic-at-night-28605/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/busy-city-highway-at-night-20188/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/a-bustling-shipping-port-with-containers-cranes-and-cargo-ships-operating-at-sunset-key-hub-for-global-trade-and-logistics/1205506097",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

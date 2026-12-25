@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_224128_s1_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T23:10:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_224128\\assets\\s1_1_stock.mp4",
+    "source":  "Wikimedia Commons / Geograph",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg?width=1280",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Kevin Waterhouse",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2534704,
+    "sha256":  "04593d1631c869efb44e77e6c59b87ed14e5b8b28c50553134aaadaabba1a864",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: early shipping containers stack. Stored shipping containers on open ground still animated CC BY-SA 2.0; early-1960s mismatched sizes/latches not proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg",
+                        "source":  "Wikimedia Commons / Geograph",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Kevin Waterhouse",
+                        "verdict":  "used",
+                        "why":  "Stored shipping containers on open ground still animated CC BY-SA 2.0; early-1960s mismatched sizes/latches not proven"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/container-port-and-hong-kong-highway-at-night-30032/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/highway-junction-traffic-at-night-28605/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/busy-city-highway-at-night-20188/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/a-bustling-shipping-port-with-containers-cranes-and-cargo-ships-operating-at-sunset-key-hub-for-global-trade-and-logistics/1205506097",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

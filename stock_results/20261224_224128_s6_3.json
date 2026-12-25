@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_224128_s6_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T23:12:19-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_224128\\assets\\s6_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Manila_International_Container_Terminal_cranes_sunrise_(Tondo,_Manila;_11-27-2024).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Manila_International_Container_Terminal_cranes_sunrise_%28Tondo%2C_Manila%3B_11-27-2024%29.jpg/960px-Manila_International_Container_Terminal_cranes_sunrise_%28Tondo%2C_Manila%3B_11-27-2024%29.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Patrickroque01",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  928994,
+    "sha256":  "43471d46d7ab60dfa4a7bb3a7c38dc87a2a7a5877103ae6f1dd561afacf61b23",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container terminal sunrise aerial. Manila International Container Terminal gantry cranes at sunrise still animated, acres of stacked boxes; aerial rising shot not shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Manila_International_Container_Terminal_cranes_sunrise_(Tondo,_Manila;_11-27-2024).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Patrickroque01",
+                        "verdict":  "used",
+                        "why":  "Manila International Container Terminal gantry cranes at sunrise still animated, acres of stacked boxes; aerial rising shot not shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/container-port-and-hong-kong-highway-at-night-30032/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/highway-junction-traffic-at-night-28605/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/busy-city-highway-at-night-20188/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/a-bustling-shipping-port-with-containers-cranes-and-cargo-ships-operating-at-sunset-key-hub-for-global-trade-and-logistics/1205506097",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

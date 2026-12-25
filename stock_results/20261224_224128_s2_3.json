@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_224128_s2_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T23:10:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_224128\\assets\\s2_3_stock.mp4",
+    "source":  "Wikimedia Commons / NARA",
+    "page_url":  "https://commons.wikimedia.org/wiki/Category:Hudson_River_piers_in_Manhattan",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/ABANDONED_WAREHOUSES_AND_DUMP_ON_HUDSON_RIVER_-_NARA_-_548422.jpg?width=1280",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Chester Higgins Jr. / US National Archives",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  910567,
+    "sha256":  "95133a4dda0a5e555832696e02d6d22cd5841f97da68643be8c3f8b03525631e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Manhattan empty pier. Abandoned warehouses and dump on Hudson River 1973 NARA still animated, public domain; empty/derelict Manhattan waterfront subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/Category:Hudson_River_piers_in_Manhattan",
+                        "source":  "Wikimedia Commons / NARA",
+                        "licence":  "Public domain",
+                        "attribution":  "Chester Higgins Jr. / US National Archives",
+                        "verdict":  "used",
+                        "why":  "Abandoned warehouses and dump on Hudson River 1973 NARA still animated, public domain; empty/derelict Manhattan waterfront subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/container-port-and-hong-kong-highway-at-night-30032/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/highway-junction-traffic-at-night-28605/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/busy-city-highway-at-night-20188/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/a-bustling-shipping-port-with-containers-cranes-and-cargo-ships-operating-at-sunset-key-hub-for-global-trade-and-logistics/1205506097",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}
