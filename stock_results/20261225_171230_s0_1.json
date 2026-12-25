@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_171230_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T17:22:48-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_171230\\assets\\s0_1_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1294980,
+    "sha256":  "de02046c807367eddaf4174b19ae5a987d9430d7db253dbbb819e4e99f8ee455",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle tracking shot through a vast dimly lit data center aisle. Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 20s; low-angle tracking, vast dim aisle, isolated blue status lights and emptiness/idle capacity not proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 20s; low-angle tracking, vast dim aisle, isolated blue status lights and emptiness/idle capacity not proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "cold aisle/dark server racks fit but licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo",
+                        "verdict":  "rejected",
+                        "why":  "close-up server units with blue light, not vast aisle rows; kept as download fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.wallpaperengine.space/wallpaper/pink-cyan-neon-server-room-aisle",
+                        "source":  "Wallpaper Engine Space",
+                        "licence":  "licence not stated",
+                        "attribution":  "KanonKalle",
+                        "verdict":  "rejected",
+                        "why":  "neon server aisle but licence unknown, not kosher"
+                    }
+                ]
+}

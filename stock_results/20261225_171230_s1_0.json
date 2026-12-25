@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_171230_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T17:22:53-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_171230\\assets\\s1_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Hamsterk%C3%A4ufe_Raps%C3%B6l.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Hamsterk%C3%A4ufe_Raps%C3%B6l.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Sarang",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  563636,
+    "sha256":  "4b7cd1236a47ddf6c8f1dbcbbaf620f0463f05614c64b4121e6863fe98e655c1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial view of an empty supermarket aisle with bare shelves. Real still animated: empty supermarket shelves in Germany, April 2022, shelves cleared during Ukraine-crisis panic buying, public domain; aerial view, single abandoned shopping cart mid-aisle, cold fluorescent/desaturated look not proven - honest mismatch, Claude decides. No person presented as Dallas Federal Reserve; scene is the empty-shelves metaphor for idle capacity. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Hamsterk%C3%A4ufe_Raps%C3%B6l.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Sarang",
+                        "verdict":  "used",
+                        "why":  "Real still animated: empty supermarket shelves in Germany, April 2022, shelves cleared during Ukraine-crisis panic buying, public domain; aerial view, single abandoned shopping cart mid-aisle, cold fluorescent/desaturated look not proven - honest mismatch, Claude decides. No person presented as Dallas Federal Reserve; scene is the empty-shelves metaphor for idle capacity"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Empty_supermarket_shelves_before_Hurricane_Sandy,_Montgomery,_NY.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "licence choice not named on page extract",
+                        "attribution":  "Daniel Case",
+                        "verdict":  "rejected",
+                        "why":  "empty bottled-water shelves fit, but exact licence version not verified; public-domain option preferred"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Empty_%27Actie!%27_store_shelves,_Lidl_Winschoten_(2020).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC licence, exact version not shown on page extract",
+                        "attribution":  "Donald Trung",
+                        "verdict":  "rejected",
+                        "why":  "empty Lidl shelves but portrait 2736x4864 and exact licence version not verified"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Grocery_Store_Aisle,_vermont.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC licence",
+                        "attribution":  "Tessa Bury",
+                        "verdict":  "rejected",
+                        "why":  "supermarket aisle but shelves stocked, not bare/empty"
+                    }
+                ]
+}
