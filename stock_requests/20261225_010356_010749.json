@@ -1,0 +1,29 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261225_010356_010749",
+ "created_at": "2026-12-25T01:07:49",
+ "job_id": "20261225_010356",
+ "requests": [
+  {
+   "request_id": "20261225_010356_s1_0",
+   "beat": "s1_0",
+   "kind": "explainer",
+   "query": "A vast warehouse aisle stacked high with shrink-wrapped pallets of electronics hardware",
+   "shot": "A vast warehouse aisle stacked high with shrink-wrapped pallets of electronics hardware, dramatic overhead lighting cutting through dust, wide shot from ground level looking down the aisle",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A vast warehouse aisle stacked high with shrink-wrapped pallets of electronics hardware that allows commercial use.",
+   "people_allowed": true,
+   "context": "on who's measuring\u2014vendors tout peak efficiency while third-party audits reveal idle capacity, so the real",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261225_010356\\assets\\s1_0_stock.mp4",
+   "batch": "20261225_010356_010749",
+   "sent_at": 1798178869.2000935
+  }
+ ]
+}
