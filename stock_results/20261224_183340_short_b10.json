@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_183340_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T19:02:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_183340\\assets\\short_b10_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_Verriegelung_2.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Container_Verriegelung_2.jpg/960px-Container_Verriegelung_2.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "selbst",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  948526,
+    "sha256":  "792681378ba701848a96f1ebca4d58ae00ec862d7650a6d3da9526f2c88bf608",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: shipping container corner casting. Container corner locking/casting close-up still animated, public domain. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_Verriegelung_2.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "selbst",
+                        "verdict":  "used",
+                        "why":  "Container corner locking/casting close-up still animated, public domain"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

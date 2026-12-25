@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_183340_s5_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T19:06:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_183340\\assets\\s5_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Iphone_Line_Setup_in_Tamil_Nadu.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Iphone_Line_Setup_in_Tamil_Nadu.jpg/960px-Iphone_Line_Setup_in_Tamil_Nadu.jpg",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Encik Tekateki",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  873794,
+    "sha256":  "f2a0ea39a477fa35114950428700b252c721397106a30b492172596e929fd4fe",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: factory loading bays empty. Factory line setup Tamil Nadu still animated CC0; Asian factory subject, empty loading bays/forklift not shown. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Iphone_Line_Setup_in_Tamil_Nadu.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Encik Tekateki",
+                        "verdict":  "used",
+                        "why":  "Factory line setup Tamil Nadu still animated CC0; Asian factory subject, empty loading bays/forklift not shown"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}

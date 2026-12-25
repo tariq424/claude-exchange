@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_183340_short_b9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T19:02:40-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_183340\\assets\\short_b9_stock.mp4",
+    "source":  "Wikimedia Commons / Geograph",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg?width=1280",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Kevin Waterhouse",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1877727,
+    "sha256":  "c492eade41a2740d77a106a52274dc16f226fd647071b423e86b7f15cd3d0b11",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: shipping containers side. Shipping containers in storage side view still animated CC BY-SA 2.0; 20ft vs 40ft pairing not proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping_container_storage_by_Gores_Road_-_geograph.org.uk_-_8151804.jpg",
+                        "source":  "Wikimedia Commons / Geograph",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Kevin Waterhouse",
+                        "verdict":  "used",
+                        "why":  "Shipping containers in storage side view still animated CC BY-SA 2.0; 20ft vs 40ft pairing not proven"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-working-at-night-36318/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Restricted/personal-only, not commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.pt/detail/v%C3%ADdeo/view-of-the-massive-container-ship-mv-ever-given-filme-de-not%C3%ADcias/1310852321",
+                        "source":  "Getty Images",
+                        "licence":  "paid rights-ready editorial",
+                        "attribution":  "AFPTV",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/factory-workers/",
+                        "source":  "VistaCreate",
+                        "licence":  "paid/subscription royalty-free",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "not clearly licence-free for YouTube"
+                    }
+                ]
+}
