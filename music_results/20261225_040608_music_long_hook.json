@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_040608_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:14:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_040608\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481987,
+    "sha256":  "236eaabbd0980abf59e1609323f4d553cb3b52d53e5defb69d172479db96883d",
+    "notes":  "Free library track (D1108; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Black%20Vortex.mp3 Title: Black Vortex by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Black Vortex Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Claude decides include/exclude."
+}

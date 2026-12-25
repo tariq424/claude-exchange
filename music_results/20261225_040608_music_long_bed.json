@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_040608_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:14:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_040608\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162233,
+    "sha256":  "f3c87928bda6367746c7d17837b2e7a23506bd26d27143d7d764ee3e90be8db0",
+    "notes":  "Free library track (D1108; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Getting%20it%20Done.mp3 Title: Getting it Done by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Getting it Done Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
