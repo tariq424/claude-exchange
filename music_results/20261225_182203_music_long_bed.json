@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_182203_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:34:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2283925,
+    "sha256":  "76282473cd26eaf2ee35c59814d1f55adaf0fef7cbed9c83ba2071b72ccc31a8",
+    "notes":  "Free library track (D1123; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3 Title: Eternal Hope by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Eternal Hope Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: inspiring hopeful cinematic underscore, building piano and strings, calming uplifting; synth pads and pulsing bass not claimed, choir listed among instruments. Claude decides include/exclude."
+}
