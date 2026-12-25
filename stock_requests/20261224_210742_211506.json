@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261224_210742_211506",
+ "created_at": "2026-12-24T21:15:06",
+ "job_id": "20261224_210742",
+ "requests": [
+  {
+   "request_id": "20261224_210742_s0_0",
+   "beat": "s0_0",
+   "kind": "explainer",
+   "query": "A vast dark hyperscale data center hall with long rows",
+   "shot": "A vast, dark hyperscale data center hall with long rows of server racks receding into shadow, a few indicator lights glowing green and blue, cool air haze, dramatic volumetric lighting from above, wide establishing shot",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A vast dark hyperscale data center hall with long rows that allows commercial use.",
+   "people_allowed": true,
+   "context": "serverless fleets, adding more GPUs didn't translate into proportionally higher actual use\u2014high demand coexisted with",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261224_210742\\assets\\s0_0_stock.mp4",
+   "batch": "20261224_210742_211506",
+   "sent_at": 1798164906.5064244
+  },
+  {
+   "request_id": "20261224_210742_s0_2",
+   "beat": "s0_2",
+   "kind": "explainer",
+   "query": "Low angle looking up along a corridor of dark idle server racks",
+   "shot": "Low angle looking up along a corridor of dark idle server racks, only tiny status LEDs blinking, cold blue light spilling from the far end",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Low angle looking up along a corridor of dark idle server racks that allows commercial use.",
+   "people_allowed": true,
+   "context": "idle silicon. Our take: the \"shortage\" is less about physical chips and more about scheduling",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261224_210742\\assets\\s0_2_stock.mp4",
+   "batch": "20261224_210742_211506",
+   "sent_at": 1798164906.5064244
+  }
+ ]
+}
