@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_010356_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T01:13:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_010356\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162170,
+    "sha256":  "9645bbfb182d6c42e41f7280ff02c75c92ce842513db900ff5625a2b7510fde7",
+    "notes":  "Free library track (D1103; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3 Title: Gymnopedie No 1 by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Gymnopedie No 1 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
