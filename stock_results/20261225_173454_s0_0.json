@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_173454_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T17:51:01-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_173454\\assets\\s0_0_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/",
+    "download_url":  "https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "Tiger Lily / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  4037046,
+    "sha256":  "222fe5085d68a70f03893a01bf05e285165fff847acf9cad9597ca1530b15277",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A vast dimly lit warehouse aisle stacked floor to ceiling. Real video: wide view of stocked shelves in a clean, organized warehouse (A Footage inside the Warehouse, 11s, 3840x2160 source, HD file verified); vast dim aisle, floor-to-ceiling unopened server-hardware boxes, cold blue security lighting, low angle and ominous mood NOT proven - clean/bright stocked shelves, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Tiger Lily / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: wide view of stocked shelves in a clean, organized warehouse (A Footage inside the Warehouse, 11s, 3840x2160 source, HD file verified); vast dim aisle, floor-to-ceiling unopened server-hardware boxes, cold blue security lighting, low angle and ominous mood NOT proven - clean/bright stocked shelves, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:DSC_9549_A_cluttered_warehouse_aisle_filled_with_stacked_boxes_piles_of_cardboard_and_various_tools_and_supplies_stretching_into_the_dim_interior.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "PattayaPatrol",
+                        "verdict":  "rejected",
+                        "why":  "dim aisle/stacked boxes fit mood, but still (not video), cluttered with beverage cartons/tools/supplies, not vast clean server-box aisle; kept as download fallback only"
+                    },
+                    {
+                        "page_url":  "https://pixabay.com/videos/stock-room-warehouse-storage-208160/",
+                        "source":  "Pixabay",
+                        "licence":  "Pixabay Content License",
+                        "attribution":  "Pixabay contributor",
+                        "verdict":  "rejected",
+                        "why":  "stock room/warehouse/storage 8s clip found, but page fetch blocked and direct file/attribution unverified; Pexels verified option preferred"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-worker-driving-through-the-warehouse-24127/",
+                        "source":  "Mixkit",
+                        "licence":  "Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "warehouse driving clip but Restricted License - not usable for monetized YouTube"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/retail-warehouse-full-of-high-shelves-with-goods-in-cardboard-boxes-has-team-of-professionals-scan-and-sort-packages-operate-hand-pallet-trucks-and-forklifts-e-commerce-products-distribution-center/378967708",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid",
+                        "attribution":  "Adobe Stock contributor",
+                        "verdict":  "rejected",
+                        "why":  "high shelves/cardboard boxes fit but paid licence, not licence-free"
+                    }
+                ]
+}
