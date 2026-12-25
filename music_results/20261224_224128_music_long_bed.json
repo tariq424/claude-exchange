@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_224128_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T22:53:57-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_224128\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2283925,
+    "sha256":  "76282473cd26eaf2ee35c59814d1f55adaf0fef7cbed9c83ba2071b72ccc31a8",
+    "notes":  "Free library track (D1100; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3 Title: Eternal Hope by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Eternal Hope Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
