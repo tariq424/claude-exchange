@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_161731_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T16:35:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_161731\\assets\\s0_2_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/photo/employee-pulling-a-cart-4487365/",
+    "download_url":  "https://images.pexels.com/photos/4487365/pexels-photo-4487365.jpeg?auto=compress\u0026w=1260\u0026h=750\u0026dpr=1",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "Tiger Lily / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1352729,
+    "sha256":  "b40ff2d30bc5cb053c981c653abb6d1d5fc69884a7208d759a8eed618190c5af",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A purchasing manager standing at the end of a data center aisle. Real still animated: two workers manage inventory in a spacious warehouse aisle, one pulling a hand pallet jack and the other holding a tablet, orange-and-grey pallet racking with cartons; data center aisle, sealed GPU server boxes, bright loading dock light and low angle from behind pallet not shown - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/photo/employee-pulling-a-cart-4487365/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Tiger Lily / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real still animated: two workers manage inventory in a spacious warehouse aisle, one pulling a hand pallet jack and the other holding a tablet, orange-and-grey pallet racking with cartons; data center aisle, sealed GPU server boxes, bright loading dock light and low angle from behind pallet not shown - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/video/retail-warehouse-full-of-high-shelves-with-goods-in-cardboard-boxes-has-team-of-professionals-scan-and-sort-packages-operate-hand-pallet-trucks-and-forklifts-e-commerce-products-distribution-center/378967708?clickref=\u0026mv=affiliate\u0026mv2=pz\u0026as_camptype=search-top\u0026as_channel=affiliate\u0026as_source=partnerize\u0026as_campaign=cheezy",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "hand pallet trucks in warehouse fits action but paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/warehouse-exterior/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/search/2/film?phrase=loading+zone\u0026sort=best\u0026license=rf%2Crr",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "loading dock footage paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://pixta.jp/footage/tags/%E8%94%B5?page=16\u0026price_type%5B%5D=0\u0026shape%5B%5D=1\u0026sort=4",
+                        "source":  "PIXTA",
+                        "licence":  "paid subscription",
+                        "attribution":  "PIXTA",
+                        "verdict":  "rejected",
+                        "why":  "pallet jack warehouse footage paid, not licence-free"
+                    }
+                ]
+}
