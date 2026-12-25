@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s1_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:46:46-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s1_8_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+    "download_url":  "https://assets.mixkit.co/videos/4450/4450-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  2320301,
+    "sha256":  "892469f8779ab688bcfde51c0ebc31541f5b82859edb2615fbf28b0608e6475a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide establishing shot of a 1950s harbor with engineers in coats. Real video: workers moving containers from a cargo ship, Tokyo industrial port; 1950s harbor, engineers in coats, officials, union gathering, mist NOT proven - port workers and cranes subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: workers moving containers from a cargo ship, Tokyo industrial port; 1950s harbor, engineers in coats, officials, union gathering, mist NOT proven - port workers and cranes subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s6_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:49:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s6_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:2024-01_Truck_Queue_on_E372_near_the_Polish_border_point_Hrebenne.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2024-01_Truck_Queue_on_E372_near_the_Polish_border_point_Hrebenne.jpg/1920px-2024-01_Truck_Queue_on_E372_near_the_Polish_border_point_Hrebenne.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Paju~commonswiki",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1012465,
+    "sha256":  "05dd21900a3a987ae8e2d75d6c7f6a8cbd6091c487c267f9a08f8429f16a1409",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Telephoto shot of a line of trucks waiting outside. Real still animated: queue of trucks on E372 near Polish border; closed container terminal gate, brake lights in rain, wet asphalt NOT proven - line of waiting trucks exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2024-01_Truck_Queue_on_E372_near_the_Polish_border_point_Hrebenne.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Paju~commonswiki",
+                        "verdict":  "used",
+                        "why":  "Real still animated: queue of trucks on E372 near Polish border; closed container terminal gate, brake lights in rain, wet asphalt NOT proven - line of waiting trucks exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Quintin Soloviev",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

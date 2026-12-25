@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s3_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:01-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s3_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Old_pier_in_Stueng_Hav_District.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Old_pier_in_Stueng_Hav_District.jpg/1920px-Old_pier_in_Stueng_Hav_District.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Dmitry Makeev",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3258335,
+    "sha256":  "400aaa2a19fcdfe928061543d2d81a05d5882ad3c252bd380cc79186716b582c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Old narrow harbor pier with wooden pilings and disused warehouses. Real still animated: old pier with wooden pilings, Stueng Hav; disused warehouses, low tide, soft morning melancholy NOT proven - old narrow pier subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Old_pier_in_Stueng_Hav_District.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Dmitry Makeev",
+                        "verdict":  "used",
+                        "why":  "Real still animated: old pier with wooden pilings, Stueng Hav; disused warehouses, low tide, soft morning melancholy NOT proven - old narrow pier subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_River_Park_and_Pier_45,_46_in_Manhattan.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "MusikAnimal",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

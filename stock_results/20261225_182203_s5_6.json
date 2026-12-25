@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s5_6",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s5_6_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Arsk_national_footwear_factory_(2024-06-07)_05.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Arsk_national_footwear_factory_%282024-06-07%29_05.jpg/1920px-Arsk_national_footwear_factory_%282024-06-07%29_05.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Vyacheslav Kirillin",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  706972,
+    "sha256":  "43626b98b9ff055f03707dbf996750a0d2400f18e470d0cb4c3d7ec537a31b4f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Close-up detail of a conveyor line in a footwear factory. Real still animated: interior of Arsk national footwear factory 2024; conveyor line of canvas shoes and workers at sewing machines NOT proven - actual footwear factory subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Arsk_national_footwear_factory_(2024-06-07)_05.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Vyacheslav Kirillin",
+                        "verdict":  "used",
+                        "why":  "Real still animated: interior of Arsk national footwear factory 2024; conveyor line of canvas shoes and workers at sewing machines NOT proven - actual footwear factory subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks_edges.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Downtowngal",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

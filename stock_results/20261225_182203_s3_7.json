@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s3_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s3_7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Dock_Workers_(6524228777).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dock_Workers_%286524228777%29.jpg/1920px-Dock_Workers_%286524228777%29.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Jay Phagan",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1381813,
+    "sha256":  "67df8e506d6c3f139c6abe48be75db4451e7789e306dc4631180e870acf297a0",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Telephoto shot of three longshoremen in work clothes standing idle. Real still animated: dock workers standing at a port; three longshoremen idle at chain-link fence watching automated crane, dusty documentary light NOT proven - dockworkers subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Dock_Workers_(6524228777).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Jay Phagan",
+                        "verdict":  "used",
+                        "why":  "Real still animated: dock workers standing at a port; three longshoremen idle at chain-link fence watching automated crane, dusty documentary light NOT proven - dockworkers subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

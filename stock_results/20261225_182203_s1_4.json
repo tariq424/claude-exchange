@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s1_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:45:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s1_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Crane_lifts_container_from_vessel_%289551822%29.jpg/1920px-Crane_lifts_container_from_vessel_%289551822%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1949525,
+    "sha256":  "f527d5644b736d1665eeb525e0f9d862aa993465ec259d55c698f507a9cc72f7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle view of a whaleback cargo ship at dock. Real still animated: crane lifts a container from a vessel, US Army public domain; whaleback ship, truck trailer on hook, blurred dockworkers NOT proven - container hoisted over ship exact action. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+                        "verdict":  "used",
+                        "why":  "Real still animated: crane lifts a container from a vessel, US Army public domain; whaleback ship, truck trailer on hook, blurred dockworkers NOT proven - container hoisted over ship exact action"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

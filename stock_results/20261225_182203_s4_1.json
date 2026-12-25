@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s4_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:27-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s4_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+    "download_url":  "https://assets.mixkit.co/videos/4011/4011-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1541283,
+    "sha256":  "00f816eededb0053cb518ff7f49434ff306ff9ef2c91024ea41455cde9abcd4e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle view of a massive modern container ship loaded. Real video: cargo ship full of multi-colored containers at unloading dock with container cranes, blue sky; low water-level angle up towering hull and late sun shadows NOT proven - massive loaded container ship exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: cargo ship full of multi-colored containers at unloading dock with container cranes, blue sky; low water-level angle up towering hull and late sun shadows NOT proven - massive loaded container ship exact"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

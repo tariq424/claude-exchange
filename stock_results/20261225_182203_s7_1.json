@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s7_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:49:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s7_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_container_truck_in_Montreal_20260629.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/MSC_container_truck_in_Montreal_20260629.jpg/1920px-MSC_container_truck_in_Montreal_20260629.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "VynedJ",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2547437,
+    "sha256":  "68eef3badcb1e960292251ff864f13a806908e2a562e0ea9e52b17b641f96cb1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Slow tracking shot moving along the side. Real still animated: MSC shipping container on a truck, Montreal; slow tracking shot, highway blur, golden hour NOT proven - plain steel container on truck exact subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_container_truck_in_Montreal_20260629.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "VynedJ",
+                        "verdict":  "used",
+                        "why":  "Real still animated: MSC shipping container on a truck, Montreal; slow tracking shot, highway blur, golden hour NOT proven - plain steel container on truck exact subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_trucks_on_an_American_highway.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "futureatlas.com",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

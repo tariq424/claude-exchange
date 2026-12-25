@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s5_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s5_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Software_Developer_at_Work.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Software_Developer_at_Work.jpg/1920px-Software_Developer_at_Work.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Tsinkala",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  626952,
+    "sha256":  "518d8e92c5fd19682aee8b96cc1cc65681aaa6d67fa9943397c183f5a087b74d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Over-the-shoulder view of two engineers at a design office in California. Real still animated: software developer at work at a computer; two engineers over-shoulder, California glass office, 3D model of electronic device NOT proven - design-office computer work subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Software_Developer_at_Work.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Tsinkala",
+                        "verdict":  "used",
+                        "why":  "Real still animated: software developer at work at a computer; two engineers over-shoulder, California glass office, 3D model of electronic device NOT proven - design-office computer work subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Syced",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

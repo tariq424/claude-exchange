@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s5_11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:48:40-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s5_11_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Container_ships_on_Saigon_River.jpg/1920px-Container_ships_on_Saigon_River.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Syced",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3734062,
+    "sha256":  "281232e0f5e2c3bf6b19d7fc60a3467ff439e3a996a9d29df2f2dd86d38a317a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A world map made of small glowing dots connected by faint threads. FALLBACK download only: https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Syced",
+                        "verdict":  "used",
+                        "why":  "FALLBACK download only: https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Syced",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s0_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:45:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s0_5_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+    "download_url":  "https://assets.mixkit.co/videos/4012/4012-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1973455,
+    "sha256":  "09b5811ffb720834a0e4a3c3f15968ce492c035cd4dd67ecff45a3d5cafc623f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle view of a small harbor crane lifting. Real video: large blue harbor cranes unloading a cargo ship at dock (Mixkit, verified direct file); single wooden crate, workers steadying with lines, misty dawn NOT proven - modern container crane lift. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: large blue harbor cranes unloading a cargo ship at dock (Mixkit, verified direct file); single wooden crate, workers steadying with lines, misty dawn NOT proven - modern container crane lift"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Lifted_container_01.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Bengt Oberger",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s1_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:45:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s1_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Container_ships_on_Saigon_River.jpg/1920px-Container_ships_on_Saigon_River.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Syced",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3734062,
+    "sha256":  "281232e0f5e2c3bf6b19d7fc60a3467ff439e3a996a9d29df2f2dd86d38a317a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide flat sea horizon at dawn. Real still animated: container ships on Saigon River, CC0; flat sea horizon at dawn, distant silhouette, pale orange/blue sky NOT proven - ship on water at distance subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Syced",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container ships on Saigon River, CC0; flat sea horizon at dawn, distant silhouette, pale orange/blue sky NOT proven - ship on water at distance subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/arriving-at-the-thames-river-port-4493/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

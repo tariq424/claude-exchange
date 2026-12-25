@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s6_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:49:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s6_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Suez_Canal%2C_Suez%2C_Egypt.jpg/1920px-Suez_Canal%2C_Suez%2C_Egypt.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Vyacheslav Argenberg",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2250422,
+    "sha256":  "ab34a0aa74278c1a0641606d423fbaf1e021d6c4bde20952ee39260ea15ab64d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide establishing shot of a very large container ship passing through. FALLBACK download only: https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Vyacheslav Argenberg",
+                        "verdict":  "used",
+                        "why":  "FALLBACK download only: https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Vyacheslav Argenberg",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

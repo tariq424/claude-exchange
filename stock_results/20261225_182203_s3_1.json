@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s3_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:46:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s3_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Intermodal_Container_Door_Locking_System_-_Kolkata_2011-02-03_0361.JPG",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Intermodal_Container_Door_Locking_System_-_Kolkata_2011-02-03_0361.JPG/1920px-Intermodal_Container_Door_Locking_System_-_Kolkata_2011-02-03_0361.JPG",
+    "license":  "CC BY 3.0",
+    "licence":  "CC BY 3.0",
+    "attribution":  "Biswarup Ganguly",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1432835,
+    "sha256":  "fe90a0826a4f3a576b42b37821a6cd368daf6db2cf1fad173be22f4fcb687ef7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Close-up detail of a sealed container door with heavy locking rods. Real still animated: intermodal container door locking system close-up, Kolkata, CC BY 3.0 - sealed door locking rods subject exact; rubber gasket detail not separately proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Intermodal_Container_Door_Locking_System_-_Kolkata_2011-02-03_0361.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "Biswarup Ganguly",
+                        "verdict":  "used",
+                        "why":  "Real still animated: intermodal container door locking system close-up, Kolkata, CC BY 3.0 - sealed door locking rods subject exact; rubber gasket detail not separately proven"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Lifted_container_01.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Bengt Oberger",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

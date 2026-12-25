@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s4_6",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s4_6_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Container_storage_yard_in_Galena_Park%2C_TX.jpg/1920px-Container_storage_yard_in_Galena_Park%2C_TX.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Quintin Soloviev",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3022343,
+    "sha256":  "e08291c8414abf8515da9535f409da98faea65a78c075a06223156eec0ddb6e1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide establishing shot of a container yard with hundreds of stacked boxes. Real still animated: container storage yard, Galena Park TX, rows of stacked boxes; single truck between towering rows and geometric late shadows NOT proven - container yard exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Quintin Soloviev",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container storage yard, Galena Park TX, rows of stacked boxes; single truck between towering rows and geometric late shadows NOT proven - container yard exact"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

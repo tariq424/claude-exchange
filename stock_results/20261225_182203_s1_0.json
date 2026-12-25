@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:45:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s1_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Ideal_X.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ideal_X.jpg/1920px-Ideal_X.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Karsten Kunibert",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  479461,
+    "sha256":  "aa0dcbf17d6ed52764685ca6c8cce58eadf26afac2362d24acfe7685f5a2bc16",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low wide angle view of a converted 1950s tanker crossing. Real still animated: SS Ideal X, the actual 1956 converted tanker with steel trailers/containers on deck, public domain; crossing harbor and onshore cranes NOT proven - actual subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Ideal_X.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Karsten Kunibert",
+                        "verdict":  "used",
+                        "why":  "Real still animated: SS Ideal X, the actual 1956 converted tanker with steel trailers/containers on deck, public domain; crossing harbor and onshore cranes NOT proven - actual subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

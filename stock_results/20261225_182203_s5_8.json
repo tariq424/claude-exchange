@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_182203_s5_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T18:47:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_182203\\assets\\s5_8_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:M_V_GUARDO_Cargo_Hold_(10666529245).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/M_V_GUARDO_Cargo_Hold_%2810666529245%29.jpg/1920px-M_V_GUARDO_Cargo_Hold_%2810666529245%29.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Gary Todd",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1221303,
+    "sha256":  "a92608d183dd8f53760a3d958972a648b1f72edd3d54837d8dc9459e5681cdf1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Interior of a vast cargo ship hold. Real still animated: cargo hold interior of MV Guardo, CC0; endless corrugated container walls receding into darkness and shaft of light from hatch NOT proven - vast ship hold exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:M_V_GUARDO_Cargo_Hold_(10666529245).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Gary Todd",
+                        "verdict":  "used",
+                        "why":  "Real still animated: cargo hold interior of MV Guardo, CC0; endless corrugated container walls receding into darkness and shaft of light from hatch NOT proven - vast ship hold exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Quintin Soloviev",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}
