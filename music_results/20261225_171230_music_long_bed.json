@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_171230_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T17:19:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_171230\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162180,
+    "sha256":  "2e24fd7f53eda9a933194a0fd01b310d56a6cc2af8a6ab1ba9847dc23d3733c8",
+    "notes":  "Free library track (D1119; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3 Title: Echoes of Time by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Echoes of Time Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective ambient, soft piano/synth pads, slow; strings/low piano specifically not claimed. Claude decides include/exclude."
+}
