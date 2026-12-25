@@ -1,0 +1,48 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261224_210742_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T21:21:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261224_210742\\assets\\s0_2_stock.mp4",
+    "source":  "Pexels",
+    "clip_id":  "5028622",
+    "title":  "Database Storage of a Server",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1059915,
+    "sha256":  "230af7bbe3f75949f111afa0646ea316c23688f27b5b50f668524ad101b79db3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: low angle corridor dark idle server racks tiny status LEDs cold blue light. Segment from start offset in query item, trimmed/scaled to 1280x720 8s. Same proven Pexels server-racks clip used for both beats at different offsets; exact vast-hall/low-angle framing not proven - Claude decides include/exclude. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well",
+                        "verdict":  "used",
+                        "why":  "Real video. Pexels clip 5028622 \"Database Storage of a Server\" by ALL IZ Well, Pexels License (Free). Koda selected and judged this exact clip herself; helper placed it mechanically, no helper searching/QC/substitution. Query: low angle corridor dark idle server racks tiny status LEDs cold blue light. Segment from start offset in query item, trimmed/scaled to 1280x720 8s. Same proven Pexels server-racks clip used for both beats at different offsets; exact vast-hall/low-angle framing not proven - Claude decides include/exclude. Claude decides include/exclude."
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0404-CC).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "NOIRLab/NSF/AURA/T. Slovinsky",
+                        "verdict":  "rejected",
+                        "why":  "still image of server racks; real licence-free video preferred"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/mine/?page=30",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License (exact hallway clips checked Dec 22)",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact data-center hallway clips were Restricted/personal-only, not licence-free for YouTube"
+                    }
+                ]
+}
