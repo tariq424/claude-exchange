@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261224_213739_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-24T21:48:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261224_213739\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162204,
+    "sha256":  "be4a7509c9448abc8bef6232cac822d00bfe85c62a0e5b8a786bdfdb2054a5cd",
+    "notes":  "Free library track (D1094; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Digital%20Lemonade.mp3 Title: Digital Lemonade by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Digital Lemonade Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Claude decides include/exclude."
+}
