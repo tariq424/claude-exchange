@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_164628_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T16:55:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_164628\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482036,
+    "sha256":  "0a2e089f08378d770c722cdcbe94af99ab14d59d8108f72a30a289c719269f1a",
+    "notes":  "Free library track (D1117; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Failing%20Defense.mp3 Title: Failing Defense by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Failing Defense Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, horn blasts, strings, tribal drums, brass/percussion/strings; low piano not claimed. Claude decides include/exclude."
+}
