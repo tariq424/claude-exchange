@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_164628_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T16:53:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_164628\\assets\\s0_0_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1466632,
+    "sha256":  "7ab35df6141f078928b6b00e0a157a501fcdba921e3c9af3f09ce859839fdede",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial view of a vast dark data center at night. Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 8s; aerial view, night darkness, single faint-blue glowing rack and moonlight through skylights not proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 8s; aerial view, night darkness, single faint-blue glowing rack and moonlight through skylights not proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/discover/entering/",
+                        "source":  "Mixkit",
+                        "licence":  "per-clip, not verified for these",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "hacker-entering-data-center subject, wrong for idle dark racks; per-clip licence not verified"
+                    }
+                ]
+}
