@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_040608_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:21:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_040608\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg?width=1600",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Maksym Kozlenko",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2040040,
+    "sha256":  "c73ff3d98330bd8a4f9db5683ce78ba48f20d569a4eb73b215a3990d49ef5993",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Empty supermarket aisle with bare white shelves. Real 2020 Sydney supermarket empty shelves during toilet paper shortage, still animated; stray rolls on floor, bare white shelf colour and fluorescent detail not proven, no exact licence-free video found. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04_Empty_supermarket_shelves_during_toilet_paper_shortage_in_Sydney_due_to_Coronavirus_fears.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Maksym Kozlenko",
+                        "verdict":  "used",
+                        "why":  "Real 2020 Sydney supermarket empty shelves during toilet paper shortage, still animated; stray rolls on floor, bare white shelf colour and fluorescent detail not proven, no exact licence-free video found"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/photos/panic-buying",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/search?k=empty+grocery+shelf",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid stock licence",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://www.nlb.gov.sg/main/image-detail?cmsuuid=a4f03c7b-83d6-47c1-a1f1-89b62a5f48d5",
+                        "source":  "National Library Board Singapore",
+                        "licence":  "all rights reserved",
+                        "attribution":  "Sheryln Goh",
+                        "verdict":  "rejected",
+                        "why":  "all rights reserved, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Empty-Shelves-P1630832.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "citytransportinfo",
+                        "verdict":  "rejected",
+                        "why":  "empty shelves but toilet-paper aisle subject not proven; kept as download fallback only"
+                    }
+                ]
+}

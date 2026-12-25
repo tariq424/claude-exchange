@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_040608_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T04:22:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_040608\\assets\\s0_1_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1301081,
+    "sha256":  "648f0b5f56626c4d6634ffd01ff003874abca25252e34c4cfe578a67e7a52ff5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Massive server farm interior with rows of idle rack-mounted hardware. Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source); massive symmetrical wide perspective, cold blue LEDs and clean concrete floor not proven. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room filled with networking equipment and servers (Database Storage of a Server, 32s source); massive symmetrical wide perspective, cold blue LEDs and clean concrete floor not proven"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.pixtastock.com/footage/tags/blue%20indicators",
+                        "source":  "PIXTA",
+                        "licence":  "paid subscription",
+                        "attribution":  "PIXTA",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/customer-service-representatives-working-in-front-of-their-computers-8201290/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Kampus Production",
+                        "verdict":  "rejected",
+                        "why":  "wrong subject: call centre employees, no server racks"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo",
+                        "verdict":  "rejected",
+                        "why":  "close-up server units with LEDs, not massive wide rows; weaker fit than selected clip"
+                    }
+                ]
+}
