@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_233208_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T23:42:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_233208\\assets\\s0_0_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1414569,
+    "sha256":  "2c12bcbc647d257e5fdc00d8a6ea3da48e28a31aa128ed0b793e47c08181ba2f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Rows of dark unlit GPU servers inside a vast data center aisle. Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 12s; dark unlit GPU servers, vast aisle and cool blue distant-rack light not proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 12s; dark unlit GPU servers, vast aisle and cool blue distant-rack light not proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/uk/video/data-center-female-systems-administrator-walks-through-cabled-server-racks-using-a-laptop-studying-the-screen-and-talking-with-a-male-infrastructure-specialist-moving-hardware-on-a-trolley/2244273828",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-footage-of-an-amplifier-8994480/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Cecilia Fein",
+                        "verdict":  "rejected",
+                        "why":  "audio amplifier rack close-up, wrong subject, no data center aisle"
+                    },
+                    {
+                        "page_url":  "https://www.pixtastock.com/footage/tags/data%20processing%20center",
+                        "source":  "PIXTA",
+                        "licence":  "paid subscription",
+                        "attribution":  "PIXTA",
+                        "verdict":  "rejected",
+                        "why":  "paid, not licence-free"
+                    }
+                ]
+}

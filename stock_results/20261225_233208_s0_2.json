@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_233208_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T23:42:29-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261225_233208\\assets\\s0_2_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+    "download_url":  "https://videos.pexels.com/video-files/7140928/7140928-hd_1920_1080_24fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "MrColo / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.37,
+    "bytes":  890446,
+    "sha256":  "202b769edd900f4719120334801e669901030158fb27e314a7ee3ba5c4e21fbf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low-angle tracking shot drifting down a dim data center corridor past glowing server racks. Real video: server rack close-up with blue glowing light (Close-up of a CPU, MrColo); low-angle tracking down dim corridor, dark idle racks among active ones and cold-blue corridor not proven - close hardware detail only, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: server rack close-up with blue glowing light (Close-up of a CPU, MrColo); low-angle tracking down dim corridor, dark idle racks among active ones and cold-blue corridor not proven - close hardware detail only, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/uk/video/data-center-female-systems-administrator-walks-through-cabled-server-racks-using-a-laptop-studying-the-screen-and-talking-with-a-male-infrastructure-specialist-moving-hardware-on-a-trolley/2244273828",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "worker walking through racks fits shot but paid, not licence-free"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/blue-colored-cables-1085656/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Dima Krivoy",
+                        "verdict":  "rejected",
+                        "why":  "blue cables close-up, no aisle/racks glide; weaker fit than selected clip"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-shot-of-a-electronic-processor-7141174/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo",
+                        "verdict":  "rejected",
+                        "why":  "motherboard/processor close-up, no corridor or racks receding; weaker fit than selected clip"
+                    }
+                ]
+}
