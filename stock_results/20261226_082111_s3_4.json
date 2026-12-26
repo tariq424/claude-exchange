@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s3_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s3_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Form_4868,_2010,_with_pen_glasses_phone.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg/1920px-Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "MoneyBlogNewz / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1665085,
+    "sha256":  "14c59647d604c13ff9ec55044284331548e98f9cbd3b762a10b52b0615aa1ccb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: hands filling tax form. Real still animated: IRS Form 4868 with pen, glasses and phone, CC BY 2.0; hands sliding pen/calculator toward a blank form on a dining table NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Form_4868,_2010,_with_pen_glasses_phone.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "MoneyBlogNewz / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: IRS Form 4868 with pen, glasses and phone, CC BY 2.0; hands sliding pen/calculator toward a blank form on a dining table NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Tax_calculator.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Joe lope / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "calculator subject only, hands filling a form not proven - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Crypto_Currency_Tax_(Bitcoin_and_Calculator).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "edwinchuen",
+                        "verdict":  "rejected",
+                        "why":  "crypto/bitcoin tax subject, wrong for an IRS-form beat"
+                    }
+                ]
+}

@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s7_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:46-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s7_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/1920px-Capitol_at_Dusk_2.jpg",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "Martin Falbisoner / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1237454,
+    "sha256":  "f525cecd4e73b257db33957c3fb3261661bd06baaca5a9501ea23cd7034a161f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: united states capitol dusk. Real still animated: US Capitol at dusk from the eastern side, dome lit, CC BY-SA 3.0; reflecting pool mirror and lone foreground figure NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Martin Falbisoner / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: US Capitol at dusk from the eastern side, dome lit, CC BY-SA 3.0; reflecting pool mirror and lone foreground figure NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Dusk_at_U.S._Capitol,_Washington,_D.C..jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Carol M. Highsmith / Library of Congress",
+                        "verdict":  "rejected",
+                        "why":  "Capitol at dusk exact but 1024px source, lower resolution than chosen still - fallback only"
+                    }
+                ]
+}

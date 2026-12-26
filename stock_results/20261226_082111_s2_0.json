@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s2_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s2_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Documents_stacks_in_a_repository_at_The_National_Archives.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Documents_stacks_in_a_repository_at_The_National_Archives.jpg/1920px-Documents_stacks_in_a_repository_at_The_National_Archives.jpg",
+    "license":  "CC BY 3.0",
+    "licence":  "CC BY 3.0",
+    "attribution":  "The National Archives (United Kingdom)",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2110538,
+    "sha256":  "06688416f63ea47f260ea04167b0feca07b8da4239c814d4fd4dfbc8923dbd52",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: filing cabinets archive basement. Real still animated: rows of document stacks/shelving in a National Archives repository, CC BY 3.0; gray metal filing cabinets, dim basement, flickering fluorescent and open cabinets NOT proven, and no person is presented as Missing Participants - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Documents_stacks_in_a_repository_at_The_National_Archives.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "The National Archives (United Kingdom)",
+                        "verdict":  "used",
+                        "why":  "Real still animated: rows of document stacks/shelving in a National Archives repository, CC BY 3.0; gray metal filing cabinets, dim basement, flickering fluorescent and open cabinets NOT proven, and no person is presented as Missing Participants - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Filing_Cabinets.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "MarkBuckawicki / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "filing cabinets exact but low resolution and archive-basement rows not proven - fallback only"
+                    }
+                ]
+}

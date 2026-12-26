@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s6_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s6_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Man_holding_car_keys_in_front_of_a_car.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Man_holding_car_keys_in_front_of_a_car.jpg/1920px-Man_holding_car_keys_in_front_of_a_car.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Shixart1985 / Nenad Stojkovic / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  667386,
+    "sha256":  "2c37eac4c677065a92cc7e5d6bd0b3e3f808b1f21711a074529c6a67a132bea2",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: hands holding keys documents. Real still animated: hand holding car keys, CC BY 2.0; aging hands, retirement statement, kitchen counter and blurred homeowner NOT proven, and no person is presented as a named individual - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Man_holding_car_keys_in_front_of_a_car.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Shixart1985 / Nenad Stojkovic / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: hand holding car keys, CC BY 2.0; aging hands, retirement statement, kitchen counter and blurred homeowner NOT proven, and no person is presented as a named individual - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:A_hand_holds_a_set_of_keys.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Shixart1985 / Nenad Stojkovic / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "keys in hand exact but house keychain portrait, no documents - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Elderly_Man%27s_Hands_(7760356574).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Tony Alter",
+                        "verdict":  "rejected",
+                        "why":  "elderly hands exact but no keys or documents"
+                    }
+                ]
+}

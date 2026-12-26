@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s0_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s0_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/9/90/United_States_House_of_Representatives_chamber.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "United States House of Representatives / Office of the Speaker",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1616633,
+    "sha256":  "c3c727f94c03ae276fcde87bff50bc66d9b7edd0527570f45c56f8511ecdfe5d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: empty parliament hall podium. Real still animated: actual United States House of Representatives chamber, public domain, 1080x566 source; empty chamber, low angle to speaker podium, column of light and dust NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:United_States_House_of_Representatives_chamber.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "United States House of Representatives / Office of the Speaker",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual United States House of Representatives chamber, public domain, 1080x566 source; empty chamber, low angle to speaker podium, column of light and dust NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Scottish_Parliament_Debating_Chamber_3.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Colin / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "empty parliament chamber exact in form but Scottish Parliament, wrong country - fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/photos/house-of-representatives-chambers",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "empty US House chamber fits but paid stock, not licence-free"
+                    }
+                ]
+}

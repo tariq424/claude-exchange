@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s4_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:43:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s4_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg/1920px-Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Sarah Stierch (Missvain) / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3700906,
+    "sha256":  "04d4807459ed26f7b625b3865f0c49de23650b89842fda1a91c8d4a5a59dacdf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: supermarket worker stocking shelves. Real still animated: supermarket condiment aisle at shelf level, Grocery Outlet, CC0; young worker stacking cans, pay stub/phone in pocket and low angle NOT proven - no licence-free worker-stocking clip found in the lists worked, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Sarah Stierch (Missvain) / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: supermarket condiment aisle at shelf level, Grocery Outlet, CC0; young worker stacking cans, pay stub/phone in pocket and low angle NOT proven - no licence-free worker-stocking clip found in the lists worked, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Fresh_produce_shelves_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Wilfredo Rodriguez (Wilfredor) / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "supermarket shelves exact but produce, no worker or cans - fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/supermarket-empty-shelves-3929080/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "CityXcape / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "real supermarket shelves video but empty shelves, no worker stocking - wrong action for this beat"
+                    }
+                ]
+}

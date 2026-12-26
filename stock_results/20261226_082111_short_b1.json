@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:42:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Airmail_envelopes.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Airmail_envelopes.jpg/1920px-Airmail_envelopes.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "SarKaLay / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1117841,
+    "sha256":  "c5df7e2ed7060371bc93f07d18cb18929d86bd82b3e4ef0bb03ee6d72301d05c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: unopened envelopes desk night. Real still animated: airmail envelopes close-up, CC0; cluttered desk at night, reading lamp, hand on 401(k) envelope and retirement statements NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Airmail_envelopes.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "SarKaLay / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: airmail envelopes close-up, CC0; cluttered desk at night, reading lamp, hand on 401(k) envelope and retirement statements NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Lloyd_George_envelopes_in_box.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Whispyhistory / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "envelopes in a historical box, not a desk at night - fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid envelope/desk footage in search list, not licence-free - skipped"
+                    }
+                ]
+}

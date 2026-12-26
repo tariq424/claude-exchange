@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:42:49-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\short_b3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WallCalendar.jpg/1920px-WallCalendar.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Claudio Elias / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  927927,
+    "sha256":  "637539532d178546f01b1d8cd02c111f0135b0877f62ed0ccf618c647f71a5a8",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: calendar kitchen wall. Real still animated: paper wall calendar, public domain; kitchen wall, empty month, red pen, reading glasses and government letter NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Claudio Elias / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: paper wall calendar, public domain; kitchen wall, empty month, red pen, reading glasses and government letter NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Manual_scrollable_wooden_wall_calendar.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Amitbalani / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "wooden perpetual calendar, not a paper month calendar in a kitchen - fallback only"
+                    }
+                ]
+}

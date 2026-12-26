@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_082111_s0_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:42:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\s0_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:2016-12-03_19_47_44_View_west_along_the_East_Colonnade_in_the_White_House_in_Washington,_D.C..jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2016-12-03_19_47_44_View_west_along_the_East_Colonnade_in_the_White_House_in_Washington%2C_D.C..jpg/1920px-2016-12-03_19_47_44_View_west_along_the_East_Colonnade_in_the_White_House_in_Washington%2C_D.C..jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Famartin / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1785547,
+    "sha256":  "371ccbbab72af102466968a6cb2f39c26bf587001c1e9b7bf19207f4ba033826",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: white house corridor. Real still animated: actual White House East Colonnade corridor looking west, evening 2016, CC BY-SA 4.0; empty polished corridor outside the Oval Office specifically, single flag and golden-hour floor reflections NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2016-12-03_19_47_44_View_west_along_the_East_Colonnade_in_the_White_House_in_Washington,_D.C..jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Famartin / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual White House East Colonnade corridor looking west, evening 2016, CC BY-SA 4.0; empty polished corridor outside the Oval Office specifically, single flag and golden-hour floor reflections NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Valerie_Jarrett_in_the_West_Wing_corridor.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Pete Souza / White House",
+                        "verdict":  "rejected",
+                        "why":  "real West Wing corridor outside Oval Office but two named people in frame, not empty - fallback only"
+                    }
+                ]
+}
