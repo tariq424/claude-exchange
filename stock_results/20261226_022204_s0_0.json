@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_022204_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T02:45:57-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_022204\\assets\\s0_0_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1301081,
+    "sha256":  "648f0b5f56626c4d6634ffd01ff003874abca25252e34c4cfe578a67e7a52ff5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Rows of dark server racks in a vast data center aisle. Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 0s; vast aisle, amber indicator lights, cold blue ambient and empty/silent wide establishing framing not proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 0s; vast aisle, amber indicator lights, cold blue ambient and empty/silent wide establishing framing not proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "cold aisle/dark server racks fit but licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid data-center footage in search list, not licence-free - skipped"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/mine/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License (exact hallway clips checked Dec 22)",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact data-center hallway clips were Restricted/personal-only, not licence-free for YouTube"
+                    }
+                ]
+}
