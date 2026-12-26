@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261225_235208_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:03:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_235208\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2324558,
+    "sha256":  "ded5c7aac7df3284a3ef53cbb9136042388c97a86d7f6405d3895790435138b3",
+    "notes":  "Free library track (D1131; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3 Title: Heartbreaking by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Heartbreaking Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective calming piano underscore, slow and steady under narrator; pads, electric piano and brushed drums not claimed. Claude decides include/exclude."
+}
