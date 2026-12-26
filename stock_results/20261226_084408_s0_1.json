@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_084408_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T08:54:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_084408\\assets\\s0_1_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.57,
+    "bytes":  1232349,
+    "sha256":  "51596d8c5210aeba6f99b1b066019e8705beeb6987f561cf5514003b04a5c019",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A wide establishing shot of a cavernous data center aisle receding into darkness, rows of expensive server racks stretching far into the distance with only occasional blinking LEDs breaking the gloom, volumetric haze in the air. Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 22s; wide cavernous aisle receding into darkness, only occasional blinking LEDs and volumetric haze not proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room rows filled with networking equipment and servers (Database Storage of a Server, 32s source), segment from 22s; wide cavernous aisle receding into darkness, only occasional blinking LEDs and volumetric haze not proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "cold aisle/dark server racks fit but licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/mine/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License (exact hallway clips checked Dec 22)",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact data-center hallway clips were Restricted/personal-only, not licence-free for YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.ae/detail/video/data-center-cyber-security-holographic-padlock-shield-in-stock-footage/2307198538",
+                        "source":  "Getty Images",
+                        "licence":  "paid royalty-free",
+                        "attribution":  "Phynart Studio / Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "corridor between tall server racks fits but paid stock, not licence-free"
+                    }
+                ]
+}
