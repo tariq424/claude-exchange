@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s3_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:40-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s3_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:London-Docklands,_Thames_%26_Galleons_Point.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/London-Docklands%2C_Thames_%26_Galleons_Point.jpg/1920px-London-Docklands%2C_Thames_%26_Galleons_Point.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Kleon3",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1497219,
+    "sha256":  "0857ba04af025986d16cf979f659464187367095bb8ebd060d53c084112c9a52",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide shot of historic London dock buildings along the Thames. Real still animated: London Docklands and Thames at Galleons Point, CC BY-SA 4.0; historic brick warehouses, empty quays, dusk wet cobblestones NOT proven - actual London docks on Thames. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:London-Docklands,_Thames_%26_Galleons_Point.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Kleon3",
+                        "verdict":  "used",
+                        "why":  "Real still animated: London Docklands and Thames at Galleons Point, CC BY-SA 4.0; historic brick warehouses, empty quays, dusk wet cobblestones NOT proven - actual London docks on Thames"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s6_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:13:50-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s6_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_container_truck_in_Montreal_20260629.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/MSC_container_truck_in_Montreal_20260629.jpg/1920px-MSC_container_truck_in_Montreal_20260629.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "VynedJ",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2547437,
+    "sha256":  "68eef3badcb1e960292251ff864f13a806908e2a562e0ea9e52b17b641f96cb1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle looking up at weathered steel shipping container on flatbed. Real still animated: weathered MSC steel container alone on a truck, Montreal, CC BY 4.0; flatbed on dock at dusk with harbor cranes NOT proven - plain steel box on truck exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_container_truck_in_Montreal_20260629.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "VynedJ",
+                        "verdict":  "used",
+                        "why":  "Real still animated: weathered MSC steel container alone on a truck, Montreal, CC BY 4.0; flatbed on dock at dusk with harbor cranes NOT proven - plain steel box on truck exact"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

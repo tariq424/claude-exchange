@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s0_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:09:56-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s0_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores_ny_1912.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Stevedores_ny_1912.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Lewis Hine",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  883606,
+    "sha256":  "1cd5e3a9cd4abf971830c78aa0021dbe66182f027bb865013d1fcce8b5311d25",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Wide shot of longshoremen on a 1950s dock hauling ropes. Real still animated: Lewis Hine stevedores on a New York dock ca.1912, public domain; 1950s date, hauling ropes and crates toward cargo ship NOT proven - break-bulk longshoremen exact subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores_ny_1912.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Lewis Hine",
+                        "verdict":  "used",
+                        "why":  "Real still animated: Lewis Hine stevedores on a New York dock ca.1912, public domain; 1950s date, hauling ropes and crates toward cargo ship NOT proven - break-bulk longshoremen exact subject"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

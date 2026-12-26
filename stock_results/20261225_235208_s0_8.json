@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s0_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:07-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s0_8_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Kanda_container.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kanda_container.jpg/1920px-Kanda_container.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "OiMax",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1583030,
+    "sha256":  "d1bf8c0216cacc02cb851e5fc9bf3008834e05e791a53a30388f3496c13d9334",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Close side view of an old steel truck trailer. Real still animated: 40 ft container on skeleton trailer chassis side view, Kanda Tokyo, CC BY 2.0; old trailer, dock beside moored ship, evening light NOT proven - steel box on trailer chassis. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Kanda_container.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "OiMax",
+                        "verdict":  "used",
+                        "why":  "Real still animated: 40 ft container on skeleton trailer chassis side view, Kanda Tokyo, CC BY 2.0; old trailer, dock beside moored ship, evening light NOT proven - steel box on trailer chassis"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

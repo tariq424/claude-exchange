@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s1_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:16-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s1_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Container_storage_yard_in_Galena_Park%2C_TX.jpg/1920px-Container_storage_yard_in_Galena_Park%2C_TX.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Quintin Soloviev",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3022343,
+    "sha256":  "e08291c8414abf8515da9535f409da98faea65a78c075a06223156eec0ddb6e1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: High angle looking down at rows of mismatched shipping containers. Real still animated: container storage yard rows of stacked boxes, Galena Park TX, CC BY 4.0; mismatched heights/lengths, uneven stacking, hazy sun NOT proven - rows of containers. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_storage_yard_in_Galena_Park,_TX.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Quintin Soloviev",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container storage yard rows of stacked boxes, Galena Park TX, CC BY 4.0; mismatched heights/lengths, uneven stacking, hazy sun NOT proven - rows of containers"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

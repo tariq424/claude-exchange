@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s4_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:11:07-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s4_5_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+    "download_url":  "https://assets.mixkit.co/videos/4445/4445-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  2535546,
+    "sha256":  "8596a02cf647795af426582d480200c4966464c7fc0790db7c2d1c5a0be3c35b",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial view of dozens of shipping containers being loaded at Asian port. Real video: top view of Tokyo cargo port, gantry cranes and stacked containers; dozens being loaded and hazy morning NOT separately proven - aerial Asian port loading exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: top view of Tokyo cargo port, gantry cranes and stacked containers; dozens being loaded and hazy morning NOT separately proven - aerial Asian port loading exact"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

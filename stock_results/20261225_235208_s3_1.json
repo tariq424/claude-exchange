@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s3_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:34-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s3_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_River_Park_and_Pier_45,_46_in_Manhattan.JPG",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pier_40_Hudson_River_Park_and_Pier_45%2C_46_in_Manhattan.JPG/1920px-Pier_40_Hudson_River_Park_and_Pier_45%2C_46_in_Manhattan.JPG",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "MusikAnimal",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2306419,
+    "sha256":  "98f29ffcf950be5a9c219de29b21e93a0e4ac2a9e0ac5aa234a0551ddec50491",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: High angle looking down at abandoned wooden piers along the Hudson. Real still animated: Pier 40 and Piers 45/46 Hudson River Manhattan, CC BY-SA 4.0; abandoned wooden piers, weathered pilings, grey overcast NOT proven - actual Manhattan Hudson piers. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_River_Park_and_Pier_45,_46_in_Manhattan.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "MusikAnimal",
+                        "verdict":  "used",
+                        "why":  "Real still animated: Pier 40 and Piers 45/46 Hudson River Manhattan, CC BY-SA 4.0; abandoned wooden piers, weathered pilings, grey overcast NOT proven - actual Manhattan Hudson piers"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s1_10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:25-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s1_10_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Crane_lifts_container_from_vessel_%289551822%29.jpg/1920px-Crane_lifts_container_from_vessel_%289551822%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1949525,
+    "sha256":  "f527d5644b736d1665eeb525e0f9d862aa993465ec259d55c698f507a9cc72f7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Close detail of a twistlock mechanism of a dockside crane locking. Real still animated: crane lifts container from vessel, US Army public domain; twistlock/corner-casting close detail NOT proven - crane engaging and lifting box. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+                        "verdict":  "used",
+                        "why":  "Real still animated: crane lifts container from vessel, US Army public domain; twistlock/corner-casting close detail NOT proven - crane engaging and lifting box"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

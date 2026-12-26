@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s1_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T00:10:11-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s1_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Lifted_container_01.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lifted_container_01.jpg/1920px-Lifted_container_01.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Bengt Oberger",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2208496,
+    "sha256":  "c23d8e7131b200cc8b0789f8c718edbda5a31a0d9e59958def93c4219aab35da",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle looking up at a truck trailer box being lifted. Real still animated: shipping container lifted suspended by crane, CC BY-SA 4.0; trailer box off chassis with wheels below and morning light NOT proven - box being lifted exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Lifted_container_01.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Bengt Oberger",
+                        "verdict":  "used",
+                        "why":  "Real still animated: shipping container lifted suspended by crane, CC BY-SA 4.0; trailer box off chassis with wheels below and morning light NOT proven - box being lifted exact"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

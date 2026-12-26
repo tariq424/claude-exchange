@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s5_5",
+    "status":  "error",
+    "delivered_at":  "2026-12-26T00:13:43-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s5_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:A_display_of_Bananas,_Pineapples_and_Lemons_at_a_local_grocery_store_in_Palapye,Botswana.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/4/44/A_display_of_Bananas%2C_Pineapples_and_Lemons_at_a_local_grocery_store_in_Palapye%2CBotswana.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Olgatladi2020",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle looking up at a supermarket produce aisle fully stocked with bananas. Real still animated: display of bananas pineapples and lemons at a grocery store, CC BY-SA 4.0; supermarket produce aisle, fluorescent light, shopper reaching NOT proven - stocked bananas exact | ERROR download failed after retries https://upload.wikimedia.org/wikipedia/commons/4/44/A_display_of_Bananas%2C_Pineapples_and_Lemons_at_a_local_grocery_store_in_Palapye%2CBotswana.jpg. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:A_display_of_Bananas,_Pineapples_and_Lemons_at_a_local_grocery_store_in_Palapye,Botswana.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Olgatladi2020",
+                        "verdict":  "used",
+                        "why":  "Real still animated: display of bananas pineapples and lemons at a grocery store, CC BY-SA 4.0; supermarket produce aisle, fluorescent light, shopper reaching NOT proven - stocked bananas exact | ERROR download failed after retries https://upload.wikimedia.org/wikipedia/commons/4/44/A_display_of_Bananas%2C_Pineapples_and_Lemons_at_a_local_grocery_store_in_Palapye%2CBotswana.jpg"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}

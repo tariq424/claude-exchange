@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_235208_s0_1",
+    "status":  "error",
+    "delivered_at":  "2026-12-26T00:09:52-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261225_235208\\\\assets\\\\s0_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing,_Port_Newark,_1957_(7312751706).jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/3/3f/Malcolm_McLean_at_railing%2C_Port_Newark%2C_1957_%287312751706%29.jpg",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Maersk Line",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle looking up at a lone shipping executive. Real still animated: Malcolm McLean himself at railing, Port Newark, 1957, CC BY-SA 2.0 (small 516px source, low_res_ok); low angle, 1950s overcoat and hat, tanker and cranes behind NOT proven - actual named man at actual port | ERROR download failed after retries https://upload.wikimedia.org/wikipedia/commons/3/3f/Malcolm_McLean_at_railing%2C_Port_Newark%2C_1957_%287312751706%29.jpg. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing,_Port_Newark,_1957_(7312751706).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Maersk Line",
+                        "verdict":  "used",
+                        "why":  "Real still animated: Malcolm McLean himself at railing, Port Newark, 1957, CC BY-SA 2.0 (small 516px source, low_res_ok); low angle, 1950s overcoat and hat, tanker and cranes behind NOT proven - actual named man at actual port | ERROR download failed after retries https://upload.wikimedia.org/wikipedia/commons/3/3f/Malcolm_McLean_at_railing%2C_Port_Newark%2C_1957_%287312751706%29.jpg"
+                    },
+                    {
+                        "verdict":  "rejected",
+                        "source":  "Getty Images",
+                        "page_url":  "https://www.gettyimages.com/",
+                        "why":  "paid or licence not proven free for commercial use - rejected by Koda, not downloaded",
+                        "attribution":  "Getty contributor",
+                        "licence":  "paid/unknown"
+                    }
+                ]
+}
