@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_125557_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T13:09:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_125557\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/1920px-Racks_Amravati_Data_Center.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "PiDatacenters / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  4718804,
+    "sha256":  "b1e190e2b90c054b261900d920e3ab6f6f7da77dc5b8a4293b1f961983075b58",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A dimly lit data center aisle stretching into darkness. Real still animated with dark blue-green grade and slow push-in: wide data-center aisle at Pi Data Centers Amravati, server racks both sides receding, polished floor reflection, CC BY-SA 4.0; original photo is brightly lit, so dim-into-darkness mood is from the grade, and faint blinking indicator lights are NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "PiDatacenters / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated with dark blue-green grade and slow push-in: wide data-center aisle at Pi Data Centers Amravati, server racks both sides receding, polished floor reflection, CC BY-SA 4.0; original photo is brightly lit, so dim-into-darkness mood is from the grade, and faint blinking indicator lights are NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact bluish data-center hallway video, 14s, but free download is 720p personal-use only under Restricted License - not licence-free for commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "real server-room rows video but bright small room, not a dim wide aisle, and already used today for three same-subject beats (20261226_022204, 20261226_051657, 20261226_084408)"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_07.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "SimonWaldherr / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "clean server aisle exact in form but bright white cabinets and bright door at end - opposite of dimly lit into darkness"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Fleshas / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dim blue rack rows receding but one-sided dated tower servers, no aisle/floor reflection - fallback only"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "dark server racks listed but licence not clearly licence-free for commercial use"
+                    }
+                ]
+}
