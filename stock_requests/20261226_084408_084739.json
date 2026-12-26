@@ -1,0 +1,29 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261226_084408_084739",
+ "created_at": "2026-12-26T08:47:39",
+ "job_id": "20261226_084408",
+ "requests": [
+  {
+   "request_id": "20261226_084408_s0_1",
+   "beat": "s0_1",
+   "kind": "explainer",
+   "query": "A wide establishing shot of a cavernous data center aisle receding",
+   "shot": "A wide establishing shot of a cavernous data center aisle receding into darkness, rows of expensive server racks stretching far into the distance with only occasional blinking LEDs breaking the gloom, volumetric haze in the air",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of A wide establishing shot of a cavernous data center aisle receding that allows commercial use.",
+   "people_allowed": true,
+   "context": "of the day. Even when these GPUs do find work, a poorly matched workload can",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261226_084408\\assets\\s0_1_stock.mp4",
+   "batch": "20261226_084408_084739",
+   "sent_at": 1798292859.5058408
+  }
+ ]
+}
