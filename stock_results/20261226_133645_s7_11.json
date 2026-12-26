@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s7_11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:15:49-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s7_11_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cute-couple-watching-a-movie-on-a-sofa-4858/",
+    "download_url":  "https://assets.mixkit.co/videos/4858/4858-720.mp4",
+    "license":  "Mixkit Free License",
+    "licence":  "Mixkit Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  947032,
+    "sha256":  "4f5a5a78f9ccb3e09e12bc08222ffca6d9d18c0261f28d21a11173fc6665b814",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: home living room laptop. Real video: couple watching a movie on a sofa at home (Mixkit Free License); older laptop playing video, modern tablet streaming the same file and minimalist home theatre setup NOT proven - living-room watching subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cute-couple-watching-a-movie-on-a-sofa-4858/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: couple watching a movie on a sofa at home (Mixkit Free License); older laptop playing video, modern tablet streaming the same file and minimalist home theatre setup NOT proven - living-room watching subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-eats-watching-television-on-a-rainy-night-26091/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "home watching exact in setting but television and eating, no laptop - fallback only"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/couple-watching-green-screen-tv-and-eating-popcorn-5398/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "couple watching TV fits but Restricted License, personal use only"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/laptop-setup-28400001/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels contributor",
+                        "verdict":  "rejected",
+                        "why":  "laptop setup subject but every direct file variant tried returned 404 - download route failed"
+                    }
+                ]
+}

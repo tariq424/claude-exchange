@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_short_b2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:14:53-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\short_b2_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/close-up-shot-of-a-electronic-processor-7141174/",
+    "download_url":  "https://videos.pexels.com/video-files/7141174/7141174-hd_1920_1080_24fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "MrColo / Pexels",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1155436,
+    "sha256":  "96239702308f972cbb2c55f266d2e057fbcaf74a27f14890c598c425aeb5f3c1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: cpu processor circuit board. Real video: detailed computer motherboard close-up with glowing LEDs highlighting circuitry (Close Up Shot of a Electronic Processor, MrColo, 12s source, Pexels License), cropped portrait; green board, central processor chip, golden pins and capacitors/resistors specifically NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-shot-of-a-electronic-processor-7141174/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: detailed computer motherboard close-up with glowing LEDs highlighting circuitry (Close Up Shot of a Electronic Processor, MrColo, 12s source, Pexels License), cropped portrait; green board, central processor chip, golden pins and capacitors/resistors specifically NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "CPU close-up exact in subject but server-unit framing, weaker board detail - fallback only"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/chipset-close-up-view-101098/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "chipset close-up in list but neighbouring results were blurred motherboard / conductive-pen repair shots and no verified direct file was returned"
+                    }
+                ]
+}

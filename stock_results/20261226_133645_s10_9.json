@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s10_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:16:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s10_9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/man-using-augmented-reality-glasses-268/",
+    "download_url":  "https://assets.mixkit.co/videos/268/268-720.mp4",
+    "license":  "Mixkit Free License",
+    "licence":  "Mixkit Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1377964,
+    "sha256":  "55fbf8966f4a6d613fb3cc5ee3564b2371df7db618ab76b5fd9c2c7b140c69a9",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: augmented reality glasses. Real video: man using augmented reality glasses (Mixkit Free License); sleek glasses alone on a reflective black table with soft studio lighting NOT proven - AR glasses subject exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-using-augmented-reality-glasses-268/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: man using augmented reality glasses (Mixkit Free License); sleek glasses alone on a reflective black table with soft studio lighting NOT proven - AR glasses subject exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-wearing-augmented-reality-glasses-in-an-apartment-266/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "AR glasses in an apartment exact in subject, second choice - fallback only"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-woman-wearing-sci-fi-vr-glasses-and-a-51209/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "sci-fi VR headset, not augmented reality glasses"
+                    }
+                ]
+}

@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_short_b4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:15:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\short_b4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:La_Sorbonne,_rue_des_%C3%89coles,_Paris_29_May_2017.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/La_Sorbonne%2C_rue_des_%C3%89coles%2C_Paris_29_May_2017.jpg/1920px-La_Sorbonne%2C_rue_des_%C3%89coles%2C_Paris_29_May_2017.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "xiquinhosilva / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1321493,
+    "sha256":  "80b0cea5c7098fb55e617a31c2906e2d84794086d5fa586b6c4b21c6e37284d3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: french university building stone facade with students walking. Real still animated: La Sorbonne stone facade on rue des Ecoles, Paris, photographed 29 May 2017, 6016x4016 source, CC BY 2.0; students walking and the 1990s French university computer lab in the shot description NOT proven - this answers the query subject (French university stone facade), honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:La_Sorbonne,_rue_des_%C3%89coles,_Paris_29_May_2017.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "xiquinhosilva / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: La Sorbonne stone facade on rue des Ecoles, Paris, photographed 29 May 2017, 6016x4016 source, CC BY 2.0; students walking and the 1990s French university computer lab in the shot description NOT proven - this answers the query subject (French university stone facade), honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Place_et_chapelle_de_la_Sorbonne_%C3%A0_Paris.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Arnaud 25 / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "Sorbonne place and chapel exact in subject but 640x480 source - fallback only"
+                    }
+                ]
+}

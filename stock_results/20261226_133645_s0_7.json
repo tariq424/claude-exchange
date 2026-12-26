@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s0_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:15:33-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s0_7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fiber_optic_illuminated.jpg/1920px-Fiber_optic_illuminated.jpg",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "Hustvedt / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  682348,
+    "sha256":  "54c4aa94511f683a41fd110f8ddfa440c8e822824b7c492002b12ed6d6b5bf78",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: fiber optic light strands. Real still animated: illuminated fiber optic strands, 2598x1628 source, CC BY-SA 3.0; extreme macro glass threads with cyan/magenta streams specifically NOT proven - fiber-optic light subject exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Hustvedt / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: illuminated fiber optic strands, 2598x1628 source, CC BY-SA 3.0; extreme macro glass threads with cyan/magenta streams specifically NOT proven - fiber-optic light subject exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/optic-fiber-glowing-blue-14886/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact glowing optic fiber video but free download is personal-use only under Restricted License - not licence-free for commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/close-up-of-fiber-optics-in-a-server-room-47050/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "fiber optics close-up video, 21s, but 720p free download is personal use only under Restricted License"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/vibrant-fiber-optic-light-display-40016799/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Nicola Narracci / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "exact colorful fiber optic lights video, 10s 1920x1080, but every direct file variant tried returned 404 - download route failed, still delivered instead"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Google_-_fiber_optic_light_sculpture.PNG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Lisasbabysister / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "fiber optic light sculpture exact but portrait 360x640 - fallback only"
+                    }
+                ]
+}

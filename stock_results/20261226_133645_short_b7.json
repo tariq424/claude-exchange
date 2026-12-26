@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T14:15:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\short_b7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Packard_Bell_Multimedia_D160.jpg",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/e/e0/Packard_Bell_Multimedia_D160.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "(the real)ReCreate / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  575048,
+    "sha256":  "8dfd58a27f946aaef767d45535fee18c5373e595dc6028262f180be63fb82103",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: old CRT monitor screen with file transfer progress bar. Real still animated: 1995 Packard Bell Multimedia D160 desktop with bulky CRT monitor, portrait 932x1490, CC0; early-2000s bedroom, frozen movie scene, half-filled progress bar, tangled cables and hands on keyboard NOT proven - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Packard_Bell_Multimedia_D160.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "(the real)ReCreate / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: 1995 Packard Bell Multimedia D160 desktop with bulky CRT monitor, portrait 932x1490, CC0; early-2000s bedroom, frozen movie scene, half-filled progress bar, tangled cables and hands on keyboard NOT proven - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:IBM_PC_GEM.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Rolf Hartmann (Erkaha) / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "CRT monitor exact but 1980s IBM PC running GEM, wrong era for early-2000s bedroom - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:SCO_office_interior_Watford_England_July_1997.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Jonathan Schilling / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "1997 office interior with CRT monitors exact in era but an office worker scene, not a bedroom download"
+                    }
+                ]
+}
