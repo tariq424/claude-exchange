@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_082111_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:28:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\music_short_hook.mp3",
+    "duration_sec":  19.85,
+    "bytes":  478228,
+    "sha256":  "d84d9ca90a6ad3a6aca0edd3dfd2485e35cd931dbd06b7147e32951be082280e",
+    "notes":  "Free library track (D1200; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3 Title: Five Armies by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Five Armies Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic epic orchestral opener, big giant building piece with brass horns trumpets trombones and percussion, last 20s of the 156s track so the cue ends on its soaring brass ending; choir pads not claimed. Claude decides include/exclude."
+}
