@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_082111_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T09:23:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_082111\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  614668,
+    "sha256":  "f6d0f4df4eed7bafd91099f5e211f6bc71d3210feff210b83e66ab8246bb1aae",
+    "notes":  "Free library track (D1199; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Truth%20of%20the%20Legend.mp3 Title: Truth of the Legend by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Truth of the Legend Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic epic orchestral opener, solo voice with small choir and giant percussion section plus brass and synth, first 20s; clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
