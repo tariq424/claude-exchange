@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261225_233208_233526",
+ "created_at": "2026-12-25T23:35:26",
+ "job_id": "20261225_233208",
+ "requests": [
+  {
+   "request_id": "20261225_233208_s0_0",
+   "beat": "s0_0",
+   "kind": "explainer",
+   "query": "Rows of dark unlit GPU servers inside a vast data center aisle",
+   "shot": "Rows of dark, unlit GPU servers inside a vast data center aisle, cool blue ambient light from distant racks, wide shot",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Rows of dark unlit GPU servers inside a vast data center aisle that allows commercial use.",
+   "people_allowed": true,
+   "context": "with underused GPUs are already eyeing a switch to a new platform within a year.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261225_233208\\assets\\s0_0_stock.mp4",
+   "batch": "20261225_233208_233526",
+   "sent_at": 1798259726.8424397
+  },
+  {
+   "request_id": "20261225_233208_s0_2",
+   "beat": "s0_2",
+   "kind": "explainer",
+   "query": "Low-angle tracking shot drifting down",
+   "shot": "Low-angle tracking shot drifting down a dim data center corridor past glowing server racks, emphasizing dark idle racks among active ones, cold blue tones",
+   "orient": "landscape",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of Low-angle tracking shot drifting down that allows commercial use.",
+   "people_allowed": true,
+   "context": "Our take: the real market isn't just reselling compute\u2014it's the churn of buyers who bought",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs_branch\\20261225_233208\\assets\\s0_2_stock.mp4",
+   "batch": "20261225_233208_233526",
+   "sent_at": 1798259726.8424397
+  }
+ ]
+}
