@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_125557_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T13:01:19-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_125557\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162212,
+    "sha256":  "45bcb3a558c6b2d6d81e43ce9c526b0bf168334e23509d49be34de3dc435b216",
+    "notes":  "Free library track (D1202; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3 Title: Carefree by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Carefree Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy groove, warm synths/keys, unobtrusive and steady under narrator, 90s; soft four-on-the-floor specifically, ambient textures and slow cello not claimed. Claude decides include/exclude."
+}
