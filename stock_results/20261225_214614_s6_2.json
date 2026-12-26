@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s6_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:11:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s6_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Ships_waiting_to_cross_the_Suez_Canal_anchored_north_of_Port_Said_(new_images),_Egypt.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ships_waiting_to_cross_the_Suez_Canal_anchored_north_of_Port_Said_%28new_images%29%2C_Egypt.jpg/1920px-Ships_waiting_to_cross_the_Suez_Canal_anchored_north_of_Port_Said_%28new_images%29%2C_Egypt.jpg",
+    "license":  "Copernicus Sentinel data terms (attribution required)",
+    "licence":  "Copernicus Sentinel data terms (attribution required)",
+    "attribution":  "Contains modified Copernicus Sentinel data 2021",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2392559,
+    "sha256":  "d528680f052ee5677d98d297888541f149d60a2e3667c3e6392e5882ba8f0bd7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A long line of cargo ships waiting to enter a port beyond a harbor breakwater, still water, early morning haze, wide sho. Real still animated: 110+ ships anchored waiting to transit Suez Canal, Copernicus Sentinel-1 radar 25 Mar 2021, attribution required; breakwater, still water, morning haze NOT proven (satellite radar view) - waiting-ships queue exact subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Ships_waiting_to_cross_the_Suez_Canal_anchored_north_of_Port_Said_(new_images),_Egypt.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Copernicus Sentinel data terms (attribution required)",
+                        "attribution":  "Contains modified Copernicus Sentinel data 2021",
+                        "verdict":  "used",
+                        "why":  "Real still animated: 110+ ships anchored waiting to transit Suez Canal, Copernicus Sentinel-1 radar 25 Mar 2021, attribution required; breakwater, still water, morning haze NOT proven (satellite radar view) - waiting-ships queue exact subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Syced",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

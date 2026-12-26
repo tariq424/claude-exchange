@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s2_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:31-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s2_3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Crane_lifts_container_from_vessel_%289551822%29.jpg/1920px-Crane_lifts_container_from_vessel_%289551822%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1949525,
+    "sha256":  "f527d5644b736d1665eeb525e0f9d862aa993465ec259d55c698f507a9cc72f7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A gantry crane lowering a container onto the bed of a flatbed rail car, ship visible in the background, late afternoon s. Real still animated: crane lifts container from vessel, US Army public domain; flatbed rail car destination, telephoto yard shadows NOT proven - gantry hoist over ship exact action. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Crane_lifts_container_from_vessel_(9551822).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Army photo by Sgt. Deziree Keay",
+                        "verdict":  "used",
+                        "why":  "Real still animated: crane lifts container from vessel, US Army public domain; flatbed rail car destination, telephoto yard shadows NOT proven - gantry hoist over ship exact action"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_train_passing_through_Houtong_station_February_2026.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "4300streetcar",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s5_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:11:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s5_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:HK_WC_Wan_Chai_Road_shop_SmarTone_Digital_smartphone_window_display_Xiaomi_11_model_December_2021_SS2_02.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/HK_WC_Wan_Chai_Road_shop_SmarTone_Digital_smartphone_window_display_Xiaomi_11_model_December_2021_SS2_02.jpg/1920px-HK_WC_Wan_Chai_Road_shop_SmarTone_Digital_smartphone_window_display_Xiaomi_11_model_December_2021_SS2_02.jpg",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Tauoming Ka Seeai",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2756075,
+    "sha256":  "869ce7e3e0626fa8038f01f140d353ee983dc089490dd2505a656ecb4d188a12",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A retail store display with new smartphones and laptops arranged on polished tables, customers browsing in background, s. Real still animated: smartphone window display, SmarTone shop Hong Kong 2021; laptops on polished tables, browsing customers, warm interior NOT proven - retail phone display subject; licence template not rendered in fetch, reported as UploadWizard CC BY-SA 4.0. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:HK_WC_Wan_Chai_Road_shop_SmarTone_Digital_smartphone_window_display_Xiaomi_11_model_December_2021_SS2_02.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Tauoming Ka Seeai",
+                        "verdict":  "used",
+                        "why":  "Real still animated: smartphone window display, SmarTone shop Hong Kong 2021; laptops on polished tables, browsing customers, warm interior NOT proven - retail phone display subject; licence template not rendered in fetch, reported as UploadWizard CC BY-SA 4.0"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Software_Developer_at_Work.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Tsinkala",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

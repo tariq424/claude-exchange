@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s1_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:09:19-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s1_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks_edges.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Coffee_sacks_edges.jpg/1920px-Coffee_sacks_edges.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Downtowngal",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  6090270,
+    "sha256":  "a80c39bac23d27421d4a50f65f41e3a2907c0beab59653fc65f987a67c6c7a84",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Burlap coffee sacks stacked unevenly in a shadowy ship\u0027s hold, rope netting and wooden pallets around them, a single bar. Real still animated: stacked burlap coffee sacks, public domain; shadowy hold, rope netting, pallets, bare bulb NOT proven - sacks subject exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks_edges.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Downtowngal",
+                        "verdict":  "used",
+                        "why":  "Real still animated: stacked burlap coffee sacks, public domain; shadowy hold, rope netting, pallets, bare bulb NOT proven - sacks subject exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Downtowngal",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

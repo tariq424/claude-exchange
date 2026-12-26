@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s3_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:36-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s3_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_(GRC-1942-C-01188).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_%28GRC-1942-C-01188%29.jpg/1920px-Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_%28GRC-1942-C-01188%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "NASA Glenn Research Center",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1321104,
+    "sha256":  "e9588e70ec74dc8d52a58355f75f253402dd05f4028e4d67dc9bea456c8250d7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Engineers in short-sleeved shirts and ties leaning over large paper technical drawings spread across a conference table,. Real still animated: NASA/NACA engineers and draftsmen at work on drawings and calculations, 1942, public domain; 1960s short sleeves/ties conference table NOT proven - period engineers-with-drawings subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen_at_Work_during_Construction_of_the_Aircraft_Engine_Research_Laboratory_(GRC-1942-C-01188).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "NASA Glenn Research Center",
+                        "verdict":  "used",
+                        "why":  "Real still animated: NASA/NACA engineers and draftsmen at work on drawings and calculations, 1942, public domain; 1960s short sleeves/ties conference table NOT proven - period engineers-with-drawings subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Software_Developer_at_Work.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Tsinkala",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

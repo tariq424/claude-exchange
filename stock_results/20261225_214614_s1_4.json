@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s1_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s1_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Coffee_sacks.jpg/1920px-Coffee_sacks.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Downtowngal",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  7191526,
+    "sha256":  "71bd0b199b6c91af3ee2c0d1d780a18d48d4b8249dd874ba9f6fb0140afff2c3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Large burlap bales of raw cotton wrapped in jute strapping, stacked two high in a drafty industrial warehouse, sunlight . FALLBACK download only: https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Downtowngal",
+                        "verdict":  "used",
+                        "why":  "FALLBACK download only: https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Coffee_sacks.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Downtowngal",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

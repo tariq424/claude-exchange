@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s7_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:12:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s7_5_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+    "download_url":  "https://assets.mixkit.co/videos/4012/4012-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1974319,
+    "sha256":  "c0205b281a08f5fe3f5a52890dc786318e0b32f9fe1a687bb571f8ca8fc5df51",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A single large industrial robotic crane arm lifting a shipping container, stark overhead lighting, dark warehouse backgr. FALLBACK download only: https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "FALLBACK download only: https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

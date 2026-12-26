@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s8_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:14:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s8_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg/1920px-Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Missvain / Sarah Stierch",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  3700906,
+    "sha256":  "04d4807459ed26f7b625b3865f0c49de23650b89842fda1a91c8d4a5a59dacdf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Supermarket aisle with neatly stacked imported goods in cardboard boxes, cool fluorescent light, medium shot at shelf le. Real still animated: condiment aisle, Grocery Outlet Petaluma, CC0; imported goods in cardboard boxes specifically NOT proven - supermarket aisle at shelf level exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Grocery_Outlet_-_September_2024_-_Sarah_Stierch.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Missvain / Sarah Stierch",
+                        "verdict":  "used",
+                        "why":  "Real still animated: condiment aisle, Grocery Outlet Petaluma, CC0; imported goods in cardboard boxes specifically NOT proven - supermarket aisle at shelf level exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Running_shoes_display.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "MarkBuckawicki",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

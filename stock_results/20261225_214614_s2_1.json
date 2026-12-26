@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s2_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s2_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Kanda_container.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kanda_container.jpg/1920px-Kanda_container.jpg",
+    "license":  "CC BY",
+    "licence":  "CC BY",
+    "attribution":  "OiMax",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1583030,
+    "sha256":  "d1bf8c0216cacc02cb851e5fc9bf3008834e05e791a53a30388f3496c13d9334",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A heavy-duty truck trailer chassis with its wheel assembly detached, resting on the ground next to a reinforced steel co. Real still animated: 40 ft container on skeleton trailer chassis, Kanda Tokyo, CC BY; detached wheel assembly resting beside body NOT proven - container on trailer chassis exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Kanda_container.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY",
+                        "attribution":  "OiMax",
+                        "verdict":  "used",
+                        "why":  "Real still animated: 40 ft container on skeleton trailer chassis, Kanda Tokyo, CC BY; detached wheel assembly resting beside body NOT proven - container on trailer chassis exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC_container_truck_in_Montreal_20260629.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "VynedJ",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

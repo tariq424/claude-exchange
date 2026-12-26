@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s7_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:11:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s7_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Running_shoes_display.JPG",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Running_shoes_display.JPG/1920px-Running_shoes_display.JPG",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "MarkBuckawicki",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1118971,
+    "sha256":  "04c1de46b282e31f39f8d706083c81be4ebab806eeda6ec99b078ecb2e4a7de9",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Assorted shoes and wooden furniture arranged together on a retail shelf, warm store lighting, close detail. Real still animated: running shoes on display at a shoe store, CC0; wooden furniture beside them, warm shelf detail NOT proven - retail shoes subject exact. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Running_shoes_display.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "MarkBuckawicki",
+                        "verdict":  "used",
+                        "why":  "Real still animated: running shoes on display at a shoe store, CC0; wooden furniture beside them, warm shelf detail NOT proven - retail shoes subject exact"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Arsk_national_footwear_factory_(2024-06-07)_05.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Vyacheslav Kirillin",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

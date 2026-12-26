@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s5_8",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:11:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s5_8_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Cranes_at_sunset_in_Halifax,_Nova_Scotia.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cranes_at_sunset_in_Halifax%2C_Nova_Scotia.jpg/1920px-Cranes_at_sunset_in_Halifax%2C_Nova_Scotia.jpg",
+    "license":  "CC BY",
+    "licence":  "CC BY",
+    "attribution":  "InAweofGod\u0027sCreation",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  997415,
+    "sha256":  "e4fda3a1f49cc67fafefc4855512cd41f3e3354cc162822c0244bcf6d64cd293",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A container port control room overlooking stacked freight containers, silhouettes of two operators at a rail, large wind. Real still animated: container cranes at sunset, Halifax South End Container Terminal, CC BY; control room, two operator silhouettes, window/rail NOT proven - sunset-over-stacked-terminal subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Cranes_at_sunset_in_Halifax,_Nova_Scotia.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY",
+                        "attribution":  "InAweofGod\u0027sCreation",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container cranes at sunset, Halifax South End Container Terminal, CC BY; control room, two operator silhouettes, window/rail NOT proven - sunset-over-stacked-terminal subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_night.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "mybroetchen",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

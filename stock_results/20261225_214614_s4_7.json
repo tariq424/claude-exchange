@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s4_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:59-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s4_7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Dock_Workers_(6524228777).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dock_Workers_%286524228777%29.jpg/1920px-Dock_Workers_%286524228777%29.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Jay Phagan",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1381813,
+    "sha256":  "67df8e506d6c3f139c6abe48be75db4451e7789e306dc4631180e870acf297a0",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Rows of longshoremen standing near idle at a dockyard gate, period work clothes, expression of uncertainty, overcast ind. Real still animated: dock workers standing at a port, CC BY 2.0; rows at dockyard gate, period clothes, uncertainty NOT proven - idle dockworkers subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Dock_Workers_(6524228777).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Jay Phagan",
+                        "verdict":  "used",
+                        "why":  "Real still animated: dock workers standing at a port, CC BY 2.0; rows at dockyard gate, period clothes, uncertainty NOT proven - idle dockworkers subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores_ny_1912.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Lewis Hine",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

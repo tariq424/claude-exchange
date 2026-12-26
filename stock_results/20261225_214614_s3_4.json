@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s3_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:40-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s3_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:HUA-171572-Afbeelding_van_de_overslag_van_containers_op_de_Container_Terminal_Amsterdam_in_de_Westhaven_te_Amsterdam.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/HUA-171572-Afbeelding_van_de_overslag_van_containers_op_de_Container_Terminal_Amsterdam_in_de_Westhaven_te_Amsterdam.jpg/1920px-HUA-171572-Afbeelding_van_de_overslag_van_containers_op_de_Container_Terminal_Amsterdam_in_de_Westhaven_te_Amsterdam.jpg",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Nederlandse Spoorwegen / Het Utrechts Archief",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1194555,
+    "sha256":  "0ae516db02784e1f2544f32599d1f1c7f24f4a901a49be19cd254fdf744858a5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A container ship docked at a busy 1970s port with cranes unloading boxes, workers and trucks active on the quay, bright . Real still animated: container transshipment, Container Terminal Amsterdam Westhaven, June 1967, CC0 (square scan); 1970s busy port wide establishing, trucks on quay NOT separately proven - actual early container terminal. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:HUA-171572-Afbeelding_van_de_overslag_van_containers_op_de_Container_Terminal_Amsterdam_in_de_Westhaven_te_Amsterdam.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Nederlandse Spoorwegen / Het Utrechts Archief",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container transshipment, Container Terminal Amsterdam Westhaven, June 1967, CC0 (square scan); 1970s busy port wide establishing, trucks on quay NOT separately proven - actual early container terminal"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

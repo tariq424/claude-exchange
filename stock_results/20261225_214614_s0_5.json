@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s0_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:09:14-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s0_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_night.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Container_Terminal_Burchardkai_night.jpg/1920px-Container_Terminal_Burchardkai_night.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "mybroetchen",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1137337,
+    "sha256":  "8ddbd162da38715e4e0863d74f0473b12bcb1df0e090bc01818e4add487fc9e4",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle looking up at a single steel shipping container corner fitting against a night harbor sky, floodlights flaring. Real still animated: container terminal at night, Burchardkai Hamburg, floodlit cranes/boxes; single corner fitting close-up looming overhead NOT proven - night harbor subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_night.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "mybroetchen",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container terminal at night, Burchardkai Hamburg, floodlit cranes/boxes; single corner fitting close-up looming overhead NOT proven - night harbor subject"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Intermodal_Container_Door_Locking_System_-_Kolkata_2011-02-03_0361.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "Biswarup Ganguly",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}

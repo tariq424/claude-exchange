@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261225_214614_s4_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-25T22:10:55-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261225_214614\\assets\\s4_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Felixstowe_port.JPG",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Felixstowe_port.JPG/1920px-Felixstowe_port.JPG",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "Mark.murphy at English Wikipedia",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1161291,
+    "sha256":  "6b0346300f290641a2d8c541bfd94abbcf0c60d5c844a03909b0d233591fd331",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial view of the Port of Felixstowe with container cranes, stacked boxes and rail lines, Suffolk coast, England, cool . Real still animated: Marie Delmas in the actual Port of Felixstowe, England, CC BY-SA 3.0; aerial overhead, rail lines, cool morning light NOT proven - actual Felixstowe subject. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Felixstowe_port.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Mark.murphy at English Wikipedia",
+                        "verdict":  "used",
+                        "why":  "Real still animated: Marie Delmas in the actual Port of Felixstowe, England, CC BY-SA 3.0; aerial overhead, rail lines, cool morning light NOT proven - actual Felixstowe subject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/top-view-of-tokyo-cargo-port-4445/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "kept as download fallback only, primary judged closer"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.com",
+                        "source":  "Getty Images",
+                        "licence":  "paid",
+                        "attribution":  "Getty contributor",
+                        "verdict":  "rejected",
+                        "why":  "paid/editorial results in search list, not licence-free - skipped"
+                    }
+                ]
+}
