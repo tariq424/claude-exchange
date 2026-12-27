@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s7_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:04:20-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s7_3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/hands-of-a-programmer-working-on-a-desk-41652/",
+    "download_url":  "https://assets.mixkit.co/videos/41652/41652-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8.1,
+    "bytes":  1146508,
+    "sha256":  "7d40358e272bc956bf7128be2bf7c92c4887182dd550711b826e097a36f9ddf6",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Kostya Shishkov at a tidy German apartment desk. Real video: hands of a programmer at a desk typing on a keyboard and taking notes in a notebook, 8s source, Mixkit Stock Video Free License; this is a generic programmer-desk scene, NOT Kostya Shishkov, Benjamin Larsson or Windows Media, and tidy German apartment, stacks of printed binary dumps and single desk lamp NOT proven - no licence-free footage of Kostya found, hands-only scene avoids presenting a stranger as him, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hands-of-a-programmer-working-on-a-desk-41652/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: hands of a programmer at a desk typing on a keyboard and taking notes in a notebook, 8s source, Mixkit Stock Video Free License; this is a generic programmer-desk scene, NOT Kostya Shishkov, Benjamin Larsson or Windows Media, and tidy German apartment, stacks of printed binary dumps and single desk lamp NOT proven - no licence-free footage of Kostya found, hands-only scene avoids presenting a stranger as him, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/experienced-programmer-working-very-concentrated-41645/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "concentrated programmer face-to-screen exact in activity but shows a generic face that must not be presented as Kostya - fallback only, labelled generic"
+                    }
+                ]
+}

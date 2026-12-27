@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s2_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:04:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s2_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/large-satellite-dishes-lined-up-on-a-plain-in-nature-5287/",
+    "download_url":  "https://assets.mixkit.co/videos/5287/5287-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  923505,
+    "sha256":  "3a9bea3c3991d212163d62128a9e77840c1ff0711bff2e9757d08e92c40bbec8",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A vintage satellite dish standing alone on a flat rooftop against. Real video: row of large satellite dishes on a grassy plain surrounded by trees, shot moves right revealing them through a wooden wall, 31s source, Mixkit Stock Video Free License; single vintage dish alone on a flat rooftop against a dramatic dusk sky NOT proven - satellite-dish subject exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-satellite-dishes-lined-up-on-a-plain-in-nature-5287/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: row of large satellite dishes on a grassy plain surrounded by trees, shot moves right revealing them through a wooden wall, 31s source, Mixkit Stock Video Free License; single vintage dish alone on a flat rooftop against a dramatic dusk sky NOT proven - satellite-dish subject exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-satellite-dishes-lined-up-in-a-meadow-5292/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "large dishes in a meadow exact in subject but bright day through barbed wire - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Cignal_Digital_satellite_dish_(FTI_Tenement,_Taguig)(2018-04-02).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "unknown",
+                        "attribution":  "Patrickroque01 / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "single dish atop a tenement roof exact in setting but licence name not readable on the file page extract - not delivered with unknown licence"
+                    },
+                    {
+                        "page_url":  "https://videohive.net/item/calm-evening-scene-with-distant-satellite-dishes-and-glowing-sky/65803547",
+                        "source":  "VideoHive",
+                        "licence":  "paid licence",
+                        "attribution":  "icetray / VideoHive",
+                        "verdict":  "rejected",
+                        "why":  "dusk satellite dishes exact in mood but paid clip - no paid sources"
+                    }
+                ]
+}

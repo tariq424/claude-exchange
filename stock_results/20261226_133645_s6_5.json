@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_133645_s6_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:04:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261226_133645\\assets\\s6_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:U._S._Gold_Depository,_Ft._Knox,_KY_(69807).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/U._S._Gold_Depository%2C_Ft._Knox%2C_KY_%2869807%29.jpg/1920px-U._S._Gold_Depository%2C_Ft._Knox%2C_KY_%2869807%29.jpg",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Tichnor Bros. Inc., Boston, Mass. / Boston Public Library Tichnor Brothers collection / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  7565571,
+    "sha256":  "139204da6b338550a9ea10532ab1daf9803b0493e1c845458c5204a775c347ac",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A sleek corporate glass office tower looming. Real still animated: the actual U.S. Gold Depository at Fort Knox, Kentucky, Tichnor Bros. linen postcard c.1930-1945, 3339x2161 source, public domain (published in the US without copyright notice); sleek corporate glass office tower, tiny handwritten community notice board on a lamp post and overcast contrast-of-scales shot NOT proven - this answers the named place in the line (Fort Knox), honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:U._S._Gold_Depository,_Ft._Knox,_KY_(69807).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Tichnor Bros. Inc., Boston, Mass. / Boston Public Library Tichnor Brothers collection / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: the actual U.S. Gold Depository at Fort Knox, Kentucky, Tichnor Bros. linen postcard c.1930-1945, 3339x2161 source, public domain (published in the US without copyright notice); sleek corporate glass office tower, tiny handwritten community notice board on a lamp post and overcast contrast-of-scales shot NOT proven - this answers the named place in the line (Fort Knox), honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Gold_Vault,_U._S._Depository,_Fort_Knox,_Ky_(78762).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Tichnor Bros. Inc., Boston, Mass. / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "Gold Vault depository postcard exact in subject, second choice - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/Category:Postcards_of_Fort_Knox",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Tichnor Bros. / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "other Fort Knox postcards in category are theatre, hospital, chapel and post exchange buildings - not the gold depository the line names"
+                    }
+                ]
+}
