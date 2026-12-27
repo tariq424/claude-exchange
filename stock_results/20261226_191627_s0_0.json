@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_191627_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:31:10-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_191627\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1920px-BalticServers_data_center.jpg",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "BalticServers.com / Fleshas / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1336605,
+    "sha256":  "920aabd3a1868601d4712c775b9a8b9d880b815cd1097116af995017179b3397",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Vast dimly lit data center hall. Real still animated with slight dark grade and slow push-in: dim blue-lit server room, rows of black server racks receding with blue indicator lights and raised floor, BalticServers 2013, CC BY-SA 3.0; vast hall scale, cool haze and two-sided aisle NOT proven, dated one-sided rack rows - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Fleshas / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated with slight dark grade and slow push-in: dim blue-lit server room, rows of black server racks receding with blue indicator lights and raised floor, BalticServers 2013, CC BY-SA 3.0; vast hall scale, cool haze and two-sided aisle NOT proven, dated one-sided rack rows - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "exact bluish data-center hallway video, 14s, but free download is 720p personal-use only under Restricted License - not licence-free for commercial YouTube"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "real modern server-room video 32s but bright small room, not dim vast hall, and already used today for same-subject beats"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "detailed server units with LED lights in dark data center, 9s, but close-up not wide establishing hall"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "PiDatacenters / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "wide aisle exact in form but brightly lit and already delivered today for 20261226_125557 s0_0 - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:B-roll_of_Wikimedia_Foundation_servers_at_CyrusOne_in_Carrollton,_Texas_-_photographed_in_2015.webm",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Wikimedia Foundation",
+                        "verdict":  "rejected",
+                        "why":  "real Texas server B-roll but 23m59s / 461.5MB, no verified wide-hall segment to trim blind"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "dark server racks listed but licence not clearly licence-free for commercial use"
+                    }
+                ]
+}
