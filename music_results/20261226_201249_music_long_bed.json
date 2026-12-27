@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_201249_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T20:20:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_201249\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162150,
+    "sha256":  "df4dcf441a98d5fab8e5a123b9294c840573aff7851c4418ac7c196d34b4c2f6",
+    "notes":  "Free library track (D1211; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3 Title: Wallpaper by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Wallpaper Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: upbeat bouncy bright clean background, synths, drum kit and guitar, non-offensive and steady under narrator, 90s; strings and low piano specifically not claimed. Claude decides include/exclude."
+}
