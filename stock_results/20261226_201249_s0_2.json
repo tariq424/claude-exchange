@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_201249_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T20:31:13-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_201249\\assets\\s0_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1920px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "NOIRLab/NSF/AURA/T. Slovinsky / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1392850,
+    "sha256":  "041479b715e78a9124ba88b44a00266f8deeeaa9ee9ad3736e99a545d2e9c2cf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Close-up of a server rack blinking status lights reflecting. Real still animated with dim cool-blue grade and slow push-in: close server racks with rows of blue and red indicator/status lights in the NOIRLab Headquarters computer server room, Tucson, NOIRLab/NSF/AURA/T. Slovinsky 2022, 5167x3445 source, CC BY 4.0; blinking motion, reflection in a buyer eye, buyer standing arms crossed in a dark aisle and blue glow on a face NOT proven - no licence-free eye-reflection shot found, close rack status lights are the match, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "NOIRLab/NSF/AURA/T. Slovinsky / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated with dim cool-blue grade and slow push-in: close server racks with rows of blue and red indicator/status lights in the NOIRLab Headquarters computer server room, Tucson, NOIRLab/NSF/AURA/T. Slovinsky 2022, 5167x3445 source, CC BY 4.0; blinking motion, reflection in a buyer eye, buyer standing arms crossed in a dark aisle and blue glow on a face NOT proven - no licence-free eye-reflection shot found, close rack status lights are the match, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-88.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Victor Grigas / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "close-up cables and LED lights exact in subject, second choice - fallback only"
+                    },
+                    {
+                        "page_url":  "https://videohive.net/item/data-center-server-rack-with-blinking-lights-processing-cloud-data/66035015",
+                        "source":  "VideoHive",
+                        "licence":  "paid licence",
+                        "attribution":  "DragonImages / VideoHive",
+                        "verdict":  "rejected",
+                        "why":  "server rack blinking status lights exact in form but 38 USD paid clip - no paid sources"
+                    },
+                    {
+                        "page_url":  "https://artlist.io/stock-footage/clip/server-network-switch-blue-light-data-center/6644103",
+                        "source":  "Artlist",
+                        "licence":  "paid licence",
+                        "attribution":  "Frame Stock Footage / Artlist",
+                        "verdict":  "rejected",
+                        "why":  "close-up blue-light server switch exact in form but paid stock - no paid sources"
+                    },
+                    {
+                        "page_url":  "https://stock.adobe.com/images/close-up-of-server-rack-hardware-with-blinking-red-and-green-led-indicator-lights-representing-data-centers-network-activity-cloud-computing-infrastructure-and-modern-information-technology-system/1897208503",
+                        "source":  "Adobe Stock",
+                        "licence":  "paid licence",
+                        "attribution":  "VectorBloomX / Adobe Stock",
+                        "verdict":  "rejected",
+                        "why":  "AI-generated close-up blinking LED rack exact in form but paid stock - no paid sources"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "MrColo / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "server rack close-up blue light but already delivered four times Dec 25 for data-center beats - not repeated"
+                    },
+                    {
+                        "page_url":  "https://stockcake.com/i/cloud-transformation-journey_2247778_1403984",
+                        "source":  "StockCake",
+                        "licence":  "CC0 (AI-generated)",
+                        "attribution":  "StockCake",
+                        "verdict":  "rejected",
+                        "why":  "AI man standing in blue data center aisle has the person element but is not a close-up of blinking lights reflecting in an eye - not shoehorned"
+                    }
+                ]
+}

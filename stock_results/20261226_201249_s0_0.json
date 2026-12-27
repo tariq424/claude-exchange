@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_201249_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T20:31:03-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_201249\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1920px-Virginia_Tech_-_data_center.jpg",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Christopher Bowns / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2122007,
+    "sha256":  "bb6f4b95fae776bf393ba2b725bcd5ba38e948ace0f068c0a44e9ae5e07952c4",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: A vast dimly lit data center aisle stretching into darkness. Real still animated with dim cool-blue grade and slow push-in: long aisle between two rows of black server cabinets with perforated doors at Virginia Tech data center, Christopher Bowns 2008, 3264x2448 source, CC BY-SA 2.0; original is brightly lit with white-tiled floor and bright end wall, so vast scale, darkness, idle blinking lights and cool blue ambience in the original NOT proven - the long rack aisle form is the match and the grade supplies dim/blue, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Christopher Bowns / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated with dim cool-blue grade and slow push-in: long aisle between two rows of black server cabinets with perforated doors at Virginia Tech data center, Christopher Bowns 2008, 3264x2448 source, CC BY-SA 2.0; original is brightly lit with white-tiled floor and bright end wall, so vast scale, darkness, idle blinking lights and cool blue ambience in the original NOT proven - the long rack aisle form is the match and the grade supplies dim/blue, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Derrick Coetzee from Berkeley, CA, USA / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "front of NERSC server racks exact in subject but no long aisle into darkness - fallback only"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "bluish data center hallway video exact in form but free download is personal use only under Restricted License - not commercial, rejected"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "dark data center and cold aisle clips listed but licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.dk/detail/video/single-server-light-turns-red-and-spreads-into-a-data-stock-footage/2306656877",
+                        "source":  "Getty Images",
+                        "licence":  "paid licence",
+                        "attribution":  "Phynart Studio / Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "server aisle lights exact in form but paid stock - no paid sources"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Fleshas / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dim blue-lit rack rows but just delivered today for 20261226_191627 s0_0 - not repeated"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "generic server racks video but already delivered repeatedly Dec 22-26 for data-center beats - not repeated again"
+                    }
+                ]
+}
