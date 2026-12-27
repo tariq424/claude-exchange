@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_191627_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:30:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_191627\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2161623,
+    "sha256":  "150175c6fe7282c0f9d035f4420621f86bbcf058ecb1b068215dd646a7f82d58",
+    "notes":  "Free library track (D1208; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mining%20by%20Moonlight.mp3 Title: Mining by Moonlight by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Mining by Moonlight Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: upbeat modern background, electric piano, bass and drum kit, light and cool, not too interesting, steady under narrator, 90s; plucked synths and brushed drums not claimed. Claude decides include/exclude."
+}

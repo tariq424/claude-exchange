@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261226_191627_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:30:36-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_191627\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  721835,
+    "sha256":  "0bac418d08e78ff474bf5ef00dac056e7b3a1c0ad06d6310ed52e0446d7a7125",
+    "notes":  "Free library track (D1208; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rising%20Game.mp3 Title: Rising Game by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Rising Game Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic dark epic opener, brass, choir, percussion and strings, progressively exciting, first 20s; deep drums, choir pads and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
