@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261226_191627_s1_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-26T19:54:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs_branch\\20261226_191627\\assets\\s1_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1920px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Carl Lender from Sunrise, USA / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1644163,
+    "sha256":  "c200841ea1c84077ebeb8eb5754a7e2350dccc4ace85f7ab6270f824ffcdd9af",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial top-down overhead view of a vast warehouse filled. Real still animated with cool blue grade and slow push-in: rows of server racks in a data center hall, no logos, Carl Lender 2015, 6000x4000 source, CC BY 2.0; aerial top-down overhead angle, vast warehouse scale, empty racks waiting for hardware and cool blue ambient light in the original NOT proven - ordered rack rows and industrial scale are the match, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Carl Lender from Sunrise, USA / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated with cool blue grade and slow push-in: rows of server racks in a data center hall, no logos, Carl Lender 2015, 6000x4000 source, CC BY 2.0; aerial top-down overhead angle, vast warehouse scale, empty racks waiting for hardware and cool blue ambient light in the original NOT proven - ordered rack rows and industrial scale are the match, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Rack_of_Worldwide_LHC_Computing_Grid.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Marian Hubinsky / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "top view of servers rack in CERN Computer Centre exact in angle but single packed rack with coloured cables, opposite of empty rows - fallback only"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "aerial data centre campus and server-hub clips listed but licence not clearly licence-free for commercial use"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.no/videos/warehouse-interior-overhead?assettype=film\u0026sort=mostpopular\u0026phrase=warehouse%20interior%20overhead\u0026license=rf%2Crm",
+                        "source":  "Getty Images",
+                        "licence":  "paid licence",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "warehouse interior overhead aerial clips exact in form but paid stock - no paid sources"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "PiDatacenters / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "wide aisle rows exact in form but brightly lit and already delivered today for 20261226_125557 s0_0"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Fleshas / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dim blue-lit rack rows but just delivered for this same job s0_0 - not repeated for s1_0"
+                    }
+                ]
+}
