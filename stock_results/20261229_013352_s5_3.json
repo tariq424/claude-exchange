@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s5_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T07:39:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s5_3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/three-women-meeting-916/",
+    "download_url":  "https://assets.mixkit.co/videos/916/916-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  2733548,
+    "sha256":  "5391b67b31e2a3fcd5afad461f7644d2f3b920c12694afce83a27a9ba81af6ba",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: three engineers whiteboard office. Real video: three young women sit in an open office space having a conversation as they look at a notebook together, 11s, Mixkit Stock Video Free License; whiteboards covered in diagrams, one standing and pointing while two listen, and engineers specifically NOT proven - small three-person team in bright open workspace exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/three-women-meeting-916/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: three young women sit in an open office space having a conversation as they look at a notebook together, 11s, Mixkit Stock Video Free License; whiteboards covered in diagrams, one standing and pointing while two listen, and engineers specifically NOT proven - small three-person team in bright open workspace exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/architect-talking-to-businessmen-4648/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "architect talking to two businessmen in orange protective helmets about construction - three people but construction site, wrong for a software development team - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/office-meeting-261/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "four people around laptop second choice - fallback only"
+                    }
+                ]
+}

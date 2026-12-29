@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s10_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T07:39:20-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s10_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Dawn_at_Dhaka_City.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Dawn_at_Dhaka_City.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "S.M.M.Musabbir Uddin / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1501852,
+    "sha256":  "4e5c82edbb9c8c52e213731a71c9f3e97fa2c793824981324b934814f74dce64",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: sunrise tropical city skyline cranes. Real still animated: dawn over Dhaka City, Bangladesh, 4000x3000 source, S.M.M.Musabbir Uddin, CC BY 4.0 - dense tropical city skyline at sunrise in the country the narration names (developer in Bangladesh); low angle, construction cranes on the horizon and orange/teal grade NOT proven, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Dawn_at_Dhaka_City.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "S.M.M.Musabbir Uddin / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: dawn over Dhaka City, Bangladesh, 4000x3000 source, S.M.M.Musabbir Uddin, CC BY 4.0 - dense tropical city skyline at sunrise in the country the narration names (developer in Bangladesh); low angle, construction cranes on the horizon and orange/teal grade NOT proven, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/crane/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License / Restricted (per clip)",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "tower crane at sunset and London construction aerials - generic/Western skyline, not a tropical Global South city at sunrise - rejected in favour of real Dhaka dawn"
+                    },
+                    {
+                        "page_url":  "https://www.hippopx.com/en/free-photo-ackmc",
+                        "source":  "Hippopx",
+                        "licence":  "Public Domain (claimed)",
+                        "attribution":  "Hippopx",
+                        "verdict":  "rejected",
+                        "why":  "Tongi Dhaka sunset cranes form close but portrait 1242x2688 and licence provenance not verified at source - rejected"
+                    }
+                ]
+}
