@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_122603_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T12:41:46-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_122603\\assets\\short_b3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:KC-135_Block_45_glass_cockpit_2017.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/KC-135_Block_45_glass_cockpit_2017.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Master Sgt. Vincent De Groot, U.S. Air National Guard / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1466660,
+    "sha256":  "61ebfefa4e7719c5b79c1f302a555be507f37eea07cb45f30784a17314ca6d1b",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: air force jet scrambling runway / shot: two airline pilots cockpit night. Real still animated portrait: pilots flying KC-135 with Block 45 digital glass-cockpit instruments, Iowa Air National Guard 185th Air Refueling Wing, 3000x2002 source, Master Sgt. Vincent De Groot, public domain; followed the shot/context (cockpit) over the query text (air force jet scrambling runway) which conflict - two airline pilots in dark uniforms at night from behind, one turning with raised arm, other bracing, red/green instrument lights on faces, tense/chaotic NOT proven, military tanker cockpit in daylight, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:KC-135_Block_45_glass_cockpit_2017.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Master Sgt. Vincent De Groot, U.S. Air National Guard / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: pilots flying KC-135 with Block 45 digital glass-cockpit instruments, Iowa Air National Guard 185th Air Refueling Wing, 3000x2002 source, Master Sgt. Vincent De Groot, public domain; followed the shot/context (cockpit) over the query text (air force jet scrambling runway) which conflict - two airline pilots in dark uniforms at night from behind, one turning with raised arm, other bracing, red/green instrument lights on faces, tense/chaotic NOT proven, military tanker cockpit in daylight, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cockpit-console-view-of-a-plane-flying-6758/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "cockpit console form exact but free download personal-use only under Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/24351",
+                        "source":  "IBCC Digital Archive",
+                        "licence":  "CC BY-NC 4.0",
+                        "attribution":  "Delphine S Stevens / IBCC",
+                        "verdict":  "rejected",
+                        "why":  "four men in cockpit but NonCommercial licence - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/photos/boeing-737-cockpit",
+                        "source":  "Getty Images",
+                        "licence":  "paid / rights-managed",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "737 cockpit pilots exact but paid stock, no licence-free terms - rejected"
+                    }
+                ]
+}

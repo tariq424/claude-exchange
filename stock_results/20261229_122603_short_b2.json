@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_122603_short_b2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T12:41:34-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_122603\\assets\\short_b2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Boeing_737_landing.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737_landing.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Eurocopter / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1024704,
+    "sha256":  "7da62e7265ca35e2d1299a95ff71322f0382765ae73c96e6e9b60202355f4d5f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: airliner descending steeply through clouds. Real still animated portrait: Boeing 737 single-aisle passenger jet landing/descending, 2560x1920 source, Eurocopter, public domain; white jet with plain dark blue tail diving steeply through thick grey clouds at sharp downward angle, low angle from side, dramatic late afternoon sky NOT proven - descending/landing passenger jet exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Boeing_737_landing.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Eurocopter / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: Boeing 737 single-aisle passenger jet landing/descending, 2560x1920 source, Eurocopter, public domain; white jet with plain dark blue tail diving steeply through thick grey clouds at sharp downward angle, low angle from side, dramatic late afternoon sky NOT proven - descending/landing passenger jet exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-through-clouds-17999/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane through clouds form exact but free download personal-use only under Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/looking-up-as-a-plane-goes-over-22205/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "low angle plane overhead form exact but Restricted/personal only - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-above-the-camera-in-the-sky-18788/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane above camera but Restricted/personal only - rejected"
+                    }
+                ]
+}
