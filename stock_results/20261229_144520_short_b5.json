@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_144520_short_b5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T15:01:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_144520\\assets\\short_b5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores%20ny%201912.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Stevedores%20ny%201912.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Lewis Hine / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  673165,
+    "sha256":  "72f5ac6cfcce80b5c6beb4042268bcab8aa8eda0d01a0b8f4e924e751e647fa3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: longshoremen unloading cargo ship with ropes. Real still animated portrait: stevedores on a New York dock loading barrels of corn syrup onto a barge on the Hudson River, ca. 1912, Lewis Hine, 1396x1100 source, public domain; 1950s freighter gangway, coffee sacks, oil barrels piled on pier and ropes straining NOT proven - hand-loading barrels by longshoremen in the pre-container era exact in substance, earlier decade, honest mismatch, Claude decides. No person here is Malcolm McLean or presented as anyone named; North Carolina in the ask is a place, not a person to depict. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores%20ny%201912.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Lewis Hine / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: stevedores on a New York dock loading barrels of corn syrup onto a barge on the Hudson River, ca. 1912, Lewis Hine, 1396x1100 source, public domain; 1950s freighter gangway, coffee sacks, oil barrels piled on pier and ropes straining NOT proven - hand-loading barrels by longshoremen in the pre-container era exact in substance, earlier decade, honest mismatch, Claude decides. No person here is Malcolm McLean or presented as anyone named; North Carolina in the ask is a place, not a person to depict"
+                    },
+                    {
+                        "page_url":  "https://artsandculture.google.com/asset/WQHxJYKgXY-VGw",
+                        "source":  "Google Arts \u0026 Culture / LIFE",
+                        "licence":  "personal non-commercial use only",
+                        "attribution":  "Walter Sanders / Time Inc.",
+                        "verdict":  "rejected",
+                        "why":  "workers unloading ship after 1959 New York dock strike exact in era but personal non-commercial only - rejected"
+                    },
+                    {
+                        "page_url":  "https://en.wikipedia.org/wiki/File:Pacific_Terminal,_longshore_workers_1945,_Port_of_Vancouver,_Canada.jpg",
+                        "source":  "Wikipedia",
+                        "licence":  "Public domain",
+                        "attribution":  "City of Vancouver Archives photographers / Wikipedia",
+                        "verdict":  "rejected",
+                        "why":  "1945 longshore workers exact but gantry cranes already behind them and file hosted on en.wikipedia not Commons - fallback only"
+                    }
+                ]
+}

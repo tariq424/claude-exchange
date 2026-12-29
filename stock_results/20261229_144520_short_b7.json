@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_144520_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T15:01:31-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_144520\\assets\\short_b7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen%20at%20Work%20during%20Construction%20of%20the%20Aircraft%20Engine%20Research%20Laboratory%20%28GRC-1942-C-01188%29.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Draftsmen%20at%20Work%20during%20Construction%20of%20the%20Aircraft%20Engine%20Research%20Laboratory%20%28GRC-1942-C-01188%29.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "NASA Glenn Research Center / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  897258,
+    "sha256":  "64c24dc331655ff083407d23fd8060dde0b7824cb5816d03c23e8ed1c0b72230",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: engineers discussing technical drawings at drafting table. Real still animated portrait: draftsmen/engineers at work on drawings and calculations for the NACA Aircraft Engine Research Laboratory, Langley, taken 21 September 1942, NASA Glenn Research Center, 2048x1536 source, public domain; two 1960s engineers in short sleeves over container drawings, corner fitting, tungsten lamp and steel container models NOT proven - engineers/draftsmen over technical drawings in a period drafting room exact in substance, earlier decade and aircraft not containers, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Draftsmen%20at%20Work%20during%20Construction%20of%20the%20Aircraft%20Engine%20Research%20Laboratory%20%28GRC-1942-C-01188%29.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "NASA Glenn Research Center / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: draftsmen/engineers at work on drawings and calculations for the NACA Aircraft Engine Research Laboratory, Langley, taken 21 September 1942, NASA Glenn Research Center, 2048x1536 source, public domain; two 1960s engineers in short sleeves over container drawings, corner fitting, tungsten lamp and steel container models NOT proven - engineers/draftsmen over technical drawings in a period drafting room exact in substance, earlier decade and aircraft not containers, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.wisconsinhistory.org/record/image/W012U7Z",
+                        "source":  "Wisconsin Historical Society",
+                        "licence":  "unknown",
+                        "attribution":  "International Harvester Company / Wisconsin Historical Society",
+                        "verdict":  "rejected",
+                        "why":  "two engineers look over blueprints 1935 exact in form but no licence-free terms stated - not delivered with unknown licence"
+                    },
+                    {
+                        "page_url":  "https://calisphere-stage.cdlib.org/item/3f5e050d2eb8a0f4d2eabaa508ab5c60/",
+                        "source":  "Calisphere / USC Libraries",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "University of Southern California Libraries and California Historical Society",
+                        "verdict":  "rejected",
+                        "why":  "two men with wall blueprints exact in discussion form but smaller thumbnail source - fallback only"
+                    }
+                ]
+}

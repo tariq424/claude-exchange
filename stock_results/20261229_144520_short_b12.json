@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_144520_short_b12",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T15:01:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_144520\\assets\\short_b12_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Container%20Ship%20Ballata%20in%20the%20Kiel%20Canal%2006.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Container%20Ship%20Ballata%20in%20the%20Kiel%20Canal%2006.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "HenSti / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1701094,
+    "sha256":  "e7ba9406fdc177bade42a7442e6c78d793e8b9658e3ea996d375ef161d51d21e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship passing through narrow canal. Real still animated portrait: container ship Ballata passing through the Kiel Canal at Landwehr, stacked containers filling the narrow waterway, HenSti, 4000x3000 source, CC BY-SA 4.0; desert Suez canal, telephoto from across, long line of waiting ships, harsh midday sun and tense crowded queue NOT proven - massive container ship creeping through a narrow canal exact to query, Kiel not Suez, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container%20Ship%20Ballata%20in%20the%20Kiel%20Canal%2006.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "HenSti / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: container ship Ballata passing through the Kiel Canal at Landwehr, stacked containers filling the narrow waterway, HenSti, 4000x3000 source, CC BY-SA 4.0; desert Suez canal, telephoto from across, long line of waiting ships, harsh midday sun and tense crowded queue NOT proven - massive container ship creeping through a narrow canal exact to query, Kiel not Suez, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container%20Ship%20%27Ever%20Given%27%20stuck%20in%20the%20Suez%20Canal%2C%20Egypt%20-%20March%2024th%2C%202021%20cropped.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Contains modified Copernicus Sentinel data 2021, processed by Pierre Markuse",
+                        "verdict":  "rejected",
+                        "why":  "actual Suez and actual stuck container ship but satellite top-down, ship wedged not passing, shot asks telephoto across the canal - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Suez%20Canal%20traffic%20jam%20seen%20from%20space.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0 IGO",
+                        "attribution":  "European Space Agency / Copernicus Sentinel data 2021",
+                        "verdict":  "rejected",
+                        "why":  "Suez traffic jam from space shows the queue but satellite diagram-like view, not a ship in the canal at eye level - rejected"
+                    }
+                ]
+}
