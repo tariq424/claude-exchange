@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_142640_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T14:36:49-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_142640\\assets\\s0_0_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+    "download_url":  "https://videos.pexels.com/video-files/5028622/5028622-hd_1280_720_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "ALL IZ Well / Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1535277,
+    "sha256":  "ed0e3b027b8f2abbec351af685e97e1c6d9178aa58f7e57fb73663cb8d7ebb47",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: data center hall rows of server racks. Real video: modern server room filled with networking equipment and rows of servers (Database Storage of a Server, 32s source, segment from 4s), indicator lights in rows; vast dimly lit hall, most racks dark and idle, cool blue tones and wide establishing depth NOT proven - server-rack rows exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "ALL IZ Well / Pexels",
+                        "verdict":  "used",
+                        "why":  "Real video: modern server room filled with networking equipment and rows of servers (Database Storage of a Server, 32s source, segment from 4s), indicator lights in rows; vast dimly lit hall, most racks dark and idle, cool blue tones and wide establishing depth NOT proven - server-rack rows exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-server-rack-hallway-23216/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long server rack hallway exact subject but free download personal use only under Restricted License, not commercial - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long hallway in data center exact subject but Restricted License personal use only - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dim blue-lit server room rows fit the mood but still only, 2048x1360, CC BY-SA - real Pexels video preferred, kept as fallback"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Carl Lender / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "datacenter server racks aisle 6000x4000 CC BY 2.0 but still and bright, dim blue hall not proven - real video preferred"
+                    }
+                ]
+}
