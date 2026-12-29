@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_144520_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T14:53:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_144520\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481990,
+    "sha256":  "fcada026ca3df5ee19bd9d9772f2b71afccb1005c759aac5756b99c13e141b46",
+    "notes":  "Free library track (D1453; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3 Title: Volatile Reaction by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Volatile Reaction Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, blasting brass and pounding percussion, first 20s; choir pads and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
