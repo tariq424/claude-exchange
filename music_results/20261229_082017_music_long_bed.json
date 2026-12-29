@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_082017_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T08:31:32-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_082017\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162154,
+    "sha256":  "23c833bada8078a36e624581b8bbb9e575c44449ce780198e20c8bfffcd5af1e",
+    "notes":  "Free library track (D1446; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3 Title: Healing by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Healing Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective ambient underscore, slow steady background under narrator, 90s; soft piano, synth pads and pulsing bass specifically not claimed. Claude decides include/exclude."
+}
