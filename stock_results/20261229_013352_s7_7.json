@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s7_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:17:56-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s7_7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:A_human_male_brown_eye.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/A_human_male_brown_eye.jpg?width=1920",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Bobbyphotographer / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  589142,
+    "sha256":  "b5d4acd5e3fc55f31d51a6086da739f80fbebb0bd2d9f78cc6b18e3a9bab4903",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: human eye macro close. Real still animated: close-up photo of a male human left eye with brown iris, 4080x3060 source, CC0 1.0; warm glow reflection and dark background NOT proven - human eye macro exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:A_human_male_brown_eye.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Bobbyphotographer / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: close-up photo of a male human left eye with brown iris, 4080x3060 source, CC0 1.0; warm glow reflection and dark background NOT proven - human eye macro exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Iris_of_the_Human_Eye.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "unknown",
+                        "attribution":  "Mcorrens / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "macro iris exact but licence not readable in extract - rejected in favour of CC0"
+                    }
+                ]
+}

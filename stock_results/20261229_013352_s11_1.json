@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s11_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:19:30-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s11_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+    "download_url":  "https://assets.mixkit.co/videos/4915/4915-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1152432,
+    "sha256":  "19c83f7e44c5778ccfa949e1965d6903d6f18eb9c0b28c163bfa0227913b6afd",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: smartphone comment thread. Real video: hands of a person with a bracelet in detail writing on a smartphone, Mixkit Stock Video Free License; overhead phone on wooden coffee table showing blurred comment thread NOT proven - smartphone messaging exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: hands of a person with a bracelet in detail writing on a smartphone, Mixkit Stock Video Free License; overhead phone on wooden coffee table showing blurred comment thread NOT proven - smartphone messaging exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hands-shown-texting-on-a-smartphone-144/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "texting close-up second choice - fallback only"
+                    }
+                ]
+}

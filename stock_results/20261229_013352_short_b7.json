@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:05:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\short_b7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Paris_Montmartre_view_of_the_Eiffel_Tower_at_sunset_2026-01-03-3.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Paris_Montmartre_view_of_the_Eiffel_Tower_at_sunset_2026-01-03-3.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Renee Kools / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  978338,
+    "sha256":  "1b8920e26ea47a1a089d9f33604d70a989092badd6387f61635b649a79616da7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: paris office eiffel tower. Real still animated portrait: view of the Eiffel Tower at sunset from Montmartre, Paris, Renee Kools, CC BY 4.0; modern government office interior, engineers at desks and tower through office windows NOT proven - Paris Eiffel dusk exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Paris_Montmartre_view_of_the_Eiffel_Tower_at_sunset_2026-01-03-3.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Renee Kools / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: view of the Eiffel Tower at sunset from Montmartre, Paris, Renee Kools, CC BY 4.0; modern government office interior, engineers at desks and tower through office windows NOT proven - Paris Eiffel dusk exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_at_Night.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Free Art License",
+                        "attribution":  "Stefan Krause / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "night tower portrait exact but licence less standard for pipeline - fallback pool only"
+                    }
+                ]
+}

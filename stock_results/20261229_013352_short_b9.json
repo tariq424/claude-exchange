@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_short_b9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:14:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\short_b9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/couple-on-a-date-with-coffee-laughing-happy-13763/",
+    "download_url":  "https://assets.mixkit.co/videos/13763/13763-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  2249857,
+    "sha256":  "46bf9926b5fa980215993545b36bb0f0bcc27292dbaae5219cbd8d39ea6163b9",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: couple coffee shop talking. Real video portrait-cropped: couple sitting at a table drinking coffee while chatting and laughing happily, Mixkit Stock Video Free License; sunlit wooden table, leaning in close, no screens specifically NOT proven - couple coffee talking exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/couple-on-a-date-with-coffee-laughing-happy-13763/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video portrait-cropped: couple sitting at a table drinking coffee while chatting and laughing happily, Mixkit Stock Video Free License; sunlit wooden table, leaning in close, no screens specifically NOT proven - couple coffee talking exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/couple-eating-a-slice-of-cake-with-coffee-on-a-date-39953/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "cake-and-coffee date second choice - fallback only"
+                    }
+                ]
+}

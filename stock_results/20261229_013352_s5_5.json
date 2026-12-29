@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s5_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:17:20-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s5_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Front_of_server_racks_at_NERSC.jpg?width=1920",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Derrick Coetzee / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  915091,
+    "sha256":  "22ed4ad0fa363b2df88f5033e2a19383297a0d2a6b76fc39f518e16e953f67bd",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: server room white racks. Real still animated: front of server racks at NERSC with overhead cable railing, 4288x2848 source, CC0 1.0; clean white racks, low angle towering and cool blue illumination NOT proven - server room racks exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Derrick Coetzee / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: front of server racks at NERSC with overhead cable railing, 4288x2848 source, CC0 1.0; clean white racks, low angle towering and cool blue illumination NOT proven - server room racks exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Dcentre_racks.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "unknown",
+                        "attribution":  "Lgate74 / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "644x425 low-res racks, licence not readable - rejected"
+                    }
+                ]
+}

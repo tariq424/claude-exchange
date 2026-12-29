@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s3_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:17:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s3_0_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/buildings-under-construction-aerial-view-4010/",
+    "download_url":  "https://assets.mixkit.co/videos/4010/4010-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.93,
+    "bytes":  4564513,
+    "sha256":  "fb47fc90af45443584a5697c849b17bc34433dd6f72f1efe773b7f42ac16f927",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: construction cranes desert. Real video: aerial view of a building under construction with cranes around it in a large metropolis (London), Mixkit Stock Video Free License; American Southwest desert, data center site, sand and heat haze NOT proven - construction cranes exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/buildings-under-construction-aerial-view-4010/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: aerial view of a building under construction with cranes around it in a large metropolis (London), Mixkit Stock Video Free License; American Southwest desert, data center site, sand and heat haze NOT proven - construction cranes exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Construction_Intake_Towers_Hoover_Dam_1934.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "National Archives / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "1934 Hoover Dam desert construction historic, wrong era/subject for modern buildout - rejected"
+                    }
+                ]
+}

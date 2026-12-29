@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s0_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:04:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s0_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Mo_Gawdat_2022.png",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Mo_Gawdat_2022.png?width=1920",
+    "license":  "CC BY 3.0",
+    "licence":  "CC BY 3.0",
+    "attribution":  "James English / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  385805,
+    "sha256":  "845466f16c1c915536fd6f86c4f05fddeb674a558f5b06b48100b1fc2bdf7f5b",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Mo Gawdat speaking as a guest on the Global Southing podcast. Real still animated: actual Mo Gawdat in 2022, James English, CC BY 3.0 - this is Mo Gawdat himself, never a lookalike; Global Southing podcast setting and corporate campus shot NOT proven, only licence-free portrait found, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Mo_Gawdat_2022.png",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "James English / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual Mo Gawdat in 2022, James English, CC BY 3.0 - this is Mo Gawdat himself, never a lookalike; Global Southing podcast setting and corporate campus shot NOT proven, only licence-free portrait found, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.mogawdat.com/",
+                        "source":  "mogawdat.com",
+                        "licence":  "all rights reserved",
+                        "attribution":  "Mo Gawdat / Slo Mo LLC",
+                        "verdict":  "rejected",
+                        "why":  "official site photos/videos copyrighted, no licence-free terms - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.bbcstudios.com/news/mo-gawdat-is-the-latest-name-set-to-join-bbc-studios-partner-bbc-maestro-s-online-platform/",
+                        "source":  "BBC Studios",
+                        "licence":  "unknown",
+                        "attribution":  "BBC Studios",
+                        "verdict":  "rejected",
+                        "why":  "press photo with no licence-free terms stated - rejected"
+                    }
+                ]
+}

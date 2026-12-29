@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:05:01-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?width=1920",
+    "license":  "CC0 1.0",
+    "licence":  "CC0 1.0",
+    "attribution":  "Derrick Coetzee / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  2369910,
+    "sha256":  "bbaa2c1d8c3847fbe385f4f166b92fb587465b26fa4102f39ad2cbce777b11c7",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: server room racks. Real still animated portrait: rear of a server rack at NERSC data center close-up, blue LED screens and white ethernet cables, portrait source, CC0 1.0; endless corridor, dusk, purple haze NOT proven - server racks exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "Derrick Coetzee / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: rear of a server rack at NERSC data center close-up, blue LED screens and white ethernet cables, portrait source, CC0 1.0; endless corridor, dusk, purple haze NOT proven - server racks exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "data center hallway form exact but restricted/personal licence - rejected"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/data-center/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free - rejected"
+                    }
+                ]
+}

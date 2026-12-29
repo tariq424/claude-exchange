@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s6_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:17:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s6_1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/young-man-lying-on-his-bed-checking-his-smartphone-31413/",
+    "download_url":  "https://assets.mixkit.co/videos/31413/31413-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1204733,
+    "sha256":  "24dee4364b8fa92dcc9e2332b0c62af1e7e4b721c72dcab1f3299e125156f684",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: phone face down bed. Real video: young man lying on his bed in the darkness of his room checking his smartphone, then leaving it on his desk, Mixkit Stock Video Free License; phone face down on rumpled bedsheet overhead with glow around edges NOT proven - phone put aside in dark bedroom, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/young-man-lying-on-his-bed-checking-his-smartphone-31413/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: young man lying on his bed in the darkness of his room checking his smartphone, then leaving it on his desk, Mixkit Stock Video Free License; phone face down on rumpled bedsheet overhead with glow around edges NOT proven - phone put aside in dark bedroom, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/girl-using-her-cell-phone-in-her-bed-waiting-to-sleep-51395/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "phone in bed at night second choice - fallback only"
+                    }
+                ]
+}

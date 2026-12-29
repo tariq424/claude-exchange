@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_013352_s10_4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T02:18:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_013352\\assets\\s10_4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-88.jpg",
+    "download_url":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg/1920px-Wikimedia_Foundation_Servers_2015-88.jpg",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "Victor Grigas / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  898992,
+    "sha256":  "2bcc0643c858da32db8ecb86b5961de219f9a1e39087e0211f76771230580098",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: server room blue lights. Real still animated: close-up of network cables and LED lights on servers inside a Wikimedia Foundation data center, Victor Grigas 2015, CC BY-SA 3.0; wide quiet room and soft blue glow specifically NOT proven - server room lights exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-88.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Victor Grigas / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: close-up of network cables and LED lights on servers inside a Wikimedia Foundation data center, Victor Grigas 2015, CC BY-SA 3.0; wide quiet room and soft blue glow specifically NOT proven - server room lights exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "blue hallway form exact but restricted licence - rejected"
+                    }
+                ]
+}
