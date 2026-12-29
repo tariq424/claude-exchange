@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261229_122603_123652",
+ "created_at": "2026-12-29T12:36:52",
+ "job_id": "20261229_122603",
+ "requests": [
+  {
+   "request_id": "20261229_122603_short_b2",
+   "beat": "b2",
+   "kind": "short",
+   "query": "airliner descending steeply through clouds",
+   "shot": "Low angle looking up at a white single-aisle passenger jet with a plain dark blue tail, diving steeply through thick grey clouds at a sharp downward angle, seen from the side against a dramatic late afternoon sky, tense and urgent",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of airliner descending steeply through clouds that allows commercial use.",
+   "people_allowed": true,
+   "context": "Or as pilots call it, a Sunday surprise.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261229_122603\\assets\\short_b2_stock.mp4",
+   "batch": "20261229_122603_123652",
+   "sent_at": 1798565812.0858316
+  },
+  {
+   "request_id": "20261229_122603_short_b3",
+   "beat": "b3",
+   "kind": "short",
+   "query": "air force jet scrambling runway",
+   "shot": "Two airline pilots in dark uniforms inside a modern cockpit at night, seen from behind, one turning toward the other with a raised arm while the other braces against the controls, red and green instrument lights reflecting on their faces, tense and chaotic",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of air force jet scrambling runway that allows commercial use.",
+   "people_allowed": true,
+   "context": "Honestly, the comment section treated the cockpit as a proxy war; nobody was waiting for a flight recorder.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261229_122603\\assets\\short_b3_stock.mp4",
+   "batch": "20261229_122603_123652",
+   "sent_at": 1798565812.0858316
+  }
+ ]
+}
