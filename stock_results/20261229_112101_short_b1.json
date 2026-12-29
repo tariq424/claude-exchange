@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_112101_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T11:40:27-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_112101\\assets\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:JetBlue_A321neo_landing_in_the_fog_over_Runway_22L_lights_at_Boston.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/JetBlue_A321neo_landing_in_the_fog_over_Runway_22L_lights_at_Boston.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "4300streetcar / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  591607,
+    "sha256":  "a49750f4b4a65cbaa4fcdaea057bf918bc6f927db12c0f4ce2180e1e455b7dd5",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: passenger plane descending through clouds rapidly. Real still animated portrait: JetBlue Airbus A321neo single-aisle jet landing in fog at night over Runway 22L lights at Boston Logan, wingtip vortices and condensation over wings, 4300streetcar, CC BY 4.0; steep descent through dark storm clouds at dusk seen from above/behind NOT proven - descending passenger jet in dark cloud/fog exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:JetBlue_A321neo_landing_in_the_fog_over_Runway_22L_lights_at_Boston.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "4300streetcar / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: JetBlue Airbus A321neo single-aisle jet landing in fog at night over Runway 22L lights at Boston Logan, wingtip vortices and condensation over wings, 4300streetcar, CC BY 4.0; steep descent through dark storm clouds at dusk seen from above/behind NOT proven - descending passenger jet in dark cloud/fog exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/passenger-plane-flying-towards-clouds-28004/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "form exact but free download personal-use only under Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-through-clouds-17999/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane through clouds form exact but Restricted/personal only - rejected"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/plane-flying/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "licence not clearly licence-free - rejected"
+                    }
+                ]
+}

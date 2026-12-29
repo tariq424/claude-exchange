@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_112101_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T11:40:33-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_112101\\assets\\short_b3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:JetBlue292Landing.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/JetBlue292Landing.jpg?width=1920",
+    "license":  "Attribution only license",
+    "licence":  "Attribution only license",
+    "attribution":  "Andrewmarino / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  786006,
+    "sha256":  "1e29533d8bde746f6014d72504a2927dd178554ba1b5870b35f196e3f95ee251",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: passenger jet landing on runway emergency vehicles. Real still animated portrait: JetBlue flight 292 Airbus A320 single-aisle jet making an actual emergency landing on runway 25L at LAX with flaming front landing gear, Andrewmarino, Attribution only license (any purpose incl commercial with attribution); desert tarmac at night, parked jet, red/blue emergency vehicle lights and ground crew in reflective vests NOT proven - emergency landing of passenger jet exact, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:JetBlue292Landing.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Attribution only license",
+                        "attribution":  "Andrewmarino / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: JetBlue flight 292 Airbus A320 single-aisle jet making an actual emergency landing on runway 25L at LAX with flaming front landing gear, Andrewmarino, Attribution only license (any purpose incl commercial with attribution); desert tarmac at night, parked jet, red/blue emergency vehicle lights and ground crew in reflective vests NOT proven - emergency landing of passenger jet exact, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.gettyimages.co.uk/photos/airport-emergency-vehicles",
+                        "source":  "Getty Images",
+                        "licence":  "paid / rights-managed",
+                        "attribution":  "Getty Images",
+                        "verdict":  "rejected",
+                        "why":  "airport emergency vehicles exact but paid stock, no licence-free terms - rejected"
+                    },
+                    {
+                        "page_url":  "https://create.vista.com/videos/landing-video/",
+                        "source":  "VistaCreate",
+                        "licence":  "unclear / paid funnel",
+                        "attribution":  "VistaCreate",
+                        "verdict":  "rejected",
+                        "why":  "night landing clips licence not clearly licence-free - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:182nd_firefighters_act_in_aircraft_crash_exercise_140412-Z-EU280-200.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Air National Guard / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "firefighters in crash exercise but military C-130 exercise, not passenger jet - rejected"
+                    }
+                ]
+}
