@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_082017_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T08:32:07-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_082017\\assets\\s0_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_(22370909788).jpg?width=1920",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Carl Lender / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1676058,
+    "sha256":  "225079ef391e15ae06051dda1e9cbfe857c73eb6132fb104f64d0fc4313e36ea",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: server racks data center aisle. Real still animated: datacenter server racks, Carl Lender, CC BY 2.0, 6000x4000 source - endless server racks in a data center aisle, animated push-in for the tracking feel; cavernous near-empty scale, cold industrial grade and lone technician walking away NOT proven (no person claimed), honest mismatch, Claude decides. Exact Mixkit hallway/engineer clips rejected: Restricted License personal-use only. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Carl Lender / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: datacenter server racks, Carl Lender, CC BY 2.0, 6000x4000 source - endless server racks in a data center aisle, animated push-in for the tracking feel; cavernous near-empty scale, cold industrial grade and lone technician walking away NOT proven (no person claimed), honest mismatch, Claude decides. Exact Mixkit hallway/engineer clips rejected: Restricted License personal-use only"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/young-engineer-walking-through-data-center-22981/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "young engineer walking through data center 36s - exact lone-technician subject but free download personal use only under Restricted License, not commercial - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-server-rack-hallway-23216/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long server rack hallway 21s - exact aisle tracking subject but Restricted License personal use only - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long hallway in data center 15s - Restricted License personal use only - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:123Net_Data_Center_(DC2).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "123net / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "123Net datacenter walkway exact aisle but only 1024x680 (2011) - weaker than 6000x4000 primary, rejected"
+                    }
+                ]
+}
