@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:11:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b0_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+    "download_url":  "https://assets.mixkit.co/videos/4011/4011-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1403889,
+    "sha256":  "562b810618fd702401a69d7df53182b58171e95804e3087ed8a12c789c9eae4c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship stacked with colorful containers at sea. Real video: large container ship stacked high with multi-coloured containers (Maersk boxes visible) alongside blue gantry cranes at the unloading dock, 37s source, Mixkit Stock Video Free License, Koda frame-checked; at sea / leaving a grey 1956 New Jersey harbor NOT proven - container ship stacked with colorful containers exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: large container ship stacked high with multi-coloured containers (Maersk boxes visible) alongside blue gantry cranes at the unloading dock, 37s source, Mixkit Stock Video Free License, Koda frame-checked; at sea / leaving a grey 1956 New Jersey harbor NOT proven - container ship stacked with colorful containers exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-ship-out-in-the-ocean-27950/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "large container ship out in the ocean exact in subject but Restricted License - not usable, rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-sailing-in-the-sea-35347/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "cargo ship sailing in the sea close to query but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC-container-ship-iop-sc1.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "Brian Stansberry / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "actual container ship at sea but distant/hazy still - fallback only"
+                    }
+                ]
+}

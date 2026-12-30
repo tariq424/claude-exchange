@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:12:39-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b10_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping%20container%20stacks%20-%20Port%20of%20Rotterdam%20-%202017%20-%203.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Shipping%20container%20stacks%20-%20Port%20of%20Rotterdam%20-%202017%20-%203.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "AgainErick / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  948330,
+    "sha256":  "095f07f163f21d3d081acafefcaa6277200fd7c505424bdf57808893f3fb19be",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: shipping containers of different sizes stacked side by side. Real still animated: wall of shipping containers stacked four high side by side on the quay at the Port of Rotterdam, blue/red/green boxes of visibly differing lengths and liveries, 5184x3888 source, CC BY-SA 4.0, Koda frame-checked; 1960s mismatched designs and workers arguing over dimensions NOT proven - containers of different sizes stacked side by side exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping%20container%20stacks%20-%20Port%20of%20Rotterdam%20-%202017%20-%203.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "AgainErick / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: wall of shipping containers stacked four high side by side on the quay at the Port of Rotterdam, blue/red/green boxes of visibly differing lengths and liveries, 5184x3888 source, CC BY-SA 4.0, Koda frame-checked; 1960s mismatched designs and workers arguing over dimensions NOT proven - containers of different sizes stacked side by side exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/containers-in-a-trading-port-12442/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "containers in a trading port close in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/international-transport-containers-top-aerial-30393/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "top aerial of transport containers close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shipping%20container%20stacks%20-%20Port%20of%20Rotterdam%20-%202017%20-%205.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "AgainErick / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "stacked containers exact but uniform white reefer boxes, less size variety - fallback only"
+                    }
+                ]
+}

@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:12:31-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Loading%20Sacks%20on%20Ship%20Montreal%201920.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Loading%20Sacks%20on%20Ship%20Montreal%201920.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Anonymous, via McCord Stewart Museum (MP-0000.587.126) / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  627948,
+    "sha256":  "b742c31c934792552f53abbae9fae82c889145785f9d150db18c855cff740ad4",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: longshoremen hauling burlap sacks on cargo ship deck. Real still animated: 1920 Montreal dockworkers in work clothes and caps hauling sacks by hand-truck across a gangplank from a Canadian Pacific railcar into a cargo ship, public domain, Koda frame-checked; burlap coffee sacks specifically, crowded ship deck and 1950s date NOT proven and source is low resolution 738x605 (low_res_ok) - longshoremen hauling sacks onto a cargo ship exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Loading%20Sacks%20on%20Ship%20Montreal%201920.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Anonymous, via McCord Stewart Museum (MP-0000.587.126) / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: 1920 Montreal dockworkers in work clothes and caps hauling sacks by hand-truck across a gangplank from a Canadian Pacific railcar into a cargo ship, public domain, Koda frame-checked; burlap coffee sacks specifically, crowded ship deck and 1950s date NOT proven and source is low resolution 738x605 (low_res_ok) - longshoremen hauling sacks onto a cargo ship exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Wheat%20sacks%20being%20loaded%20onto%20the%20vessel%20MARESFIELD%20%289620470676%29.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "No restrictions",
+                        "attribution":  "Australian National Maritime Museum / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "sacks onto vessel in title but Koda frame-check shows only a distant steamship on the water, no sacks or workers visible - rejected on visual fit"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Stevedores%20ny%201912.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Lewis Hine / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "stevedores hand-loading barrels exact in era/work but barrels not sacks - fallback only"
+                    }
+                ]
+}

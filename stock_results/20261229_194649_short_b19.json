@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b19",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:14:29-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b19_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Ever%20Given%20ship%20stuck%20in%20the%20Suez%20Canal%20%2851329719336%29.png",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Ever%20Given%20ship%20stuck%20in%20the%20Suez%20Canal%20%2851329719336%29.png?width=1920",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Sentinel Hub / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1246209,
+    "sha256":  "7ed069e9826fa5b8f15b44a959dceeb8e235f452818cbe7ac0b981f931d8075e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: cargo ship stuck in narrow canal with containers piled high. Real still animated portrait: the actual Ever Given container ship wedged diagonally across the narrow Suez Canal in March 2021, containers stacked high along the deck, sandy banks either side, 1381x2324 source, CC BY 2.0, Koda frame-checked; tugboats and onlookers at the banks NOT proven at this satellite scale - cargo ship stuck in a narrow canal with containers piled high exact to query and event, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Ever%20Given%20ship%20stuck%20in%20the%20Suez%20Canal%20%2851329719336%29.png",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Sentinel Hub / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated portrait: the actual Ever Given container ship wedged diagonally across the narrow Suez Canal in March 2021, containers stacked high along the deck, sandy banks either side, 1381x2324 source, CC BY 2.0, Koda frame-checked; tugboats and onlookers at the banks NOT proven at this satellite scale - cargo ship stuck in a narrow canal with containers piled high exact to query and event, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container%20Ship%20%27Ever%20Given%27%20stuck%20in%20the%20Suez%20Canal%2C%20Egypt%20-%20March%2024th%2C%202021%20cropped.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Contains modified Copernicus Sentinel data 2021 / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "same Ever Given obstruction exact but landscape satellite crop, portrait source preferred - rejected in favour of portrait"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/ferri-crossing-a-canal-4085/",
+                        "source":  "Mixkit",
+                        "licence":  "unknown",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "ferry crossing a canal is not a stuck container ship and per-clip licence not verified - rejected"
+                    }
+                ]
+}

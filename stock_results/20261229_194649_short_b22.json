@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b22",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:14:38-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b22_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:MSC%20Texas%20-%20IMO%209286243%20-%20Callsign%20DCSY2%20at%20sunrise%2C%20Port%20of%20Antwerp%20pic12.JPG",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/MSC%20Texas%20-%20IMO%209286243%20-%20Callsign%20DCSY2%20at%20sunrise%2C%20Port%20of%20Antwerp%20pic12.JPG?width=1920",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Alf van Beem / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  731081,
+    "sha256":  "b4c2c12852728379eb3128f253fc9d76b586e3212c8c23d8ccd87281f56d48fd",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship leaving port at dawn with stacked boxes. Real still animated: MSC Texas container ship loaded with stacked coloured and white containers on calm water at sunrise in the Port of Antwerp, soft grey morning light, 4608x3456 source, CC0, Koda frame-checked; actually gliding out to open sea and endless terminal rows NOT proven - container ship with stacked boxes at dawn in port exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC%20Texas%20-%20IMO%209286243%20-%20Callsign%20DCSY2%20at%20sunrise%2C%20Port%20of%20Antwerp%20pic12.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Alf van Beem / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: MSC Texas container ship loaded with stacked coloured and white containers on calm water at sunrise in the Port of Antwerp, soft grey morning light, 4608x3456 source, CC0, Koda frame-checked; actually gliding out to open sea and endless terminal rows NOT proven - container ship with stacked boxes at dawn in port exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/flying-over-a-cargo-ship-leaving-a-port-35869/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "cargo ship leaving a port exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-arriving-to-container-terminal-30979/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "cargo ship arriving at container terminal close but Restricted License and arriving not leaving - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/aerial-tour-of-a-port-at-sunset-40076/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Free License but Koda frame-check shows a marina/coastal town at sunset with no container ship - rejected on visual fit"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:SunSet%20And%20Maersk%20Container%20Ship%20-%20panoramio.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 3.0",
+                        "attribution":  "XEON / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "container ship silhouette at sunset but distant and a credit mark is burned into the corner - rejected"
+                    }
+                ]
+}

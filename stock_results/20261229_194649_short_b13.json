@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b13",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:12:59-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b13_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+    "download_url":  "https://assets.mixkit.co/videos/4012/4012-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1622459,
+    "sha256":  "9618c1e618fe79259dfceaa4073914b61c0eb5a3c3c6df780c9e06313704b6fa",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: large modern container terminal with giant gantry cranes. Real video: large modern container terminal with a long row of giant blue gantry cranes unloading a massive container ship across calm harbour water, second ship in the distance, 34.3s source, Mixkit Stock Video Free License, Koda frame-checked; aerial overview, acres of coloured rows and small dockworker group NOT proven - large modern container terminal with giant gantry cranes exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cranes-working-on-unloading-dock-4012/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: large modern container terminal with a long row of giant blue gantry cranes unloading a massive container ship across calm harbour water, second ship in the distance, 34.3s source, Mixkit Stock Video Free License, Koda frame-checked; aerial overview, acres of coloured rows and small dockworker group NOT proven - large modern container terminal with giant gantry cranes exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/shenzhen-container-port-terminal-31027/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Shenzhen container port terminal exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/aerial-view-of-the-container-port-in-busan-30125/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "aerial container port in Busan close to shot but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hong-kong-cranes-a-container-port-working-31094/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "Hong Kong container port cranes working close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container-Terminal%20Bremerhaven%2002.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "H. Zell / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "giant gantry cranes exact but still with no ship - fallback only"
+                    }
+                ]
+}

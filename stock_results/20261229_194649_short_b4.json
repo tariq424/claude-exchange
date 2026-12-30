@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:12:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b4_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+    "download_url":  "https://assets.mixkit.co/videos/4450/4450-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1912606,
+    "sha256":  "94bd7becf2eaf38bcd429ae5b5acf9ea5a08c3bb87f0897d6adbde1c1c3bcbbd",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: truck loading shipping container onto ship dock. Real video: Tokyo industrial port, red gantry cranes moving stacked containers on/off a cargo ship on a cloudy afternoon with another container ship on the river behind, 20.3s source, Mixkit Stock Video Free License, Koda frame-checked; truck bed, rainy 1950s dock and named businessman NOT proven (no generic person presented as McLean) - containers being loaded by dock cranes onto a ship exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/workers-moving-containers-from-a-cargo-ship-4450/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: Tokyo industrial port, red gantry cranes moving stacked containers on/off a cargo ship on a cloudy afternoon with another container ship on the river behind, 20.3s source, Mixkit Stock Video Free License, Koda frame-checked; truck bed, rainy 1950s dock and named businessman NOT proven (no generic person presented as McLean) - containers being loaded by dock cranes onto a ship exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/container-cranes-unloading-a-cargo-ship-31019/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "container cranes unloading a cargo ship exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/unloading-a-cargo-ship-in-the-container-port-31024/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "unloading a cargo ship in the container port close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Hamburg%20Hafen%20Containerterminal.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Raimond Spekking / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "gantry cranes loading ship at Hamburg terminal exact in setting but still - fallback only"
+                    }
+                ]
+}

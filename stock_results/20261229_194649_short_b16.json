@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_194649_short_b16",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T20:14:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b16_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Automated%20Robots%20Replace%20Workers%20in%20China.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Automated%20Robots%20Replace%20Workers%20in%20China.jpg?width=1920",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Cory M. Grenier / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1210981,
+    "sha256":  "3dc02dd066c0952b62a165b2078378a522bd8c14273c04d2d8de15e4ff08d2e1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: smartphone being assembled with small parts on factory line. FALLBACK: real still animated, automated robot production line in a Chinese factory, CC BY-SA 2.0, Koda frame-checked. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Automated%20Robots%20Replace%20Workers%20in%20China.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Cory M. Grenier / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "FALLBACK: real still animated, automated robot production line in a Chinese factory, CC BY-SA 2.0, Koda frame-checked"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/working-in-a-electronics-factory-22033/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "working in an electronics factory close in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/robot-working-in-an-electronics-manufacturing-facility-47258/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "robot in electronics manufacturing close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Automated%20Robots%20Replace%20Workers%20in%20China.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Cory M. Grenier / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "factory robot line exact in setting but black-and-white still with no phone visible - fallback only"
+                    }
+                ]
+}
