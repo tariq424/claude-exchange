@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_133148_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T13:39:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_133148\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162198,
+    "sha256":  "0321ee4f19644a3f286d90ceb88526342bca1be53010375fc86c27dfbfd06bfc",
+    "notes":  "Free library track (D1480; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chill%20Wave.mp3 Title: Chill Wave by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Chill Wave Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: calm relaxed groove, synths bass drums and guitar, 100bpm, steady background under narrator, 90s; lo-fi hip hop, mellow keys, vinyl texture, orchestral brass and timpani specifically not claimed. Claude decides include/exclude."
+}

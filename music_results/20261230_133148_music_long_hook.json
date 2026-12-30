@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_133148_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T13:39:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_133148\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481815,
+    "sha256":  "1d473d9656d91c901ba3c35d14df6bebc3b4887544a8d6439ba656a54266f1d3",
+    "notes":  "Free library track (D1480; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magistar.mp3 Title: Magistar by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Magistar Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, choir with trumpets trombones tubas and percussion, driving epic mystical 79bpm, first 20s; deep drums specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
