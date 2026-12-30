@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_171000_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T17:22:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_171000\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162226,
+    "sha256":  "36130c7689567098c51fac8437ce24bbdf5056ee35493add52bdadf1a1543122",
+    "notes":  "Free library track (D1482; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/EDM%20Detection%20Mode.mp3 Title: EDM Detection Mode by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"EDM Detection Mode Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light electronic dance groove, synths and steady beat, unobtrusive background under narrator, 90s; choir pads and deep drums specifically not claimed. Claude decides include/exclude."
+}
