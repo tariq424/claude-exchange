@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_174929_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T17:58:18-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_174929\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481986,
+    "sha256":  "66102999f43036bba3688504ddd53b77965e7ac4e040bbc4deaf3d187e986d7a",
+    "notes":  "Free library track (D1483; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mechanolith.mp3 Title: Mechanolith by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Mechanolith Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic cinematic industrial opener, 141bpm, first 20s; choir pads, brass swell specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
