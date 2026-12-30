@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_091229_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T09:24:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_091229\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162167,
+    "sha256":  "3f0fb4e86cfcbd9c34f5b25b37a8dbf89abb6dc710fc59e1b07c4148460e4930",
+    "notes":  "Free library track (D1473; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3 Title: Peaceful Desolation by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Peaceful Desolation Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective low-key ambient underscore, brass timpani strings and winds, calming somber 54bpm, steady background under narrator, 90s; soft piano and pads specifically not claimed. Claude decides include/exclude."
+}

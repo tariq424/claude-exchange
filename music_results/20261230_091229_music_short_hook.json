@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_091229_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T09:24:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_091229\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482028,
+    "sha256":  "e24b4744318b01dc7ec079031cb1b251a206ed353d1877a57913f5157cfe5b56",
+    "notes":  "Free library track (D1473; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nerves.mp3 Title: Nerves by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Nerves Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, brass percussion strings and synths, epic intense suspenseful 135bpm, first 20s; electric piano, brushed drums specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
