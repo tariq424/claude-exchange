@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_171000_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T17:35:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_171000\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Cottingham_Road_Lidl_Toilet_Roll_Aisle.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Cottingham%20Road%20Lidl%20Toilet%20Roll%20Aisle.jpg?width=1600",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Robin S. Taylor / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1020970,
+    "sha256":  "bff68e53ac93b768b9555d6b69e374fec00c8d21a45a76884aac3f38efff36fd",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Aerial view of a vast warehouse aisle stacked with bulk toilet paper packages. HAND-SEARCH RUNG after harvest.py script trail (query warehouse aisle toilet paper packages, 4 candidates all failed judging, see rejected): real still animated landscape, supermarket aisle stacked both sides with palletised bulk toilet paper packages stretching away, shoppers in the distance, fluorescent ceiling lighting, 1600x1064 source, CC BY-SA 4.0, Koda frame-checked; vast warehouse, aerial view and lone worker NOT proven - it is a Lidl supermarket aisle at eye level with shoppers - aisle stacked with bulk toilet paper packages exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Cottingham_Road_Lidl_Toilet_Roll_Aisle.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Robin S. Taylor / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query warehouse aisle toilet paper packages, 4 candidates all failed judging, see rejected): real still animated landscape, supermarket aisle stacked both sides with palletised bulk toilet paper packages stretching away, shoppers in the distance, fluorescent ceiling lighting, 1600x1064 source, CC BY-SA 4.0, Koda frame-checked; vast warehouse, aerial view and lone worker NOT proven - it is a Lidl supermarket aisle at eye level with shoppers - aisle stacked with bulk toilet paper packages exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/store-attendant-in-clothing-warehouse-r6edqltqjn/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: clothing warehouse worker, Koda frame-checked - no toilet paper, rejected as primary (kept only as download fallback)"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/waiting-for-check-in-hotel-lobby-scene/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: hotel lobby check-in, no warehouse aisle or toilet paper - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/supermarket-self-service-weighing-station/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: supermarket weighing station (premium direct file), wrong subject and premium flag - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/fresh-kiwifruit-selection-at-market/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4: kiwifruit at market, wrong subject - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Empty_toilet_roll_shelves_in_Booker_cash_%26_carry,_Moray_Road,_during_the_coronavirus_pandemic_(geograph_6417570).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Vieve Forward / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: empty toilet roll shelves in cash and carry - opposite of stacked bulk stock, rejected"
+                    }
+                ]
+}

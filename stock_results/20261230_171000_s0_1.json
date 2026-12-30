@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_171000_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T17:35:50-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_171000\\assets\\s0_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter%20Server%20Racks%20(22370909788).jpg?width=1920",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Carl Lender from Sunrise, USA / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1676058,
+    "sha256":  "225079ef391e15ae06051dda1e9cbfe857c73eb6132fb104f64d0fc4313e36ea",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Low angle tracking shot through a wide data center corridor, rows of silent server racks. HAND-SEARCH RUNG after harvest.py script trail (query data center corridor server racks, only candidate an office corridor, see rejected): real still animated landscape, long row of tall server racks along one side of a wide data center corridor with raised tile floor stretching away, 6000x4000 source, CC BY 2.0, Koda frame-checked; low angle tracking shot, darkness and faint blue indicator glow NOT proven - it is brightly lit by white ceiling panels and mostly empty racks - data center corridor with server rack rows exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Carl Lender from Sunrise, USA / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query data center corridor server racks, only candidate an office corridor, see rejected): real still animated landscape, long row of tall server racks along one side of a wide data center corridor with raised tile floor stretching away, 6000x4000 source, CC BY 2.0, Koda frame-checked; low angle tracking shot, darkness and faint blue indicator glow NOT proven - it is brightly lit by white ceiling panels and mostly empty racks - data center corridor with server rack rows exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/walking-to-work-office-corridor-stroll/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (only candidate): office corridor walk, no server racks or data center - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: small bright server room with two rack stacks, Koda frame-checked - not a wide corridor, rejected as primary"
+                    }
+                ]
+}
