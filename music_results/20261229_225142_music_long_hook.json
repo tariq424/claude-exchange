@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_225142_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T22:59:48-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_225142\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481945,
+    "sha256":  "1ae37a2a91ba8ecd5922a30f6459cb3b63d5c5c6db15548a6589f916b5d3f9a1",
+    "notes":  "Free library track (D1463; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3 Title: Heroic Age by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Heroic Age Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: epic driving orchestral opener, brass (trombones/tuba) swell, cellos/basses strings and percussion, 129bpm, first 20s; low piano and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}

@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_225142_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T22:59:57-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_225142\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162224,
+    "sha256":  "2d24e83f99d2900d789fe435dd9dd11747dcf4ab141f82b32db0ddbfae52944c",
+    "notes":  "Free library track (D1463; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3 Title: Voxel Revolution by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Voxel Revolution Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy dance groove, grooving bright synths and percussion, 122bpm, steady quiet background under narrator, 90s; soft four-on-the-floor specifically, choir pads and deep drums not claimed. Claude decides include/exclude."
+}
