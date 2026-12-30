@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_105404_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T11:06:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_105404\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481984,
+    "sha256":  "22280afbaa25ea9b4ef9480253f67830cec7a25901c5a388e3e115eb25889383",
+    "notes":  "Free library track (D1479; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Americana.mp3 Title: Americana by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Americana Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s from 110s. Fit: dramatic orchestral epic uplifting 104bpm, cellos winds french horns trombones tubas and percussion, 20s from 110s build where brass piles on; ambient textures, slow cello opening and clean closing hit not claimed, faded in/out. Claude decides include/exclude."
+}
