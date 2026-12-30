@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_020942_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T02:40:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_020942\\assets\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:TLV-FlyDubai%20Boeing%20737%20MAX8%20A6-FMH.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/TLV-FlyDubai%20Boeing%20737%20MAX8%20A6-FMH.jpg?width=1920",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "ronen fefer / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  720370,
+    "sha256":  "f787c08b7b57cdfa2b47b5364a5fcd8c66a6f0b2a8c917fcb93bcd2b8e9c0411",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: passenger jet descending steeply through clouds. Real still animated: actual flydubai Boeing 737 MAX 8 (A6-FMH, same type/airline as FZ1073, not the incident aircraft) in flight, white fuselage with blue/orange tail seen from below against clear blue sky, 4655x2618 source, CC BY-SA 2.0, Koda frame-checked; steep nose-down descent, broken clouds, desert terrain and dusk NOT proven - passenger jet in flight exact in subject/airline, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:TLV-FlyDubai%20Boeing%20737%20MAX8%20A6-FMH.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "ronen fefer / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual flydubai Boeing 737 MAX 8 (A6-FMH, same type/airline as FZ1073, not the incident aircraft) in flight, white fuselage with blue/orange tail seen from below against clear blue sky, 4655x2618 source, CC BY-SA 2.0, Koda frame-checked; steep nose-down descent, broken clouds, desert terrain and dusk NOT proven - passenger jet in flight exact in subject/airline, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/passenger-plane-flying-towards-clouds-28004/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "passenger plane towards clouds exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/airplane-going-through-the-clouds-7081/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "airplane through clouds exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-through-clouds-17999/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane through clouds exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/airplane-in-flight-seen-near-a-road-2631/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "free video of jet under grey clouds but plane distant/small over a house - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Flydubai%20737%208-MAX%20%28A6-FMN%29%20taking%20off%20from%20Pisa%20airport%2C%20P4%20parking%2C%202024.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Marcxosm / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "flydubai 737 MAX in flight but already delivered yesterday for same-story job 20261229_220207 - not repeated"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Flydubai%20Boeing%20737%20A6-FMG%20Krakow%202024%20%2801%29.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Bahnfrend / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "flydubai 737 MAX but parked on apron being towed, not in flight - rejected"
+                    }
+                ]
+}
