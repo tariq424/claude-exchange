@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_103453_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T10:43:09-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_103453\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162216,
+    "sha256":  "7e60e5ce3e979311ecc776809216ff65805eba75478f1fb023921cde42f6d6a2",
+    "notes":  "Free library track (D1477; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disco%20Medusae.mp3 Title: Disco Medusae by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Disco Medusae Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy disco dance groove, steady beat 117bpm, unobtrusive background under narrator, 90s; orchestral brass and timpani specifically not claimed. Claude decides include/exclude."
+}
