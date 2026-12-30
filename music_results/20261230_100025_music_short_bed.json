@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_100025_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T10:13:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_100025\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2401994,
+    "sha256":  "775e75d44311fc23dd45364f47c3cd394090053a3b1a6f476e8af27ef716f933",
+    "notes":  "Free library track (D1475; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkness%20is%20Coming.mp3 Title: Darkness is Coming by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Darkness is Coming Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective dark ambient underscore, steady quiet background under narrator, slow, 90s; soft piano, pads, orchestral brass and timpani specifically not claimed. Claude decides include/exclude."
+}
