@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261230_100025_101355",
+ "created_at": "2026-12-30T10:13:55",
+ "job_id": "20261230_100025",
+ "requests": [
+  {
+   "request_id": "20261230_100025_short_b0",
+   "beat": "b0",
+   "kind": "short",
+   "query": "flydubai plane descending over desert",
+   "shot": "Aerial view of a white single-aisle passenger jet with a plain dark blue tail descending steeply over flat desert terrain, banking through scattered clouds at dusk, cabin windows glowing faintly from within",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of flydubai plane descending over desert that allows commercial use.",
+   "people_allowed": true,
+   "context": "our take: unverified or not, everyone on board had the worst two minutes of their year",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261230_100025\\assets\\short_b0_stock.mp4",
+   "batch": "20261230_100025_101355",
+   "sent_at": 1798643635.8955693
+  },
+  {
+   "request_id": "20261230_100025_short_b3",
+   "beat": "b3",
+   "kind": "short",
+   "query": "worried passengers in aircraft cabin",
+   "shot": "Low angle view down an aircraft cabin aisle at night, standing passengers glancing toward an open cockpit door with red emergency lighting reflecting off overhead bins, rumpled seatbacks, tense and confused expressions",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of worried passengers in aircraft cabin that allows commercial use.",
+   "people_allowed": true,
+   "context": "honestly, the only thing falling faster than the plane was the accuracy of the first reports",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261230_100025\\assets\\short_b3_stock.mp4",
+   "batch": "20261230_100025_101355",
+   "sent_at": 1798643635.8955693
+  }
+ ]
+}
