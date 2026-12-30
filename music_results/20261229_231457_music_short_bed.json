@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_231457_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:22:14-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162194,
+    "sha256":  "10286b8ba432f0b02028f940914fc478c91a21c6f4cb9409f7ca79e7817cc4ca",
+    "notes":  "Free library track (D1464; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3 Title: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: cheerful sunny glockenspiel/marimba-led instrumental, bright and loopable, quiet steady background under narrator, 90s; ukulele, claps, choir pads and deep drums specifically not claimed. Claude decides include/exclude."
+}
