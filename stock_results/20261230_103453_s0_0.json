@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_103453_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T10:49:06-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_103453\\\\assets\\\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/CERN%20Computer%20Center%2002.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "SimonWaldherr / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1259109,
+    "sha256":  "fa747a8a2fe07bb21430679acf216c06720373411afcf6b7c0d904ca5ec773eb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Vast dimly lit data center hallway stretching into darkness. HAND-SEARCH RUNG after harvest.py script trail (query dimly lit data center hallway server racks, 4 candidates all failed judging, see rejected): real still animated landscape, actual CERN Computer Center aisle/hallway between long rows of tall server racks stretching away, green and blue indicator lights on rack units at right, green/white cabling overhead, 5346x3564 source, CC BY-SA 4.0, Koda frame-checked; vast scale, dim lighting and stretching into darkness NOT proven - it is brightly lit by white ceiling lights with an orange door at the far end and a blue rope barrier in the foreground - data center hallway between server rack rows exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "SimonWaldherr / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query dimly lit data center hallway server racks, 4 candidates all failed judging, see rejected): real still animated landscape, actual CERN Computer Center aisle/hallway between long rows of tall server racks stretching away, green and blue indicator lights on rack units at right, green/white cabling overhead, 5346x3564 source, CC BY-SA 4.0, Koda frame-checked; vast scale, dim lighting and stretching into darkness NOT proven - it is brightly lit by white ceiling lights with an orange door at the far end and a blue rope barrier in the foreground - data center hallway between server rack rows exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/fluffy-white-owl-perched-in-a-dimly-lit-forest-scene-100499/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: owl/lanterns in dim forest scene, no data center - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/woman-in-white-gasps-at-window-in-dimly-lit-room-100573/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: woman gasping at window in dim room, no server racks - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/men-at-a-poker-table-in-a-dimly-lit-room-100418/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: men at poker table in dim room, Koda frame-checked - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-in-red-floral-jacket-in-a-dimly-lit-underground-100432/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4: man in red floral jacket underground, no data center - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: small bright server room with two rack stacks, Koda frame-checked - not a vast hallway, rejected as primary"
+                    }
+                ]
+}
