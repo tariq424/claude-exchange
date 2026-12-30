@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_025233_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T03:16:48-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_025233\\\\assets\\\\s0_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/CERN%20Computer%20Center%2002.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "SimonWaldherr / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1259109,
+    "sha256":  "fa747a8a2fe07bb21430679acf216c06720373411afcf6b7c0d904ca5ec773eb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Slow dolly forward through an aisle of tall server racks. Real still animated push-in simulating dolly forward: empty aisle between two long rows of tall server racks at CERN computer centre, small blinking lights, cables overhead, orange door at far end, blue barrier rope in foreground, 5346x3564 source, CC BY-SA 4.0, Koda frame-checked; real dolly video, dim lighting and low angle NOT proven (bright, eye-level still) - rack aisle exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "SimonWaldherr / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated push-in simulating dolly forward: empty aisle between two long rows of tall server racks at CERN computer centre, small blinking lights, cables overhead, orange door at far end, blue barrier rope in foreground, 5346x3564 source, CC BY-SA 4.0, Koda frame-checked; real dolly video, dim lighting and low angle NOT proven (bright, eye-level still) - rack aisle exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/data-center-at-night-24033/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "data center at night exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long hallway aisle exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "bluish hallway exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-servers-in-a-datacenter-20822/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "large servers exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "real video but small bright server room, not vast dark hall or rack aisle, Koda frame-checked 2s/20s - rejected for these beats"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:CERN_data_centre.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Unnerving duck / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "exterior of CERN data centre building, not interior aisle - rejected"
+                    }
+                ]
+}

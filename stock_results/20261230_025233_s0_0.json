@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_025233_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T03:16:43-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_025233\\\\assets\\\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/BalticServers%20data%20center.jpg?width=1920",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "BalticServers.com / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1528578,
+    "sha256":  "02ba1064f80a1e6c57dc12fe7b44372f214d6fc20625334522c9d9861ce33319",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Vast dark data center hall with rows of server racks. Real still animated: dark data-center wall of tall server racks in rows receding left, cold blue indicator lights glowing across mostly dark units, 2048x1360 source, CC BY-SA 3.0, Koda frame-checked; vast hall scale and aerial view down a long aisle NOT proven - dark blue rack rows exact in subject/mood, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: dark data-center wall of tall server racks in rows receding left, cold blue indicator lights glowing across mostly dark units, 2048x1360 source, CC BY-SA 3.0, Koda frame-checked; vast hall scale and aerial view down a long aisle NOT proven - dark blue rack rows exact in subject/mood, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/data-center-at-night-24033/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "data center at night exact in subject but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "long hallway aisle exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "bluish hallway exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-servers-in-a-datacenter-20822/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "large servers exact but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/database-storage-of-a-server-5028622/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "real video but small bright server room, not vast dark hall or rack aisle, Koda frame-checked 2s/20s - rejected for these beats"
+                    }
+                ]
+}
