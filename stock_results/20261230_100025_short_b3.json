@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_100025_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T10:23:26-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_100025\\\\assets\\\\short_b3_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai,_2022.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai%2C_2022.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Kgbo / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1608705,
+    "sha256":  "61322c1c1275db4b9a2ab643a25a8ec96237e8dbed576af11b0c7ad4e0473531",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: worried passengers in aircraft cabin. HAND-SEARCH RUNG after harvest.py script trail (4 candidates all failed judging, see rejected): real still animated, actual flydubai Boeing 737 MAX economy cabin at night looking down the aisle, passengers seated, seatback screens lit, blue mood lighting on ceiling, 4032x3024 source, CC BY-SA 4.0, Koda frame-checked; worried/standing passengers, open cockpit door and red emergency lighting NOT proven - passengers in a flydubai cabin at night exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Economy_class_cabin_interior_of_Boeing_737_MAX_aircraft_of_Flydubai,_2022.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Kgbo / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (4 candidates all failed judging, see rejected): real still animated, actual flydubai Boeing 737 MAX economy cabin at night looking down the aisle, passengers seated, seatback screens lit, blue mood lighting on ceiling, 4032x3024 source, CC BY-SA 4.0, Koda frame-checked; worried/standing passengers, open cockpit door and red emergency lighting NOT proven - passengers in a flydubai cabin at night exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/worried-woman-talking-on-phone-in-city/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: worried woman on phone outdoors in a city, no aircraft cabin - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/footage-inside-the-flying-airplane-4753786/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: wing over clouds from window, no passengers or cabin interior - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/waiting-for-check-in-hotel-lobby-scene/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: hotel lobby check-in scene, not an aircraft cabin - rejected"
+                    }
+                ]
+}

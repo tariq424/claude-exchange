@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_100025_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T10:23:17-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_100025\\\\assets\\\\short_b0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:FlyDubai,_A6-FMA,_Boeing_737-8_MAX_(45620442622).jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/FlyDubai%2C_A6-FMA%2C_Boeing_737-8_MAX_(45620442622).jpg?width=1920",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "Anna Zvereva from Tallinn, Estonia / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  491717,
+    "sha256":  "d522918d2bfe0f19b84e044b271f11bb5f192274c2ff8ef18f362ea3d451161b",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: flydubai plane descending over desert. HAND-SEARCH RUNG after harvest.py script trail (4 candidates all failed judging, see rejected): real still animated, actual flydubai Boeing 737 MAX 8 A6-FMA airborne just off the runway, white fuselage with flydubai titles and blue/orange tail, 1200x800 source (low_res_ok), CC BY-SA 2.0, Koda frame-checked; descending over desert, banking, clouds and dusk NOT proven - it is climbing away on takeoff over a green airfield, actual flydubai jet exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:FlyDubai,_A6-FMA,_Boeing_737-8_MAX_(45620442622).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Anna Zvereva from Tallinn, Estonia / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (4 candidates all failed judging, see rejected): real still animated, actual flydubai Boeing 737 MAX 8 A6-FMA airborne just off the runway, white fuselage with flydubai titles and blue/orange tail, 1200x800 source (low_res_ok), CC BY-SA 2.0, Koda frame-checked; descending over desert, banking, clouds and dusk NOT proven - it is climbing away on takeoff over a green airfield, actual flydubai jet exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/window-view-of-a-plane-taxiing-at-dubai-airport-12605434/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: window view taxiing at Dubai airport, Emirates jets at terminal - not descending, rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/twilight-landing-airplane-descends/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: Coverr premium, watermarked coverr+ in frame - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/plane-landing-in-india-fm7myit2et/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: red/white turboprop landing in India, not a flydubai jet, no desert - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Fly_Dubai_Boeing_737_at_Dubai.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "N82khan / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: flydubai 737 MAX A6-FMB parked at Dubai gate at dusk through terminal glass - not airborne/descending, rejected"
+                    }
+                ]
+}
