@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261230_091229_092306",
+ "created_at": "2026-12-30T09:23:06",
+ "job_id": "20261230_091229",
+ "requests": [
+  {
+   "request_id": "20261230_091229_short_b2",
+   "beat": "b2",
+   "kind": "short",
+   "query": "passenger jet descending steeply through clouds",
+   "shot": "Low angle looking up at a white single-aisle passenger jet with a plain dark blue tail, nose angled steeply downward, diving through scattered clouds over desert at dusk, seen from a low angle against a pale sky, urgent and tense",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of passenger jet descending steeply through clouds that allows commercial use.",
+   "people_allowed": true,
+   "context": "The in-flight entertainment was a PowerPoint on regional geopolitics.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261230_091229\\assets\\short_b2_stock.mp4",
+   "batch": "20261230_091229_092306",
+   "sent_at": 1798640586.3323646
+  },
+  {
+   "request_id": "20261230_091229_short_b3",
+   "beat": "b3",
+   "kind": "short",
+   "query": "F-35 fighter jet taking off at night",
+   "shot": "Inside a passenger jet cabin, anxious travelers standing in the aisle looking toward the closed cockpit door at the front, one person in a white t-shirt near the front, warm dim cabin lighting, over-the-shoulder shot from the rear, tense expressions",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of F-35 fighter jet taking off at night that allows commercial use.",
+   "people_allowed": true,
+   "context": "Our take: every nationality is getting a starring role in the rumor mill before an investigation has said a single word, which is a masterclass in doing the black box's job from a group chat.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261230_091229\\assets\\short_b3_stock.mp4",
+   "batch": "20261230_091229_092306",
+   "sent_at": 1798640586.3323646
+  }
+ ]
+}
