@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_073937_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T07:56:53-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_073937\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2161672,
+    "sha256":  "5c3b40945225c9cdaf8211c41faed68b6cdc455343ce99480a8cbd1da0789a4d",
+    "notes":  "Free library track (D1471; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghostpocalypse%20-%203%20Road%20of%20Trials.mp3 Title: Ghostpocalypse - 3 Road of Trials by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Ghostpocalypse - 3 Road of Trials Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective ambient underscore, piano with synths, slow 68bpm, steady quiet background under narrator, 90s; electric piano and brushed drums specifically not claimed. Claude decides include/exclude."
+}

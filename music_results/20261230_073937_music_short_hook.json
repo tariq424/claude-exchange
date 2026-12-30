@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_073937_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T07:56:47-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_073937\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481981,
+    "sha256":  "e650f563b5ef39eb7d29f58789e013389cda3e6f3176b19b00add01a48e75552",
+    "notes":  "Free library track (D1471; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Minima.mp3 Title: Minima by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Minima Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic intense suspenseful orchestral opener, trumpets trombones horns flute percussion and timpani, 165bpm, first 20s; world percussion specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
