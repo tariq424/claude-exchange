@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_220207_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T22:22:02-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_220207\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  481974,
+    "sha256":  "78facc6701fcc800a9683f48862aa5f17a011da5098230ea84e8e097aa3edd27",
+    "notes":  "Free library track (D1461; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Full%20On.mp3 Title: Full On by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Full On Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, big drums and brass swell with strings (cellos, French horns, trombones, violins, percussion), first 20s; low piano and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
