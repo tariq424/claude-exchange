@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_174929_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T18:10:35-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_174929\\\\assets\\\\short_b0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Type_T2-SE-A1_tanker_Hat_Creek_underway_at_sea_on_16_August_1943.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Type_T2-SE-A1_tanker_Hat_Creek_underway_at_sea_on_16_August_1943.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Navy / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  563909,
+    "sha256":  "13b7d0262c857e4d3c0c04737112638fae40b9c96d229e5794295dacf277cd3a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: 1950s cargo ship leaving industrial harbor. HAND-SEARCH RUNG after harvest.py script trail (query 1950s cargo ship leaving industrial harbor, 4 candidates all failed judging incl 2 Coverr premium, see rejected): real black-and-white still animated, actual WWII T2-SE-A1 tanker Hat Creek underway at sea 16 Aug 1943, the exact tanker type converted into Ideal X, 2630x964 source, Public domain US Navy, Koda frame-checked; this is NOT Ideal X herself, no Newark pier, no trailers on deck and no dock workers - honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Type_T2-SE-A1_tanker_Hat_Creek_underway_at_sea_on_16_August_1943.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Navy / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query 1950s cargo ship leaving industrial harbor, 4 candidates all failed judging incl 2 Coverr premium, see rejected): real black-and-white still animated, actual WWII T2-SE-A1 tanker Hat Creek underway at sea 16 Aug 1943, the exact tanker type converted into Ideal X, 2630x964 source, Public domain US Navy, Koda frame-checked; this is NOT Ideal X herself, no Newark pier, no trailers on deck and no dock workers - honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/seashore-serenity-with-distant-ships/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: beach surf with distant ships on horizon, Koda frame-checked - no harbor/tanker subject, rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/workers-leaving-the-office-lr3pnpxeoi/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: Coverr premium file, office workers - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/pensive-woman-in-hallway/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: woman in hallway, no ship - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/stroll-by-the-marina-at-dusk/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4: Coverr premium marina stroll - hard reject"
+                    }
+                ]
+}

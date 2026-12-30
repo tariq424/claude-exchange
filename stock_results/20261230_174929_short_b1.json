@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_174929_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T18:10:41-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_174929\\\\assets\\\\short_b1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:LONGSHOREMEN_UNLOAD_CARGO_FROM_SHIPS_AT_DUNDALK_TERMINAL_A_MARYLAND_PORT_AUTHORITY_FACILITY_-_NARA_-_546796.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/LONGSHOREMEN%20UNLOAD%20CARGO%20FROM%20SHIPS%20AT%20DUNDALK%20TERMINAL%20A%20MARYLAND%20PORT%20AUTHORITY%20FACILITY%20-%20NARA%20-%20546796.jpg?width=1440",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. National Archives (NARA 546796) / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  689574,
+    "sha256":  "89d13b92044435c5f7ce85cc00e480ff70b1b90f3ce8cc93645f634a57f2e08a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: dock workers loading crates from cargo ship 1950s. HAND-SEARCH RUNG after harvest.py script trail (query dock workers loading crates cargo ship, 4 candidates all failed judging, see rejected): real portrait still animated, low angle looking up at longshoreman in cap in foreground, bow of freighter President Jackson behind, sling of tires hoisted overhead on cargo boom at Dundalk Terminal, 2015x3000 source, Public domain NARA, Koda frame-checked; era is later than 1950s and cargo is tires not crates/sacks/barrels - break-bulk hand-and-sling loading exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:LONGSHOREMEN_UNLOAD_CARGO_FROM_SHIPS_AT_DUNDALK_TERMINAL_A_MARYLAND_PORT_AUTHORITY_FACILITY_-_NARA_-_546796.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. National Archives (NARA 546796) / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query dock workers loading crates cargo ship, 4 candidates all failed judging, see rejected): real portrait still animated, low angle looking up at longshoreman in cap in foreground, bow of freighter President Jackson behind, sling of tires hoisted overhead on cargo boom at Dundalk Terminal, 2015x3000 source, Public domain NARA, Koda frame-checked; era is later than 1950s and cargo is tires not crates/sacks/barrels - break-bulk hand-and-sling loading exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-robot-vacuum-cleaner-charging-at-the-dock-station-erjyfpqvkt/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: robot vacuum at charging dock, no ship/workers - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/construction-workers-uvbayqffej/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: modern construction workers, no cargo ship - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/workers-carrying-a-toilet-l3bt0uunfv/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: workers carrying a toilet - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/cleaning-a-boat-on-the-dock-9hn8df2stt/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4: cleaning a small boat on a dock, no break-bulk loading - rejected"
+                    },
+                    {
+                        "page_url":  "https://archive.org/details/73522FreighterInPort",
+                        "source":  "Internet Archive",
+                        "licence":  "unknown",
+                        "attribution":  "Periscope Film",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: 1953 A Freighter in Port film, no licence stated in item metadata - not kosher, rejected"
+                    }
+                ]
+}

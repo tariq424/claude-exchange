@@ -1,0 +1,78 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_174929_short_b5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T18:11:59-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_174929\\\\assets\\\\short_b5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/seashore-serenity-with-distant-ships/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-seashore-serenity-with-distant-ships/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1784861,
+    "sha256":  "c6ef386488c81ed5418816a91ac5555b9a84655120f379eb3c38cd2e53981f75",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: aerial view mega container ship in open ocean. FALLBACK: real video, distant ships on ocean horizon over surf, Coverr License, Koda frame-checked - weak. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/seashore-serenity-with-distant-ships/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "FALLBACK: real video, distant ships on ocean horizon over surf, Coverr License, Koda frame-checked - weak"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/ai-generated-aerial-view-of-a-dubai-like-modern-cityscape/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: AI-generated Dubai-like cityscape, no container ship - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/seashore-serenity-with-distant-ships/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: distant ships from beach, not aerial/mega - rejected as primary"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/sun-shining-over-the-ocean-piplgoew3c/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: sun over ocean, no ship - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/big-waves-crashing-on-a-majestic-rocky-shore-nrgbgrjcne/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4: Coverr premium waves on rocky shore - hard reject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-area-on-a-cargo-ship-shoreline-aerial-view-36337/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: excellent aerial container terminal frame-checked but free download Restricted personal-use only - licence reject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-ship-out-in-the-ocean-27950/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: container ship in ocean frame-checked but Restricted personal-use only - licence reject"
+                    }
+                ]
+}

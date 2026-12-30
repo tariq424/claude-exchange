@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_174929_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T18:10:56-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_174929\\\\assets\\\\short_b3_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+    "download_url":  "https://assets.mixkit.co/videos/4011/4011-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1403889,
+    "sha256":  "562b810618fd702401a69d7df53182b58171e95804e3087ed8a12c789c9eae4c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container ship berthed at modern terminal with large crane. SCRIPT RUNG harvest.py candidate 1 accepted after Koda frame-judging and licence verification on source page (Free Download for commercial or personal use under Mixkit Stock Video Free License, NOT Restricted): real video, container ship full of multi-colored Maersk containers berthed at unloading dock, large blue gantry cranes towering over ship, 1280x720 37s, Koda frame-checked at 2s; old London docks/Thames warehouses NOT shown - modern terminal exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/cargo-ship-full-of-containers-4011/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 1 accepted after Koda frame-judging and licence verification on source page (Free Download for commercial or personal use under Mixkit Stock Video Free License, NOT Restricted): real video, container ship full of multi-colored Maersk containers berthed at unloading dock, large blue gantry cranes towering over ship, 1280x720 37s, Koda frame-checked at 2s; old London docks/Thames warehouses NOT shown - modern terminal exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/seashore-serenity-with-distant-ships/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: beach surf distant ships, no terminal/crane - rejected as primary"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-robot-vacuum-cleaner-charging-at-the-dock-station-erjyfpqvkt/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3: robot vacuum charging dock - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/large-container-ships-with-cranes-in-the-commercial-port-novorossiysk-46500/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "hand-check: container ships with cranes Novorossiysk but free download is Restricted personal-use only - licence reject"
+                    }
+                ]
+}
