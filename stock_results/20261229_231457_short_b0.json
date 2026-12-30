@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_231457_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:32:23-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\short_b0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Type%20T2-SE-A1%20tanker%20Hat%20Creek%20underway%20at%20sea%20on%2016%20August%201943.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Type%20T2-SE-A1%20tanker%20Hat%20Creek%20underway%20at%20sea%20on%2016%20August%201943.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Navy / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  563909,
+    "sha256":  "13b7d0262c857e4d3c0c04737112638fae40b9c96d229e5794295dacf277cd3a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: old tanker ship leaving port 1950s. Real still animated: black-and-white U.S. Navy photo of the T2-SE-A1 tanker Hat Creek underway at sea in 1943, long low tanker hull with deck piping and wake, 2630x964 source, public domain, Koda frame-checked; this is the same T2 tanker type the Ideal X was converted from, but it is NOT the Ideal X herself, carries no deck containers, and no New Jersey harbor, deckhands at the rail or 1956 date are proven - old tanker ship underway exact in type/subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Type%20T2-SE-A1%20tanker%20Hat%20Creek%20underway%20at%20sea%20on%2016%20August%201943.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Navy / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: black-and-white U.S. Navy photo of the T2-SE-A1 tanker Hat Creek underway at sea in 1943, long low tanker hull with deck piping and wake, 2630x964 source, public domain, Koda frame-checked; this is the same T2 tanker type the Ideal X was converted from, but it is NOT the Ideal X herself, carries no deck containers, and no New Jersey harbor, deckhands at the rail or 1956 date are proven - old tanker ship underway exact in type/subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Ideal%20X.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Karsten Kunibert / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "actual Ideal X file on Commons but Koda frame-check shows a black-and-white line plan/profile drawing of the ship, not a photograph - rejected on visual fit"
+                    }
+                ]
+}

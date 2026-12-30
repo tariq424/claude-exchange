@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_231457_short_b4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:41:22-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\short_b4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Havenarbeiders%20op%20een%20vrachtschip%20bezig%20met%20lossen%20van%20zakken%20graan.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Havenarbeiders%20op%20een%20vrachtschip%20bezig%20met%20lossen%20van%20zakken%20graan.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Unknown author / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1173305,
+    "sha256":  "848ad26405f7c50b0590910b5e9e33cef3157178a07d298078c0ea580310e17a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: dockworkers unloading cargo ship 1950s. Real still animated: black-and-white photo of dockworkers on a cargo ship deck unloading heavy grain sacks, one man bent under a sack on his shoulders, others standing among sacks and ship fittings, 4420x3336 source, public domain, Koda frame-checked; 1950s date, coffee sacks, wooden crates, oil barrels, ropes/nets and crowded pier NOT proven and dress suggests an earlier era - dockworkers unloading sacks from a cargo ship exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Havenarbeiders%20op%20een%20vrachtschip%20bezig%20met%20lossen%20van%20zakken%20graan.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Unknown author / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: black-and-white photo of dockworkers on a cargo ship deck unloading heavy grain sacks, one man bent under a sack on his shoulders, others standing among sacks and ship fittings, 4420x3336 source, public domain, Koda frame-checked; 1950s date, coffee sacks, wooden crates, oil barrels, ropes/nets and crowded pier NOT proven and dress suggests an earlier era - dockworkers unloading sacks from a cargo ship exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://artsandculture.google.com/asset/WQHxJYKgXY-VGw",
+                        "source":  "Google Arts \u0026 Culture / LIFE",
+                        "licence":  "Personal non-commercial use only",
+                        "attribution":  "Walter Sanders / LIFE",
+                        "verdict":  "rejected",
+                        "why":  "workers unloading ship New York 1959 exact in era/subject but licence is personal non-commercial only - rejected on licence"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Loading%20Sacks%20on%20Ship%20Montreal%201920.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Anonymous / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dockworkers hauling sacks onto a ship exact in substance but low resolution 738x605 and already delivered earlier today for job 20261229_194649 - fallback only, not repeated as primary"
+                    }
+                ]
+}

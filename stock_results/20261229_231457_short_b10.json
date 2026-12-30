@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_231457_short_b10",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:41:57-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\short_b10_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Alexandra%20dock%20derelict%20goods%20loading%20pier%20-%20geograph.org.uk%20-%201016434.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandra%20dock%20derelict%20goods%20loading%20pier%20-%20geograph.org.uk%20-%201016434.jpg?width=1920",
+    "license":  "CC BY-SA 2.0",
+    "licence":  "CC BY-SA 2.0",
+    "attribution":  "philld / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  650171,
+    "sha256":  "0c6e2aae6f522f1f4b018e90a0096b075e6d784394bdc77b1fda1a8b2155045f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: abandoned old docks and pier buildings. Real still animated: derelict goods loading pier at Alexandra/Victoria docks, Hull - rotting timber pier deck and rusted curved rails collapsing into muddy dock water, empty berth where ships once loaded, 640x426 source (low_res_ok, will upscale soft in portrait), CC BY-SA 2.0, Koda frame-checked; massive modern container ship gliding past, waterside warehouse buildings and aerial view NOT proven - abandoned old dock pier exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Alexandra%20dock%20derelict%20goods%20loading%20pier%20-%20geograph.org.uk%20-%201016434.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "philld / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: derelict goods loading pier at Alexandra/Victoria docks, Hull - rotting timber pier deck and rusted curved rails collapsing into muddy dock water, empty berth where ships once loaded, 640x426 source (low_res_ok, will upscale soft in portrait), CC BY-SA 2.0, Koda frame-checked; massive modern container ship gliding past, waterside warehouse buildings and aerial view NOT proven - abandoned old dock pier exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:The%20derelict%20pier%20at%20Sharpness%20docks%20-%20geograph.org.uk%20-%208124809.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "Helen Steed / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "derelict pier at Sharpness docks higher resolution but Koda frame-check shows a long pier that reads largely intact with no rotting deck or buildings - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Woodard%20Bay%20Natural%20Resources%20Conservation%20Area%2039.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Joe Mabel / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "old pier pilings in water but a natural shoreline scene with no dock structures or buildings - rejected on visual fit"
+                    }
+                ]
+}

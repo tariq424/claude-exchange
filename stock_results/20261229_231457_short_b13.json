@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_231457_short_b13",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:42:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\short_b13_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:MSC%20container%20truck%20in%20Montreal%2020260629.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/MSC%20container%20truck%20in%20Montreal%2020260629.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "VynedJ / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1397074,
+    "sha256":  "e17781479a58937c5d9ad050a0578db58234630685e0ae8c35eccf4fd64263fb",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: container truck on highway at dusk. Real still animated: blue semi truck hauling a plain corrugated steel MSC shipping container on a divided highway, side view past a concrete barrier with green trees behind, 3288x2466 source, CC BY 4.0, Koda frame-checked; dusk light, port lights glowing behind, low angle toward camera and driving motion NOT proven (bright daytime) - container truck on a highway exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:MSC%20container%20truck%20in%20Montreal%2020260629.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "VynedJ / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: blue semi truck hauling a plain corrugated steel MSC shipping container on a divided highway, side view past a concrete barrier with green trees behind, 3288x2466 source, CC BY 4.0, Koda frame-checked; dusk light, port lights glowing behind, low angle toward camera and driving motion NOT proven (bright daytime) - container truck on a highway exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Peterbilt%20with%20refrigerated%20semi-trailer%2C%20Spokane%20Produce%20Inc.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Ewkada / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "semi truck with trailer but a refrigerated box trailer, not a corrugated shipping container - fallback only"
+                    }
+                ]
+}

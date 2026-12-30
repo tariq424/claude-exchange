@@ -1,0 +1,38 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_231457_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T23:41:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_231457\\assets\\short_b7_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Kuantan%20Port%20Container%20Yard%20with%20Rubber%20Tyre%20Gantry.JPG",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Kuantan%20Port%20Container%20Yard%20with%20Rubber%20Tyre%20Gantry.JPG?width=1920",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "Only Truth / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1708084,
+    "sha256":  "77f89e9627bfb4c10da60ebc67e48679ddbd6b01845828ae31914cb3aa1b61bf",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: shipping containers stacked in terminal yard. Real still animated: container terminal yard at Kuantan Port with rows of green Evergreen and red shipping containers stacked three high beside tall orange rubber-tyred gantry cranes under a cloudy sky, 3648x2736 source, CC BY-SA 3.0, Koda frame-checked; 1960s date, engineers in shirtsleeves, corner-casting close detail and ship behind NOT proven - shipping containers stacked in a terminal yard with gantry cranes exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Kuantan%20Port%20Container%20Yard%20with%20Rubber%20Tyre%20Gantry.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Only Truth / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: container terminal yard at Kuantan Port with rows of green Evergreen and red shipping containers stacked three high beside tall orange rubber-tyred gantry cranes under a cloudy sky, 3648x2736 source, CC BY-SA 3.0, Koda frame-checked; 1960s date, engineers in shirtsleeves, corner-casting close detail and ship behind NOT proven - shipping containers stacked in a terminal yard with gantry cranes exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Container%20Yard%20at%20Tokushima%20Komatsushima%20Port%20Container%20Terminal.JPG",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "Wikimedia Commons contributor",
+                        "verdict":  "rejected",
+                        "why":  "container yard exact in subject but Koda frame-check shows containers small and distant behind a fence with a road filling the foreground - rejected on visual fit in favour of Kuantan"
+                    }
+                ]
+}
