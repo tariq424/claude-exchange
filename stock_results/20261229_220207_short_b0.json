@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_220207_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T22:30:49-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_220207\\assets\\short_b0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Flydubai%20737%208-MAX%20%28A6-FMN%29%20taking%20off%20from%20Pisa%20airport%2C%20P4%20parking%2C%202024.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Flydubai%20737%208-MAX%20%28A6-FMN%29%20taking%20off%20from%20Pisa%20airport%2C%20P4%20parking%2C%202024.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "Marcxosm / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  962603,
+    "sha256":  "59bd752adee9f0b8e04fc656913cfbf62746612eb43de344fff4af28b44381fc",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: passenger jet descending steeply through clouds. Real still animated: actual flydubai Boeing 737 MAX 8 (A6-FMN, same type/airline as FZ1073, not the incident aircraft) in flight seen from below, white fuselage and blue tail against clear blue sky, 3473x2775 source, CC BY 4.0, Koda frame-checked; steep nose-down descent, thick grey storm clouds and desert terrain NOT proven - passenger jet in flight exact in subject/airline, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Flydubai%20737%208-MAX%20%28A6-FMN%29%20taking%20off%20from%20Pisa%20airport%2C%20P4%20parking%2C%202024.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "Marcxosm / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual flydubai Boeing 737 MAX 8 (A6-FMN, same type/airline as FZ1073, not the incident aircraft) in flight seen from below, white fuselage and blue tail against clear blue sky, 3473x2775 source, CC BY 4.0, Koda frame-checked; steep nose-down descent, thick grey storm clouds and desert terrain NOT proven - passenger jet in flight exact in subject/airline, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-through-clouds-17999/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane flying through clouds exact in subject but Restricted License (personal use only) - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bottom-view-of-an-airplane-preparing-to-land-7025/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "airplane preparing to land close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/smooth-flying-above-the-clouds-11303/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "flying above clouds close but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Boeing%20737%20landing.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Eurocopter / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "descending/landing 737 exact but already delivered earlier today for same-story job 20261229_122603 - not repeated"
+                    }
+                ]
+}

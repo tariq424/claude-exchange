@@ -1,0 +1,46 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_220207_short_b4",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T22:31:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_220207\\assets\\short_b4_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:737%20MAX%20cockpit.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/737%20MAX%20cockpit.jpg?width=1920",
+    "license":  "CC BY 4.0",
+    "licence":  "CC BY 4.0",
+    "attribution":  "GeoMancer448 / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1744144,
+    "sha256":  "46f3951721b612de81ea6dc3293d7937ca235fad5596050756e50dbe41adabf3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: two pilots fighting in airplane cockpit. Real still animated: actual Boeing 737 MAX flight deck at night, both pilot stations, glass-cockpit displays lit, one pilot arm/hand with tablet visible at right, 9248x6936 source, CC BY 4.0, Koda frame-checked; NO fighting, grappling, second pilot face, flight attendants separating anyone, or aisle view proven, and nobody shown is presented as the FZ1073 pilots - 737 MAX cockpit exact in setting/type, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:737%20MAX%20cockpit.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 4.0",
+                        "attribution":  "GeoMancer448 / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: actual Boeing 737 MAX flight deck at night, both pilot stations, glass-cockpit displays lit, one pilot arm/hand with tablet visible at right, 9248x6936 source, CC BY 4.0, Koda frame-checked; NO fighting, grappling, second pilot face, flight attendants separating anyone, or aisle view proven, and nobody shown is presented as the FZ1073 pilots - 737 MAX cockpit exact in setting/type, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Economy%20class%20cabin%20interior%20of%20Boeing%20737%20MAX%20aircraft%20of%20Flydubai%2C%202022.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Kgbo / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "flydubai cabin aisle looking forward matches shot framing but no cockpit or pilots visible - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:KC-135%20Block%2045%20glass%20cockpit%202017.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Master Sgt. Vincent De Groot / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "two pilots in glass cockpit but military tanker and already delivered earlier today for same-story job 20261229_122603 - not repeated"
+                    }
+                ]
+}
