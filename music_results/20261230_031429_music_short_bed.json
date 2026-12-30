@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_031429_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T03:24:12-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_031429\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2374558,
+    "sha256":  "ccecfadda74a2614955b71e0d3e633bba470090a05bbbfaa231a5d0181282d49",
+    "notes":  "Free library track (D1470; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Stringed%20Disco.mp3 Title: Stringed Disco by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Stringed Disco Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy disco groove, strings, electric piano, wah guitar and octave-jumping bass over disco beat, 118bpm, steady background under narrator, 90s; soft four-on-the-floor, warm synths and low piano specifically not claimed. Claude decides include/exclude."
+}
