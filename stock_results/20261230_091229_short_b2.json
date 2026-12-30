@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_091229_short_b2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T09:32:36-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_091229\\\\assets\\\\short_b2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Boeing_737_landing.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Boeing%20737%20landing.jpg?width=1920",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Eurocopter at English Wikipedia / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1024704,
+    "sha256":  "7da62e7265ca35e2d1299a95ff71322f0382765ae73c96e6e9b60202355f4d5f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: passenger jet descending steeply through clouds. Real still animated: white single-aisle Boeing 737 with dark blue tail, gear down, descending on final approach low over water, 2560x1920 source, public domain, Koda frame-checked; steep nose-down dive, scattered clouds, desert and dusk NOT proven - descending passenger jet with dark blue tail exact in subject, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Boeing_737_landing.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "Eurocopter at English Wikipedia / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated: white single-aisle Boeing 737 with dark blue tail, gear down, descending on final approach low over water, 2560x1920 source, public domain, Koda frame-checked; steep nose-down dive, scattered clouds, desert and dusk NOT proven - descending passenger jet with dark blue tail exact in subject, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/airplane-in-flight-seen-near-a-road-2631/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "real video under grey clouds but plane tiny/distant, visible only mid-clip - fallback only"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BLUE_AIR_BOEING_737-8_MAX_YR-MXB_(51475333512).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "simon butler / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "white 737 MAX with dark blue tail but on the ground taxiing at terminal, not descending - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:TLV-FlyDubai%20Boeing%20737%20MAX8%20A6-FMH.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 2.0",
+                        "attribution":  "ronen fefer / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "flydubai 737 MAX in flight but already delivered earlier today for job 20261230_020942 short_b1 - not repeated"
+                    }
+                ]
+}

@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_091229_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T09:32:51-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_091229\\\\assets\\\\short_b3_stock.mp4",
+    "source":  "DVIDS",
+    "page_url":  "https://www.dvidshub.net/video/830282/f-35a-lightning-ii-388th-fw-takes-off-night-red-flag-mission-nellis",
+    "download_url":  "https://d34w7g4gy10iej.cloudfront.net/video/2202/DOD_108794151/DOD_108794151.mp4",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "Staff Sgt. Thomas Barley, 388th Fighter Wing, via DVIDS",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1620820,
+    "sha256":  "e72ddf425e7e43d48f56db4ba5314e6ae94edcc95c20496778cc0b34f4ab139e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: F-35 fighter jet taking off at night. Real video: F-35A Lightning II night takeoff roll at Nellis AFB, afterburner lit, runway lights, 3840x2160 15.6s source, public domain per DVIDS, Koda frame-checked at 1s 4s 7s 10s 13s; exact for query F-35 fighter jet taking off at night - note shot field described a passenger cabin, query governed, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/830282/f-35a-lightning-ii-388th-fw-takes-off-night-red-flag-mission-nellis",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "Staff Sgt. Thomas Barley, 388th Fighter Wing, via DVIDS",
+                        "verdict":  "used",
+                        "why":  "Real video: F-35A Lightning II night takeoff roll at Nellis AFB, afterburner lit, runway lights, 3840x2160 15.6s source, public domain per DVIDS, Koda frame-checked at 1s 4s 7s 10s 13s; exact for query F-35 fighter jet taking off at night - note shot field described a passenger cabin, query governed, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/1029986/f-35-aircraft-conduct-nighttime-takeoffs-centcom",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "Airman 1st Class Holly Leonard via DVIDS",
+                        "verdict":  "rejected",
+                        "why":  "exact subject and recent but very dark with jet at frame edges, portrait crop would lose it - fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/286016/f-35b-conducts-first-night-time-vertical-landing",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "Courtesy Video, Communication Directorate, via DVIDS",
+                        "verdict":  "rejected",
+                        "why":  "F-35B at night but vertical landing, not takeoff - rejected"
+                    },
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/1006234/f-35-b-lightning-ii-take-off-puerto-rico",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "Senior Airman Megan Delaine via DVIDS",
+                        "verdict":  "rejected",
+                        "why":  "F-35 takeoff but night not proven in listing - rejected"
+                    }
+                ]
+}
