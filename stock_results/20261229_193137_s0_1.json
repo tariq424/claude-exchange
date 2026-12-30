@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_193137_s0_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T19:46:21-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_193137\\assets\\s0_1_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Shelves%20stocked%20with%20boxes%20and%20carts%20in%20a%20spacious%20warehouse%20environment%20during%20daylight%20hours.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Shelves%20stocked%20with%20boxes%20and%20carts%20in%20a%20spacious%20warehouse%20environment%20during%20daylight%20hours.jpg?width=1920",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Nenad Stojkovic (Shixart1985) / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  905312,
+    "sha256":  "a2674bc96148bbb19fcae19a8eeaeebeaf01b72b8e5b1085ecf9250cd3c96aea",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Slow tracking shot through a vast dim warehouse stacked. Real still animated landscape: vast warehouse interior with towering racking shelves stacked with shrink-wrapped cardboard boxes and flat-pack cartons, a row of flatbed carts in the foreground aisle, dim industrial light, Nenad Stojkovic (Shixart1985), 3835x5745 portrait source centre-cropped to landscape, CC BY 2.0, Koda frame-checked; slow tracking camera move, boxes specifically of toilet paper and cool lighting NOT proven - vast warehouse stacked with cardboard boxes on towering shelves exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Shelves%20stocked%20with%20boxes%20and%20carts%20in%20a%20spacious%20warehouse%20environment%20during%20daylight%20hours.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Nenad Stojkovic (Shixart1985) / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated landscape: vast warehouse interior with towering racking shelves stacked with shrink-wrapped cardboard boxes and flat-pack cartons, a row of flatbed carts in the foreground aisle, dim industrial light, Nenad Stojkovic (Shixart1985), 3835x5745 portrait source centre-cropped to landscape, CC BY 2.0, Koda frame-checked; slow tracking camera move, boxes specifically of toilet paper and cool lighting NOT proven - vast warehouse stacked with cardboard boxes on towering shelves exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:DSC%209549%20A%20cluttered%20warehouse%20aisle%20filled%20with%20stacked%20boxes%20piles%20of%20cardboard%20and%20various%20tools%20and%20supplies%20stretching%20into%20the%20dim%20interior.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA (version not stated on page)",
+                        "attribution":  "PattayaPatrol / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "dim warehouse aisle with stacked boxes in title but Koda frame-check shows a cluttered scrap/recycling space with junk piles, beverage crates and bicycle wheels, not towering stocked shelves - rejected on visual fit"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/worker-man-walking-in-a-warehouse-23124/",
+                        "source":  "Mixkit",
+                        "licence":  "unknown",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "warehouse walking clip found in Mixkit warehouse listing but page rate-limited (429) so per-clip licence and frames not verified - not delivered unverified"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Warehouse%20interior%20showcasing%20organized%20shelving%20and%20packages.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Nenad Stojkovic (Shixart1985) / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "towering racking with boxed packages exact but steep look-up angle with ceiling/skylight dominant - fallback only"
+                    }
+                ]
+}

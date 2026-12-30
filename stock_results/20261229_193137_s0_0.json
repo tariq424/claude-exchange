@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_193137_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T19:46:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_193137\\assets\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04%20Empty%20supermarket%20shelves%20during%20toilet%20paper%20shortage%20in%20Sydney%20due%20to%20Coronavirus%20fears.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/2020-03-04%20Empty%20supermarket%20shelves%20during%20toilet%20paper%20shortage%20in%20Sydney%20due%20to%20Coronavirus%20fears.jpg?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Maksym Kozlenko / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  2040040,
+    "sha256":  "c73ff3d98330bd8a4f9db5683ce78ba48f20d569a4eb73b215a3990d49ef5993",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Empty supermarket aisle with bare white shelves. Real still animated landscape: completely bare white supermarket shelves receding down the aisle under fluorescent lights in Sydney during the toilet paper shortage, printed maximum-4-per-customer restriction signs on the empty shelves, Maksym Kozlenko, 4032x3024 source, CC BY-SA 4.0, Koda frame-checked; single abandoned shopping cart in foreground and low angle NOT proven - empty supermarket aisle with bare white shelves exact to query and shot, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:2020-03-04%20Empty%20supermarket%20shelves%20during%20toilet%20paper%20shortage%20in%20Sydney%20due%20to%20Coronavirus%20fears.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Maksym Kozlenko / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "Real still animated landscape: completely bare white supermarket shelves receding down the aisle under fluorescent lights in Sydney during the toilet paper shortage, printed maximum-4-per-customer restriction signs on the empty shelves, Maksym Kozlenko, 4032x3024 source, CC BY-SA 4.0, Koda frame-checked; single abandoned shopping cart in foreground and low angle NOT proven - empty supermarket aisle with bare white shelves exact to query and shot, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/browsing-items-in-a-supermarket-25438/",
+                        "source":  "Mixkit",
+                        "licence":  "unknown",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "supermarket browsing clip but shelves stocked with goods, not bare, and per-clip licence not verified in this run - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/shopping-cart-left-abandoned-25897/",
+                        "source":  "Mixkit",
+                        "licence":  "unknown",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "abandoned shopping cart matches one shot element but no supermarket aisle or bare shelves proven and per-clip licence not verified - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Empty%20shelves%20at%20Galleria%20Supermarket%20in%20Toronto%20-%2001.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Sikander Iqbal / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "partly emptied noodle aisle exact in setting but upper shelves still stocked with branded boxes - fallback only"
+                    }
+                ]
+}
