@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_135821_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T14:07:29-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_135821\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482009,
+    "sha256":  "49a071a3975f74a9b8b8e4ef294c50978b84a27ba52b303c6a53d56880cfdb29",
+    "notes":  "Free library track (D1481; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Industrial%20Revolution.mp3 Title: Industrial Revolution by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Industrial Revolution Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, cello pipe organ trombones horns trumpets tubas and percussion, dark driving epic intense 140bpm steampunk industrial, first 20s; ambient textures, slow cello specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
