@@ -1,0 +1,50 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261229_194649_195449_2",
+ "created_at": "2026-12-29T19:54:49",
+ "job_id": "20261229_194649",
+ "requests": [
+  {
+   "request_id": "20261229_194649_short_b19",
+   "beat": "b19",
+   "kind": "short",
+   "query": "cargo ship stuck in narrow canal with containers piled high",
+   "shot": "A huge container ship wedged across a narrow canal, dense rows of steel boxes stacked high above deck and deep in the hull, tugboats and onlookers at the far banks, tense industrial catastrophe mood, hazy desert sky, dusty embankments, scale emphasized by tiny figures on shore, high angle looking do",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of cargo ship stuck in narrow canal with containers piled high that allows commercial use.",
+   "people_allowed": true,
+   "context": "Our take: this is the part regulators keep relearning the hard way \u2014 the system works beautifully until the one chokepoint it depends on sneezes.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b19_stock.mp4",
+   "batch": "20261229_194649_195449_2",
+   "sent_at": 1798592089.6349218
+  },
+  {
+   "request_id": "20261229_194649_short_b22",
+   "beat": "b22",
+   "kind": "short",
+   "query": "container ship leaving port at dawn with stacked boxes",
+   "shot": "A vast modern container terminal at dawn with thousands of identical steel shipping containers in neat endless rows, a single massive ship loaded with boxes gliding out toward open sea, soft grey-blue morning light, quiet and routine industrial landscape, visible, the box as the only object in frame",
+   "orient": "portrait",
+   "min_secs": 5,
+   "min_height": 240,
+   "prefer_height": 1080,
+   "low_res_ok": true,
+   "licence": "any licence that allows commercial use: free stock licence, public domain, CC0 or CC BY (credit given); report its exact name and version (e.g. 'CC BY-SA 4.0') - a clip whose licence does not allow changes is shown unchanged",
+   "ask": "Find a free stock video of container ship leaving port at dawn with stacked boxes that allows commercial use.",
+   "people_allowed": true,
+   "context": "Our take: being invisible is the container's real win \u2014 infrastructure that works is infrastructure nobody has to think about, until the day it stops.",
+   "provenance": "In the result, list EVERY option you looked at in 'options': [{page_url, source, licence, attribution, verdict: 'used' or 'rejected', why}], and give 'attribution' (author / credit line) for the clip you deliver. Write the exact licence name; if you cannot tell the licence, write 'unknown' - such a clip is flagged as not kosher and not used.",
+   "fallback_used": "planned",
+   "target_path": "F:\\videos_test\\jobs\\20261229_194649\\assets\\short_b22_stock.mp4",
+   "batch": "20261229_194649_195449_2",
+   "sent_at": 1798592089.6349218
+  }
+ ]
+}
