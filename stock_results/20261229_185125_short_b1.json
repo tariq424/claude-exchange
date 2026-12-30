@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_185125_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T19:12:50-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_185125\\assets\\short_b1_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/plane-landing-on-the-track-in-the-airport-4007/",
+    "download_url":  "https://assets.mixkit.co/videos/4007/4007-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1692073,
+    "sha256":  "60729ad2d864a988e96ba45873d9803380460115aeb154bc86a3d77ffa848362",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: airliner descending steeply through clouds. Real video: white passenger airliner descending on final approach and landing on the airport track under an overcast grey sky, seen past approach lights and a perimeter fence, 22.8s source, Mixkit Stock Video Free License, Koda frame-checked; steep nose-down dive through thin clouds over flat desert, plain dark blue tail close-up and late-afternoon light NOT proven - descending/landing airliner exact to query, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-landing-on-the-track-in-the-airport-4007/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "Real video: white passenger airliner descending on final approach and landing on the airport track under an overcast grey sky, seen past approach lights and a perimeter fence, 22.8s source, Mixkit Stock Video Free License, Koda frame-checked; steep nose-down dive through thin clouds over flat desert, plain dark blue tail close-up and late-afternoon light NOT proven - descending/landing airliner exact to query, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/plane-flying-through-clouds-17999/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "plane through clouds exact in subject but Restricted License - not usable, rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/airplane-landing-in-the-fog-6932/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "landing in fog close to descending through clouds but Restricted License - rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Flight_over_clouds.webm",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0 1.0",
+                        "attribution":  "L. Shyamal / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "portrait time-lapse over clouds CC0 but window view with no airliner exterior descending - rejected"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/airplane-in-flight-seen-near-a-road-2631/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "airliner small and distant in cloudy sky, not descending - fallback only"
+                    }
+                ]
+}

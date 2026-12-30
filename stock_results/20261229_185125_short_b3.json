@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261229_185125_short_b3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T19:13:05-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_185125\\assets\\short_b3_stock.mp4",
+    "source":  "DVIDS",
+    "page_url":  "https://www.dvidshub.net/video/1031974/f-16-and-f-35-aircraft-conduct-takeoffs-centcom-aor",
+    "download_url":  "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112196340/DOD_112196340.mp4",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "U.S. Air Force video by Airman 1st Class Holly Leonard, United States Air Forces Central, via DVIDS",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1064786,
+    "sha256":  "efa4b52862f33dc7e9a4b10247227590363b56e8ee31c5c8ef3bac29c7583dcc",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: fighter jet taking off at dusk. Real video: U.S. Air Force F-16 Fighting Falcon and F-35A Lightning II aircraft conduct takeoffs at a base in the U.S. Central Command area of responsibility, 3 Dec 2026, dusk sky with afterburner visible, 34s source 1920x1080, public domain, Koda frame-checked; white passenger jet parked on desert tarmac with emergency vehicles flashing NOT proven - fighter jets (incl. actual F-35A) taking off at dusk exact to query and narration, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/1031974/f-16-and-f-35-aircraft-conduct-takeoffs-centcom-aor",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "U.S. Air Force video by Airman 1st Class Holly Leonard, United States Air Forces Central, via DVIDS",
+                        "verdict":  "used",
+                        "why":  "Real video: U.S. Air Force F-16 Fighting Falcon and F-35A Lightning II aircraft conduct takeoffs at a base in the U.S. Central Command area of responsibility, 3 Dec 2026, dusk sky with afterburner visible, 34s source 1920x1080, public domain, Koda frame-checked; white passenger jet parked on desert tarmac with emergency vehicles flashing NOT proven - fighter jets (incl. actual F-35A) taking off at dusk exact to query and narration, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/fighter-jet-taking-off-a-runway-46953/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "fighter jet taking off exact in subject but Restricted License - not usable, rejected"
+                    },
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/1030884/f-35a-lightning-ii-takeoffs-centcom-aor",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "A1C Holly Leonard / DVIDS",
+                        "verdict":  "rejected",
+                        "why":  "actual F-35A takeoffs public domain but near-black night, jet only lights in frame checks - fallback only"
+                    },
+                    {
+                        "page_url":  "https://www.dvidshub.net/video/1006234/f-35-b-lightning-ii-take-off-puerto-rico",
+                        "source":  "DVIDS",
+                        "licence":  "Public domain",
+                        "attribution":  "SrA Megan Delaine / DVIDS",
+                        "verdict":  "rejected",
+                        "why":  "F-35B takeoff public domain but bright daylight over green hills, not dusk - rejected"
+                    }
+                ]
+}
