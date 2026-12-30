@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_082859_music_long_hook",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T08:38:33-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_082859\\assets\\music_long_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  601063,
+    "sha256":  "3bd7fe2ce6d4271a23085364defa46f6962b84587b0ce98e7c607dd1c34785a5",
+    "notes":  "Free library track (D1472; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exciting%20Trailer.mp3 Title: Exciting Trailer by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Exciting Trailer Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, militaristic snare and bass drum march with brass and strings, epic intense 180bpm, first 20s; low piano specifically and clean closing hit not claimed, ends faded. Claude decides include/exclude."
+}
