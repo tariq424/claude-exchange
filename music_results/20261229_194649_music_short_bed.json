@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261229_194649_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-29T19:56:42-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261229_194649\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162213,
+    "sha256":  "1aded2f3b6676ccb00b6b322de8e920d26723efc4edeec92218ccbe8eea60c70",
+    "notes":  "Free library track (D1459; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3 Title: Inspired by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Inspired Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: inspiring hopeful cinematic underscore, piano and soft strings slowly rising, quiet steady background under narrator, 90s; acoustic guitar and soft percussion specifically not claimed. Claude decides include/exclude."
+}
