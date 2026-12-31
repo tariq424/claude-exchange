@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:53:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b9_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/typing-on-the-keyboard-dkxkwxt53l/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-typing-on-the-keyboard-9617/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  9.97,
+    "bytes":  1915163,
+    "sha256":  "00d0437fdd8c779c004fd1dee0fef86eb0e52c5ab49bb697c47c871a23c04339",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: mechanical keyboard typing dark. SCRIPT RUNG harvest.py candidate 2 accepted: real video, hands typing on dark laptop keyboard close-up, Koda frame-checked; mechanical/external keyboard and dark room not proven - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-the-keyboard-dkxkwxt53l/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 2 accepted: real video, hands typing on dark laptop keyboard close-up, Koda frame-checked; mechanical/external keyboard and dark room not proven - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/close-up-of-a-man-typing-on-the-keyboard/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (short_b9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-a-white-keyboard-qn73sncaeo/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (short_b9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-computer-keyboard-s5gewypax8/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b9): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

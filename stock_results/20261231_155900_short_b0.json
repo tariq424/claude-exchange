@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:51:51-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/images-of-a-subscribe-logo-on-a-laptop-screen-7xdhihtbue/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-images-of-a-subscribe-logo-on-a-laptop-screen-7349/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1284391,
+    "sha256":  "b17303f2c59f04865edcc11a1bf7b3f6a39e03a9d9938d4a54eb87dbd7f4be42",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: cursor laptop screen close-up. SCRIPT RUNG harvest.py candidate 1 accepted: real video, close-up laptop screen with cursor on SUBSCRIBE buttons, dim room, Koda frame-checked; screen content is YouTube subscribe UI not generic desktop - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/images-of-a-subscribe-logo-on-a-laptop-screen-7xdhihtbue/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 1 accepted: real video, close-up laptop screen with cursor on SUBSCRIBE buttons, dim room, Koda frame-checked; screen content is YouTube subscribe UI not generic desktop - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-guy-finishes-his-work-and-closes-his-laptop-xizejlwnsn/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (short_b0): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/closing-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (short_b0): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-shutting-down-his-laptop-after-completing-his-work-ft2xuvqtxz/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b0): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

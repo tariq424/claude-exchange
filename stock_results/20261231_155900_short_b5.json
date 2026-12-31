@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:52:23-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:GNOME_Settings_51.1_Multitasking.png",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/GNOME_Settings_51.1_Multitasking.png?width=1261",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Anselm Schueler / Wikimedia Commons",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  472714,
+    "sha256":  "1c79589d4e0bab4b86e5beab40c645643dd0b4208625f52692ba7f38c40b2c4d",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: laptop system settings screen. HAND-SEARCH RUNG after harvest.py candidates failed (subscribe screen, outdoors laptop, premium): real still animated, GNOME Settings multitasking panel screenshot 1261x1008, CC0, licence verified via Commons API; not a MacBook on desk, no coffee/toggles-green-checkmarks proven - settings panel exact in substance, honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:GNOME_Settings_51.1_Multitasking.png",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Anselm Schueler / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py candidates failed (subscribe screen, outdoors laptop, premium): real still animated, GNOME Settings multitasking panel screenshot 1261x1008, CC0, licence verified via Commons API; not a MacBook on desk, no coffee/toggles-green-checkmarks proven - settings panel exact in substance, honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/images-of-a-subscribe-logo-on-a-laptop-screen-7xdhihtbue/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (short_b5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/contemplative-woman-with-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (short_b5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-a-stormy-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (short_b5): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/closing-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b5): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

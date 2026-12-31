@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:52:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/blurred-online-form-on-a-screen/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-blurred-online-form-on-a-screen/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  9.53,
+    "bytes":  475355,
+    "sha256":  "759fad1bd7130d267d690c72774b8fdb5b335bf843b570a7ab5a0fa1efab3933",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: laptop screen glowing dark. SCRIPT RUNG harvest.py candidate 3 accepted: real video, blurred glowing online form on screen close-up, Koda frame-checked; no laptop body/cursor visible - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/blurred-online-form-on-a-screen/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 3 accepted: real video, blurred glowing online form on screen close-up, Koda frame-checked; no laptop body/cursor visible - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/images-of-a-subscribe-logo-on-a-laptop-screen-7xdhihtbue/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (short_b1): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hands-typing-on-a-laptop-with-a-green-screen-display-100321/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (short_b1): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-a-stormy-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b1): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

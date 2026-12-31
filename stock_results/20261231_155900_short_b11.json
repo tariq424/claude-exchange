@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:53:42-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b11_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/man-scrolling-on-his-iphone-jqttxmplvu/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-man-scrolling-on-his-iphone-6989/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1456575,
+    "sha256":  "670bf4b4e698ca6db15a7465e94a10fbf5c5da50eb5f80afce1a8e8e3f4597f0",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: man scrolling phone dark. SCRIPT RUNG harvest.py candidate 1 accepted: real video, man on couch scrolling iPhone in dim light, Koda frame-checked; exact to query. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/man-scrolling-on-his-iphone-jqttxmplvu/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 1 accepted: real video, man on couch scrolling iPhone in dim light, Koda frame-checked; exact to query"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-mans-hand-scrolling-on-a-sales-page-42133/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (short_b11): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-man-takes-a-sip-of-coffee-while-scrolling-50768/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (short_b11): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/man-texts-on-smartphone-in-sunlight/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b11): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

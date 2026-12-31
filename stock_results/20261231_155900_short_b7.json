@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_short_b7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:52:44-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\short_b7_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/closing-laptop-outdoors/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-closing-laptop-outdoors/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  10,
+    "bytes":  1653336,
+    "sha256":  "f1e7dbfd9c0a4522ae9f6bb98b534426e5f39aca4fab0338eba6bf867d5b2295",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: minimal desk laptop workspace. SCRIPT RUNG harvest.py candidate 3 accepted after others failed (premium desk, forest writing, outdoors): real video, hands closing silver laptop close-up, Koda frame-checked; minimal desk workspace NOT shown, outdoors - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/closing-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 3 accepted after others failed (premium desk, forest writing, outdoors): real video, hands closing silver laptop close-up, Koda frame-checked; minimal desk workspace NOT shown, outdoors - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-sits-down-at-the-desk-in-the-office/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (short_b7): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/natures-desk-outdoor-writing-session/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (short_b7): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/contemplative-woman-with-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (short_b7): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}
