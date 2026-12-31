@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s6_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:09:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s6_5_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/person-using-the-computer-3973315/",
+    "download_url":  "https://videos.pexels.com/video-files/3973315/3973315-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  893200,
+    "sha256":  "232ed9a664b5efb04b1f310390da27e362039cc82290b0282183fb968cb48bb1",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: dark room monitor glow. HAND-SEARCH RUNG variant query person computer dark night after primary candidates failed (chess/silhouette): real video, man at desk before dark iMac screen, Koda frame-checked; room is bright, not dark - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/person-using-the-computer-3973315/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG variant query person computer dark night after primary candidates failed (chess/silhouette): real video, man at desk before dark iMac screen, Koda frame-checked; room is bright, not dark - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-man-sitting-in-a-dark-room-focuses-on-100112/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s6_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/in-a-dark-room-a-young-man-moves-a-piece-100115/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s6_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/dancer-in-the-dark-back-view-1038/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s6_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hand-of-a-person-in-the-dark-through-colored-lights-3916/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s6_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/chilly-evening-chat-in-urban-setting/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s6_5_variant): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/evening-crosswalk-contemplation/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s6_5_variant): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/twilight-city-call/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s6_5_variant): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

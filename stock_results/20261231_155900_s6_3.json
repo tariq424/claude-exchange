@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s6_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:09:03-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s6_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/watch-timelapse-pwia6ge0zd/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-watch-timelapse-3561/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  892830,
+    "sha256":  "5abc5f5d0895a694cb544ef7481df8de0b2eeb8e9280cf989e9d7902fb876d21",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: gears springs workbench. HAND-SEARCH RUNG variant query clock gears mechanism after primary candidates failed: real video, wristwatch timelapse close-up, Koda frame-checked; gears/springs/workbench NOT shown, watch face only - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/watch-timelapse-pwia6ge0zd/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG variant query clock gears mechanism after primary candidates failed: real video, wristwatch timelapse close-up, Koda frame-checked; gears/springs/workbench NOT shown, watch face only - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/contemplative-woman-with-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s6_3): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/close-up-of-a-man-using-a-wireless-mouse/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s6_3): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-adjusts-the-monitor/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s6_3): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-happily-talks-on-a-virtual-meeting/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s6_3): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/grand-central-clock/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s6_3_variant): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/clock-on-glass-building-ek1hfoywgp/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s6_3_variant): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-guy-adjusting-his-wristwatch-vzrjmvedvq/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s6_3_variant): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

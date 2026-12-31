@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s7_15",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:10:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s7_15_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?width=1920",
+    "license":  "CC0",
+    "licence":  "CC0",
+    "attribution":  "Joe Gratz / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  440966,
+    "sha256":  "0194f53b286528dafd02a90b29f385262a8bc388cfcfe3c5e6e818d38ada5cfa",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: gavel cracked smartphone. HAND-SEARCH RUNG after harvest.py candidates failed (premium phone clips, phone outdoors) and variant harvest timed out: real still animated, courtroom gavel 2160x1440, CC0, licence verified via Commons API; cracked smartphone NOT shown - gavel exact, honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC0",
+                        "attribution":  "Joe Gratz / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py candidates failed (premium phone clips, phone outdoors) and variant harvest timed out: real still animated, courtroom gavel 2160x1440, CC0, licence verified via Commons API; cracked smartphone NOT shown - gavel exact, honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/vlogging-with-smartphone-on-tripod/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s7_15): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/focused-woman-texting-on-smartphone/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s7_15): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/connected-on-the-go-smartphone-in-use/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s7_15): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/young-woman-checking-smartphone-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s7_15): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

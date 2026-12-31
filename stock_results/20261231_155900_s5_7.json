@@ -1,0 +1,86 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s5_7",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:08:37-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s5_7_stock.mp4",
+    "source":  "Pexels",
+    "page_url":  "https://www.pexels.com/video/back-view-of-a-man-using-a-laptop-4974774/",
+    "download_url":  "https://videos.pexels.com/video-files/4974774/4974774-hd_1920_1080_25fps.mp4",
+    "license":  "Pexels License",
+    "licence":  "Pexels License",
+    "attribution":  "Pexels",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8.6,
+    "bytes":  1018701,
+    "sha256":  "8d2991a444d3e6307d43a7de40bf6c71c2432498e743077b2a033892affabc3c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: man watching laptop hands. HAND-SEARCH RUNG variant query man laptop night home after primary candidates failed/premium: real video, back view of man at desk with laptop and monitor, hands on laptop, Koda frame-checked; bright room not night - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://www.pexels.com/video/back-view-of-a-man-using-a-laptop-4974774/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Pexels",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG variant query man laptop night home after primary candidates failed/premium: real video, back view of man at desk with laptop and monitor, hands on laptop, Koda frame-checked; bright room not night - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-man-is-watching-several-monitors-with-code-patterns-50810/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s5_7): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/top-shot-of-a-man-watching-a-tutorial-on-tying-bows/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s5_7): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-unzips-his-backpack-and-takes-a-laptop/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s5_7): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-the-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s5_7): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-unzips-his-backpack-and-takes-a-laptop/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s5_7_variant): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-the-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s5_7_variant): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-a-stormy-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s5_7_variant): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

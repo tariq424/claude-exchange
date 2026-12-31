@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s5_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:08:13-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s5_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/workers-typing-and-closing-their-laptops-y9zxynpskg/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-workers-typing-and-closing-their-laptops-4953/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  859655,
+    "sha256":  "3f897fce09dbeeebdd8f0dde202a1611672f7dc1f204fa30a39968271f36b4a9",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: laptop blank text editor. SCRIPT RUNG harvest.py candidate 2 accepted: real video, two people typing on laptops facing each other at white table, Koda frame-checked; blank text editor screen not shown - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/workers-typing-and-closing-their-laptops-y9zxynpskg/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 2 accepted: real video, two people typing on laptops facing each other at white table, Koda frame-checked; blank text editor screen not shown - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-a-laptop-keyboard-wy1qd1rw2k/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s5_0): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-opens-his-laptop-near-the-sea/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s5_0): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-shutting-down-his-laptop-after-completing-his-work-ft2xuvqtxz/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s5_0): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

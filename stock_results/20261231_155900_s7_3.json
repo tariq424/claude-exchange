@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s7_3",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:09:54-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s7_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/young-woman-checking-smartphone-outdoors/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-young-woman-checking-smartphone-outdoors/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  638459,
+    "sha256":  "253ba3051652be206323094cd9c7e9bc6e0dd5dd1964eb099671dc15f550103c",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: hand pointing smartphone cafe. SCRIPT RUNG harvest.py candidate 4 accepted after premium rejects: real video, woman holding smartphone outdoors, Koda frame-checked; cafe/pointing not shown - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/young-woman-checking-smartphone-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 4 accepted after premium rejects: real video, woman holding smartphone outdoors, Koda frame-checked; cafe/pointing not shown - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-with-a-broken-hand-showing-his-middle-finger-uwtfajqikl/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s7_3): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/female-hands-writing-in-a-notebook-0ynuxfij5z/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s7_3): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/connected-on-the-go-smartphone-in-use/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s7_3): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}
