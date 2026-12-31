@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:02:33-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s0_2_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/female-editor-typing-on-a-keyboard-and-clicking-her-mouse-nixajqtzvu/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-female-editor-typing-on-a-keyboard-and-clicking-her-mouse-7045/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  781180,
+    "sha256":  "7d1a4cff91c9883ad916ce2fff239a14e1177c455515e7beee0e10608da0122b",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: mechanical keyboard typing lamp. SCRIPT RUNG harvest.py candidate 3 accepted: real video, woman at warm-lit desk typing on keyboard with mouse, headphones beside, Koda frame-checked; mechanical keyboard/lamp not proven - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/female-editor-typing-on-a-keyboard-and-clicking-her-mouse-nixajqtzvu/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 3 accepted: real video, woman at warm-lit desk typing on keyboard with mouse, headphones beside, Koda frame-checked; mechanical keyboard/lamp not proven - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/close-up-of-a-man-typing-on-the-keyboard/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s0_2): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-a-laptop-keyboard-wy1qd1rw2k/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s0_2): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-the-keyboard-dkxkwxt53l/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s0_2): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

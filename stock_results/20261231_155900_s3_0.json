@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s3_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:03:41-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s3_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:GNOME_Settings_48.png",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/GNOME_Settings_48.png?width=1920",
+    "license":  "CC BY-SA 4.0",
+    "licence":  "CC BY-SA 4.0",
+    "attribution":  "Nathan Hadley (Pigeon) / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  529845,
+    "sha256":  "95926b9f99bee83850ec9bf0a6ebdd261f3d0b1dba9556d022b6faab17c9142f",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: computer screen settings panel. HAND-SEARCH RUNG after harvest.py candidates all green-screen laptops: real still animated, GNOME Settings 48 panel screenshot 2198x1524, CC BY-SA 4.0, licence verified via Commons API; settings panel exact in substance, honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:GNOME_Settings_48.png",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 4.0",
+                        "attribution":  "Nathan Hadley (Pigeon) / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py candidates all green-screen laptops: real still animated, GNOME Settings 48 panel screenshot 2198x1524, CC BY-SA 4.0, licence verified via Commons API; settings panel exact in substance, honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/boy-on-his-computer-with-green-screen-on-a-chroma-28299/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s3_0): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/editing-a-green-screen-laptop-display-in-an-office-setting-100315/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s3_0): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-woman-typing-on-a-laptop-computer-on-the-100057/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s3_0): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-woman-typing-on-a-laptop-computer-on-a-100054/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s3_0): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

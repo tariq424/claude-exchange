@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s4_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:05:26-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s4_9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/a-young-man-is-watching-several-monitors-with-code-patterns-50810/",
+    "download_url":  "https://assets.mixkit.co/videos/50810/50810-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1396111,
+    "sha256":  "756cb6f099076fcbce0579a254b56c98ec149627bec3042834f2ce6f21648f86",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: man watching laptop glow. SCRIPT RUNG harvest.py candidate 1 accepted: real video, person silhouetted before glowing monitors with code/data, blue glow, Koda frame-checked; not clearly a man, monitors not laptop - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/a-young-man-is-watching-several-monitors-with-code-patterns-50810/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 1 accepted: real video, person silhouetted before glowing monitors with code/data, blue glow, Koda frame-checked; not clearly a man, monitors not laptop - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-eats-watching-television-on-a-rainy-night-26091/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s4_9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/young-man-watching-television-while-eating-26099/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s4_9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/man-watching-tv-and-eating-fast-food-26089/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s4_9): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

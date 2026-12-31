@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s3_9",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:04:15-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s3_9_stock.mp4",
+    "source":  "Mixkit",
+    "page_url":  "https://mixkit.co/free-stock-video/colleagues-in-a-conference-room-100331/",
+    "download_url":  "https://assets.mixkit.co/active_storage/video_items/100331/1722992473/100331-video-720.mp4",
+    "license":  "Mixkit Stock Video Free License",
+    "licence":  "Mixkit Stock Video Free License",
+    "attribution":  "Mixkit",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  9.83,
+    "bytes":  1796547,
+    "sha256":  "7417cc0b82c85705c79ceab3c90e1b6ea193130e6d7588e65723bd185174008a",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: laptop conference table windows. SCRIPT RUNG harvest.py candidate 4 accepted: real video, colleagues with laptops at conference table, glass wall/windows, Koda frame-checked; green screen on wall monitor - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/colleagues-in-a-conference-room-100331/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 4 accepted: real video, colleagues with laptops at conference table, glass wall/windows, Koda frame-checked; green screen on wall monitor - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/closing-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s3_9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/contemplative-woman-with-laptop-outdoors/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s3_9): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/woman-talking-during-an-online-video-conference-pootsonsbr/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s3_9): Coverr premium watermarked file - hard reject"
+                    }
+                ]
+}

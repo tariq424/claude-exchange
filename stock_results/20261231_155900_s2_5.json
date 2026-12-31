@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s2_5",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:03:30-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s2_5_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/EFTA00002518%20-%20Server%20rack%20with%20multiple%20hard%20drives%20and%20network%20cables%20connected%20in%20a%20data%20center%20environment.jpg?width=1152",
+    "license":  "Public domain",
+    "licence":  "Public domain",
+    "attribution":  "FBI / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  534455,
+    "sha256":  "acbbc323911b9fd6c867151e68635d9bb5212bcfe2f3a923702768935d3ccd9e",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: server rack lights. HAND-SEARCH RUNG after harvest.py candidates failed (candle, power tower, king, christmas): real still animated, server rack with hard drives and network cables in data center 1152x768, Public domain, licence verified via Commons API; blinking lights not proven in still - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:EFTA00002518_-_Server_rack_with_multiple_hard_drives_and_network_cables_connected_in_a_data_center_environment.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "Public domain",
+                        "attribution":  "FBI / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py candidates failed (candle, power tower, king, christmas): real still animated, server rack with hard drives and network cables in data center 1152x768, Public domain, licence verified via Commons API; blinking lights not proven in still - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-woman-lights-a-candle/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s2_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/high-voltage-power-line-tower-against-blue-sky/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s2_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/majestic-king-in-candlelit-chamber/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s2_5): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/close-up-of-christmas-decorations/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s2_5): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

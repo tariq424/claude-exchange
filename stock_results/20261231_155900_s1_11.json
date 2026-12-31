@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s1_11",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:03:24-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s1_11_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/typing-on-laptop-with-green-screen-adsoiwaewu/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-typing-on-laptop-with-green-screen-4541/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  656751,
+    "sha256":  "5a6af6f3e7635dc72b203a7ab4025063f383b2652a545cb5d58a5cee1d90aa92",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: green checkmark computer screen. SCRIPT RUNG harvest.py candidate 1 accepted as least-wrong after checkmark search failed (variant: pedestrian countdown): real video, laptop with green chroma screen on dark desk, Koda frame-checked; NO green checkmark - green screen is composite-ready for pipeline overlay, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/typing-on-laptop-with-green-screen-adsoiwaewu/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 1 accepted as least-wrong after checkmark search failed (variant: pedestrian countdown): real video, laptop with green chroma screen on dark desk, Koda frame-checked; NO green checkmark - green screen is composite-ready for pipeline overlay, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/scrolling-on-green-screen-iphone-ztvfqojxjx/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s1_11): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/lush-green-mountain-pathway/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s1_11): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/images-of-a-subscribe-logo-on-a-laptop-screen-7xdhihtbue/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 4 (s1_11): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s4_1",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:05:04-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s4_1_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/online-shopping-bliss/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-online-shopping-bliss/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  1100600,
+    "sha256":  "b757d08ba4c7120482bfe63a29f81a284123390c49f27bc2d872f12cec290394",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: holographic shopping interface. SCRIPT RUNG harvest.py candidate 4 accepted: real video, hands browsing online shopping on tablet beside laptop, Koda frame-checked; holographic interface NOT shown - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/online-shopping-bliss/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 4 accepted: real video, hands browsing online shopping on tablet beside laptop, Koda frame-checked; holographic interface NOT shown - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/shopping-for-meat-at-the-grocery-store/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s4_1): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/shopping-for-fresh-produce/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s4_1): Koda frame-checked, failed judging for this beat"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/shopping-for-frozen-food/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s4_1): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}

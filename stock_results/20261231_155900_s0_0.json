@@ -1,0 +1,54 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_155900_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T17:02:10-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\s0_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/cryptocurrency-trade-platform-f2uj63i8vu/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-cryptocurrency-trade-platform-5007/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  10,
+    "bytes":  742956,
+    "sha256":  "1410deab291c7ac4fc107c8066be623a8c23f6b6549793b69f110e2441c675e3",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: multi monitor trading setup. SCRIPT RUNG harvest.py candidate 4 accepted after premium rejects: real video, phone close-up crypto trading platform with charts, Koda frame-checked; multi-monitor desk setup NOT shown, single phone - honest mismatch. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/cryptocurrency-trade-platform-f2uj63i8vu/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate 4 accepted after premium rejects: real video, phone close-up crypto trading platform with charts, Koda frame-checked; multi-monitor desk setup NOT shown, single phone - honest mismatch"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/a-man-adjusts-the-monitor/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1 (s0_0): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/trading-on-a-cryptocurrency-platform-9xdlntvfk2/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License (premium)",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2 (s0_0): Coverr premium watermarked file - hard reject"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/analyzing-cryptocurrency-trends-pzm2kl1dd3/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 3 (s0_0): Koda frame-checked, failed judging for this beat"
+                    }
+                ]
+}
