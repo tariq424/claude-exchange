@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261231_155900_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T16:16:23-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_155900\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162222,
+    "sha256":  "9a55950d4c897ac355c069fa489bfccf7416ff694aa757e8b4d17b15d48ed244",
+    "notes":  "Free library track (D1488; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Electro%20Cabello.mp3 Title: Electro Cabello by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Electro Cabello Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy disco dance groove, drums ukulele trumpet trombone tenor sax synths, bouncy grooving 117bpm, steady quiet under narrator, 90s; soft four-on-the-floor exactly, orchestral brass and timpani specifically not claimed. Claude decides include/exclude."
+}
