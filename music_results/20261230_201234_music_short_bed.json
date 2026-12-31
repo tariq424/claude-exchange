@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261230_201234_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T20:22:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261230_201234\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162163,
+    "sha256":  "bb5addd9d38078051a9dd9f1ce10e5a3026d156d2c34b13586987969d26b9224",
+    "notes":  "Free library track (D1487; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Living%20Voyage.mp3 Title: Living Voyage by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Living Voyage Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: upbeat bright background, flute percussion and synths, 122bpm, steady under narrator, 90s; plucked synths specifically and world percussion specifically not claimed. Claude decides include/exclude."
+}
