@@ -1,0 +1,62 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_195651_s0_2",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T20:10:00-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_195651\\\\assets\\\\s0_2_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/BalticServers_data_center.jpg?width=1920",
+    "license":  "CC BY-SA 3.0",
+    "licence":  "CC BY-SA 3.0",
+    "attribution":  "BalticServers.com / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1528578,
+    "sha256":  "02ba1064f80a1e6c57dc12fe7b44372f214d6fc20625334522c9d9861ce33319",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Slow dolly forward down a narrow data center corridor. HAND-SEARCH RUNG after harvest.py script trail (query server room corridor racks, 2 candidates downloaded and both failed Koda judging: hotel breakfast and office corridor, rest of list Mixkit Restricted traps/Coverr 404s, see rejected): real still animated with slow zoom, dark wall of stacked tower servers receding into darkness, intense blue LED strips and indicator lights, cold industrial atmosphere, 2048x1360 source, CC BY-SA 3.0, Koda frame-checked; this is a server wall not a narrow corridor with racks both sides, no pale overhead beam or dust, and the dolly is simulated by the animated-still zoom not a real camera move - dark blue-lit racks exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query server room corridor racks, 2 candidates downloaded and both failed Koda judging: hotel breakfast and office corridor, rest of list Mixkit Restricted traps/Coverr 404s, see rejected): real still animated with slow zoom, dark wall of stacked tower servers receding into darkness, intense blue LED strips and indicator lights, cold industrial atmosphere, 2048x1360 source, CC BY-SA 3.0, Koda frame-checked; this is a server wall not a narrow corridor with racks both sides, no pale overhead beam or dust, and the dolly is simulated by the animated-still zoom not a real camera move - dark blue-lit racks exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/hotel-room-with-breakfast-served-4019/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Stock Video Free License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 1: hotel room breakfast tray, no server subject - rejected on judging"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/walking-to-work-office-corridor-stroll/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py candidate 2: office corridor walk, no racks - rejected on judging"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/slow-shot-of-a-server-room-7892/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py trail: slow shot of a server room exact subject but Restricted personal-use only - licence reject"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/industrial-solar-panel-manufacturing-process-32386520/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Usman AbdulrasheedGambo / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: thumbnail reads as dark rack corridor but page proves solar panel factory line - wrong subject, rejected"
+                    }
+                ]
+}

@@ -1,0 +1,70 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261230_195651_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-30T20:09:55-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20261230_195651\\\\assets\\\\s0_0_stock.mp4",
+    "source":  "Wikimedia Commons",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "download_url":  "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_(22370909788).jpg?width=1920",
+    "license":  "CC BY 2.0",
+    "licence":  "CC BY 2.0",
+    "attribution":  "Carl Lender / Wikimedia Commons",
+    "width":  1280,
+    "height":  720,
+    "duration_sec":  8,
+    "bytes":  1676058,
+    "sha256":  "225079ef391e15ae06051dda1e9cbfe857c73eb6132fb104f64d0fc4313e36ea",
+    "people_check":  "licensed/free source as labelled; no generic person presented as a named person",
+    "notes":  "Koda selected and judged this exact file herself; helper placed it mechanically, no helper searching/QC. Query: Cavernous data center aisle. HAND-SEARCH RUNG after harvest.py script trail (query data center aisle server racks, NOT_FOUND after working 108 licence-clean clip pages: 24 Mixkit Restricted/personal-only licence traps, Coverr results off-subject, see rejected): real still animated, wide establishing view of a data-center room, long row of dark open server racks receding left, large empty raised-tile cold floor, clinical overhead light, 6000x4000 source, CC BY 2.0, Koda frame-checked; bright and clean rather than cavernous/dark with sparse blue indicator lights - wide aisle, dark racks and empty floor exact in substance, honest mismatch, Claude decides. Claude decides include/exclude.",
+    "options":  [
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY 2.0",
+                        "attribution":  "Carl Lender / Wikimedia Commons",
+                        "verdict":  "used",
+                        "why":  "HAND-SEARCH RUNG after harvest.py script trail (query data center aisle server racks, NOT_FOUND after working 108 licence-clean clip pages: 24 Mixkit Restricted/personal-only licence traps, Coverr results off-subject, see rejected): real still animated, wide establishing view of a data-center room, long row of dark open server racks receding left, large empty raised-tile cold floor, clinical overhead light, 6000x4000 source, CC BY 2.0, Koda frame-checked; bright and clean rather than cavernous/dark with sparse blue indicator lights - wide aisle, dark racks and empty floor exact in substance, honest mismatch, Claude decides"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py trail: long hallway in data center exact subject but free download Restricted personal-use only - licence reject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py trail: bluish data center hallway exact mood but Restricted personal-use only - licence reject"
+                    },
+                    {
+                        "page_url":  "https://mixkit.co/free-stock-video/datacenter-racks-7887/",
+                        "source":  "Mixkit",
+                        "licence":  "Mixkit Restricted License",
+                        "attribution":  "Mixkit",
+                        "verdict":  "rejected",
+                        "why":  "harvest.py trail + hand licence check on page: datacenter racks but Restricted License personal use - licence reject"
+                    },
+                    {
+                        "page_url":  "https://www.pexels.com/video/futuristic-neon-cityscape-at-night-34719182/",
+                        "source":  "Pexels",
+                        "licence":  "Pexels License",
+                        "attribution":  "Nicola Narracci / Pexels",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: thumbnail reads as blue rack aisle but page proves futuristic neon cityscape animation - wrong subject, rejected"
+                    },
+                    {
+                        "page_url":  "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+                        "source":  "Wikimedia Commons",
+                        "licence":  "CC BY-SA 3.0",
+                        "attribution":  "BalticServers.com / Wikimedia Commons",
+                        "verdict":  "rejected",
+                        "why":  "hand-search: dark blue-lit server wall fits mood but no wide aisle/empty floor - used for s0_2 instead"
+                    }
+                ]
+}
