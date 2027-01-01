@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_213933_short_b5",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T01:54:52-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_213933\\assets\\short_b5_stock.mp4",
+    "source":  "Koda synthetic AI",
+    "page_url":  "",
+    "download_url":  "",
+    "license":  "AI-generated (synthetic)",
+    "licence":  "AI-generated (synthetic)",
+    "attribution":  "Koda AI render, labelled synthetic",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  744032,
+    "sha256":  "d1f085c8e3cdf222bd57c5e073e22bc869f15558c4d2d5333a689c31526b149f",
+    "rung":  "synthetic",
+    "people_check":  "no generic person presented as named person",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: forklift warehouse loading dock. SYNTHETIC RUNG: script candidates failed Koda judging, Koda rendered AI image of exact shot and animated, frame-judged PASS, labelled AI. GAP: synthetic file is Koda-local (bytes/sha of Koda final), not yet transferred to PC target path - synthetic-local.",
+    "options":  [
+                    {
+                        "page_url":  "",
+                        "source":  "Koda synthetic AI",
+                        "licence":  "AI-generated (synthetic)",
+                        "attribution":  "Koda AI render, labelled synthetic",
+                        "verdict":  "used",
+                        "why":  "SYNTHETIC RUNG: script candidates failed Koda judging, Koda rendered AI image of exact shot and animated, frame-judged PASS, labelled AI. GAP: synthetic file is Koda-local (bytes/sha of Koda final), not yet transferred to PC target path - synthetic-local."
+                    }
+                ]
+}

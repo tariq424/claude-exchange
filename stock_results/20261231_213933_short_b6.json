@@ -1,0 +1,31 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20261231_213933_short_b6",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T01:55:00-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_213933\\assets\\short_b6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/forklift-carrying-wood-zzyjdp7q2v/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-forklift-carrying-wood-8191/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "width":  720,
+    "height":  1280,
+    "duration_sec":  8,
+    "bytes":  1550125,
+    "sha256":  "e30e50866d7af04accfe9b23e0d1ce2a9c0acbed26472dfaa728c3c3b9ce3182",
+    "rung":  "script",
+    "people_check":  "no generic person presented as named person",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: forklift pallets warehouse. SCRIPT RUNG harvest.py candidate accepted, Koda frame-judged, Coverr License verified; forklift carrying stacked load in warehouse, pallets approximate - honest mismatch",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/forklift-carrying-wood-zzyjdp7q2v/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "SCRIPT RUNG harvest.py candidate accepted, Koda frame-judged, Coverr License verified; forklift carrying stacked load in warehouse, pallets approximate - honest mismatch"
+                    }
+                ]
+}
