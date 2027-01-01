@@ -1,0 +1,21 @@
+{
+    "attribution":  "Coverr",
+    "license":  "Coverr License",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: warehouse boxes shipping. SCRIPT RUNG harvest.py candidate accepted, Koda frame-judged, Coverr License verified; worker shelving boxes warehouse",
+    "people_check":  "no generic person presented as named person",
+    "height":  1280,
+    "sha256":  "7b34cfca3be6f1b1a6d4e4dca89cec333946d68d8f29658595da972727cdcfc9",
+    "bytes":  1246845,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "https://coverr.co/videos/store-attendant-in-clothing-warehouse-r6edqltqjn/",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\short_b6_stock.mp4",
+    "source":  "Coverr",
+    "request_id":  "20270101_024353_short_b6",
+    "licence":  "Coverr License",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-store-attendant-in-clothing-warehouse-463/1080p.mp4",
+    "status":  "delivered",
+    "rung":  "script",
+    "delivered_at":  "2027-01-01T06:26:25-05:00",
+    "width":  720
+}

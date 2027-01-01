@@ -1,0 +1,21 @@
+{
+    "attribution":  "Pexels",
+    "license":  "Pexels License",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: worried businessman office. SCRIPT RUNG harvest.py candidate accepted, Koda frame-judged, Pexels License verified; businessman silhouette phone at office window, worried read",
+    "people_check":  "no generic person presented as named person",
+    "height":  1280,
+    "sha256":  "2f9303330a8f3f1447d9006d3ed0566e20baf7ba43588499783fdba4baf79bab",
+    "bytes":  950516,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "https://www.pexels.com/video/businessman-on-the-phone-7975468/",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\short_b1_stock.mp4",
+    "source":  "Pexels",
+    "request_id":  "20270101_024353_short_b1",
+    "licence":  "Pexels License",
+    "download_url":  "https://videos.pexels.com/video-files/7975468/7975468-hd_1920_1080_25fps.mp4",
+    "status":  "delivered",
+    "rung":  "script",
+    "delivered_at":  "2027-01-01T06:26:16-05:00",
+    "width":  720
+}

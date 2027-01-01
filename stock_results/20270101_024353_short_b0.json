@@ -1,0 +1,21 @@
+{
+    "attribution":  "Koda AI render, labelled synthetic",
+    "license":  "AI-generated (synthetic)",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: data center server corridor. SYNTHETIC RUNG stock candidates judge-failed, Koda rendered exact shot, AI-labelled, synthetic-local (file on Koda side, bytes/sha of Koda final, not yet transferred to PC); server corridor blue LEDs exact",
+    "people_check":  "no generic person presented as named person",
+    "height":  1280,
+    "sha256":  "fc16cf07b37a6c87f097a7b0857ef9f959ace2add551bc13bd4454d947ca338f",
+    "bytes":  4555941,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\short_b0_stock.mp4",
+    "source":  "Koda synthetic AI",
+    "request_id":  "20270101_024353_short_b0",
+    "licence":  "AI-generated (synthetic)",
+    "download_url":  "",
+    "status":  "delivered",
+    "rung":  "synthetic",
+    "delivered_at":  "2027-01-01T06:26:04-05:00",
+    "width":  720
+}

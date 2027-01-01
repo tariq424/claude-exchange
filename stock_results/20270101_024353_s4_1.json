@@ -1,0 +1,21 @@
+{
+    "attribution":  "Koda AI render, labelled synthetic",
+    "license":  "AI-generated (synthetic)",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: engineer control room screen. SYNTHETIC RUNG stock candidates judge-failed, Koda rendered exact shot, AI-labelled, synthetic-local (file on Koda side, bytes/sha of Koda final, not yet transferred to PC); engineer control room screens",
+    "people_check":  "no generic person presented as named person",
+    "height":  720,
+    "sha256":  "5f07c3ef52bda3b33e7a443971cd58b706f5552bf65ca08f429b67cb08397a5d",
+    "bytes":  644881,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\s4_1_stock.mp4",
+    "source":  "Koda synthetic AI",
+    "request_id":  "20270101_024353_s4_1",
+    "licence":  "AI-generated (synthetic)",
+    "download_url":  "",
+    "status":  "delivered",
+    "rung":  "synthetic",
+    "delivered_at":  "2027-01-01T06:26:32-05:00",
+    "width":  1280
+}

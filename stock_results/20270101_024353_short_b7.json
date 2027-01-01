@@ -1,0 +1,21 @@
+{
+    "attribution":  "Koda AI render, labelled synthetic",
+    "license":  "AI-generated (synthetic)",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: empty supermarket aisle. SYNTHETIC RUNG stock candidates judge-failed, Koda rendered exact shot, AI-labelled, synthetic-local (file on Koda side, bytes/sha of Koda final, not yet transferred to PC); empty stocked supermarket aisle exact",
+    "people_check":  "no generic person presented as named person",
+    "height":  1280,
+    "sha256":  "8ba71ba22e0ae0766be453befd8b70186263770c8e63174fbea1a25ad9aca6c8",
+    "bytes":  10299584,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\short_b7_stock.mp4",
+    "source":  "Koda synthetic AI",
+    "request_id":  "20270101_024353_short_b7",
+    "licence":  "AI-generated (synthetic)",
+    "download_url":  "",
+    "status":  "delivered",
+    "rung":  "synthetic",
+    "delivered_at":  "2027-01-01T06:26:25-05:00",
+    "width":  720
+}

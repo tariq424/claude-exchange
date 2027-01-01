@@ -1,0 +1,21 @@
+{
+    "attribution":  "Pexels",
+    "license":  "Pexels License",
+    "notes":  "Koda sole judge, late delivery 2027-01-01. Query: empty warehouse aisle. SCRIPT RUNG harvest.py candidate accepted, Koda frame-judged, Pexels License verified; empty warehouse racking aisle exact",
+    "people_check":  "no generic person presented as named person",
+    "height":  720,
+    "sha256":  "f44681f82959e50a0ef8a78c6a0458aa0468c8e5d2769bf8b6a261396360b607",
+    "bytes":  3077987,
+    "schema":  "stock-result/1",
+    "duration_sec":  8,
+    "page_url":  "https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\s1_0_stock.mp4",
+    "source":  "Pexels",
+    "request_id":  "20270101_024353_s1_0",
+    "licence":  "Pexels License",
+    "download_url":  "https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4",
+    "status":  "delivered",
+    "rung":  "script",
+    "delivered_at":  "2027-01-01T06:26:32-05:00",
+    "width":  1280
+}
