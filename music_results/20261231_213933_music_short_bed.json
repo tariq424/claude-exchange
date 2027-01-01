@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20261231_213933_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2026-12-31T21:54:35-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20261231_213933\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2325054,
+    "sha256":  "918d5b6aff6ee4f2e43209c4516d1a04a6d95cb63f5b3a9547f0b1a2c5287644",
+    "notes":  "Free library track (D1499; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3 Title: Sad Trio by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Sad Trio Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective underscore, piano violin and slow cello trio, steady quiet under narrator, 90s; pads and ambient textures specifically not claimed. Koda judged fit; honest mismatch noted."
+}
