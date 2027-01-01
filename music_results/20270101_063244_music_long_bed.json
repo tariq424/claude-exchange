@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270101_063244_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T06:43:06-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_063244\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162167,
+    "sha256":  "3f0fb4e86cfcbd9c34f5b25b37a8dbf89abb6dc710fc59e1b07c4148460e4930",
+    "notes":  "Free library track (D1506; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3 Title: Peaceful Desolation by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Peaceful Desolation Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective ambient underscore, soft piano, slow steady quiet under narrator, 90s; choir pads and deep drums specifically not claimed. Koda judged fit; honest mismatch noted."
+}
