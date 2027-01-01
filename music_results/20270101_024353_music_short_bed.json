@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270101_024353_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T02:55:25-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2324558,
+    "sha256":  "ded5c7aac7df3284a3ef53cbb9136042388c97a86d7f6405d3895790435138b3",
+    "notes":  "Free library track (D1501; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3 Title: Heartbreaking by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Heartbreaking Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective piano/strings underscore, slow steady quiet under narrator, 90s; pads, orchestral brass and timpani specifically not claimed. Koda judged fit; honest mismatch noted."
+}

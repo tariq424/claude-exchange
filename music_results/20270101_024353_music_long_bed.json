@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270101_024353_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T02:55:11-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_024353\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2393164,
+    "sha256":  "671e06e85d3b2b5218c5fb29e73a5160eff8c0426bca7f94eac5853f5d7fa8de",
+    "notes":  "Free library track (D1501; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3 Title: Meditation Impromptu 02 by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Meditation Impromptu 02 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective soft piano underscore, very calming, nothing startling, steady quiet under narrator, 90s; pads, orchestral brass and timpani specifically not claimed. Koda judged fit; honest mismatch noted."
+}
