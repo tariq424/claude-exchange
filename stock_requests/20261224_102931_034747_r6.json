@@ -1,0 +1,30 @@
+{
+ "schema": "stock-request-batch/1",
+ "batch_id": "20261224_102931_034747_r6",
+ "created_at": "2027-01-01T03:47:48",
+ "job_id": "20261224_102931",
+ "requests": [
+  {
+   "request_id": "20261224_102931_short_b8_recon",
+   "beat": "b8",
+   "kind": "short",
+   "generate": true,
+   "reconstruct": true,
+   "event": "fire",
+   "want": "video",
+   "media": "video",
+   "query": "Low angle looking up at a heavy cast metal corner fitting",
+   "shot": "Low angle looking up at a heavy cast metal corner fitting on a corrugated steel shipping container, a crane spreader locking onto it, port floodlights glowing in deep blue evening sky, 16:9, photorealistic, cinematic lighting. show the whole arc: the first flame or spark, the fire spreading, the smoke column rising, the scale at its height. A factual reconstruction of the real event from public data, photorealistic, no text.",
+   "orient": "portrait",
+   "people_allowed": true,
+   "ask": "Conjure one 9:16 portrait AI reconstruction video (8-15 s, one continuous shot) of this real event, from public data: Low angle looking up at a heavy cast metal corner fitting on a corrugated steel shipping container, a crane spreader locking onto it, port floodlights glowing in deep blue evening sky, 16:9, photorealistic, cinematic lighting. show the whole arc: the first flame or spark, the fire spreading, the smoke column rising, the scale at its height. A factual reconstruction of the real event from public data, photorealistic, no text. No text or captions burned in (the studio adds the AI RECONSTRUCTION label).",
+   "fallback_used": "makers",
+   "target_path": "F:\\videos_test\\jobs\\20261224_102931\\assets\\short_b8_recon.mp4",
+   "sent_at": 1798793267.8618531,
+   "attempt": 3,
+   "reask_at": 1798793195.1490052,
+   "reask_why": "delivered, but the picture does not decode (cannot identify image file 'F:\\\\videos_test\\\\jobs\\\\20261224_)",
+   "batch": "20261224_102931_034747_r6"
+  }
+ ]
+}
