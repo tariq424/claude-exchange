@@ -1,0 +1,37 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20270101_063244_s5_3",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-01T08:05:58-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270101_063244\\assets\\s5_3_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/american-flags-on-a-building/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-american-flags-on-a-building-1649/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  15.39,
+    "bytes":  8781979,
+    "sha256":  "7e9c447f294dc2b0fb0f625144f911634a4e55f88b478015a417c59965770c5b",
+    "people_check":  "AI-generated synthetic still, no real person",
+    "notes":  "Real stock (Koda frame-judged PASS): formal columned building facade with US flags, Coverr free licence, no watermark in frame. Guarded gate not shown. Candidate 2 Chrysler Building rejected (not government building).",
+    "query":  "government building flags",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/american-flags-on-a-building/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "Real stock (Koda frame-judged PASS): formal columned building facade with US flags, Coverr free licence, no watermark in frame. Guarded gate not shown. Candidate 2 Chrysler Building rejected (not government building)."
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/us-flag-near-the-chrysler-building/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "verdict":  "rejected",
+                        "why":  "harvest candidate 2: Chrysler Building with flag, not a government building - rejected"
+                    }
+                ]
+}
