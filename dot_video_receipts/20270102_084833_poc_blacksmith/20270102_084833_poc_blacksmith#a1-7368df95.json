@@ -1,0 +1,38 @@
+{
+  "schema": "dot-video-receipt/1",
+  "request_id": "20270102_084833_poc_blacksmith",
+  "attempt_id": "20270102_084833_poc_blacksmith#a1-7368df95",
+  "verdict": "accepted",
+  "status": "accepted",
+  "checked_at": "2027-01-02T14:10:08.647Z",
+  "fixture": true,
+  "no_new_generation": true,
+  "actual_pc_path": "F:\\videos_test\\dot-stock-harvest-poc\\koda-synthetic\\blacksmith_motion_retry.mp4",
+  "target_path": "F:\\videos_test\\dot-stock-harvest-poc\\koda-synthetic\\blacksmith_motion_retry.mp4",
+  "filename": "blacksmith_motion_retry.mp4",
+  "bytes": 5930942,
+  "sha256": "a399082a998c79224cb568db42d0c8ff181e5c1ead2309c60e371ff32bebccfc",
+  "playable": true,
+  "duration_sec": 6,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "genuine_motion": true,
+  "provider": "koda-direct-video",
+  "qc_method": "visual+technical",
+  "qc_pass": true,
+  "qc_reason": "Full decode on Dot cloud; 12 frames show raised and lowered hammer, contact sparks, continuous arm movement and stable framing. PC file and independently received Google Drive file match exact size/SHA256. Silent H264.",
+  "source": {
+    "transport": "google-drive",
+    "drive_file_id": "1-Fvi1eTjd78pndVYTwyjP2n_ZoqLJyL2"
+  },
+  "ready_metadata_origin": "Koda's exact queued READY payload in user-authorized PC Helper Queue Doc job D1525; Git publication was pending at verification time.",
+  "received_direct_to_cloud": true,
+  "pc_ack": {
+    "filename": "blacksmith_motion_retry.mp4",
+    "bytes": 5930942,
+    "sha256": "a399082a998c79224cb568db42d0c8ff181e5c1ead2309c60e371ff32bebccfc",
+    "playable": true
+  },
+  "notes": "Dot receipt belongs to Dot only, not a simulated helper acknowledgment. Close this fixture; do not regenerate."
+}
