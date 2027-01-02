@@ -1,0 +1,39 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20270102_012914_short_b5",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T02:09:37-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20270102_012914\\\\assets\\\\short_b5_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/relaxing-tropical-beach-vollwpo2hf/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-relaxing-tropical-beach-5075/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "ai_generated":  false,
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  15.52,
+    "bytes":  8072378,
+    "sha256":  "f56a721409b04445d72535773568f99bebfc57cbada80e73476843e6bd68e5c8",
+    "people_check":  "licensed stock, Koda frame-judged",
+    "notes":  "Koda selected and judged this exact clip herself after harvest.py trail; helper placed mechanically, no helper searching/QC. Query: mediterranean coast aerial olive. Real stock (Koda frame-judged PASS with note): aerial coastline curving away, beach and shore buildings; turquoise tropical-leaning water, olive groves/stone villages not clearly shown. Candidate 1 sunset ocean used for short_b6 instead.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/relaxing-tropical-beach-vollwpo2hf/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "Real stock (Koda frame-judged PASS with note): aerial coastline curving away, beach and shore buildings; turquoise tropical-leaning water, olive groves/stone villages not clearly shown. Candidate 1 sunset ocean used for short_b6 instead."
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/sun-shining-over-the-ocean-piplgoew3c/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest candidate 1: sunset beach, used for short_b6 coastline dusk instead"
+                    }
+                ]
+}
