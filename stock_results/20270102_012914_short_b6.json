@@ -1,0 +1,47 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20270102_012914_short_b6",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T02:25:31-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20270102_012914\\\\assets\\\\short_b6_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/sun-shining-over-the-ocean-piplgoew3c/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-sun-shining-over-the-ocean-2178/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "ai_generated":  false,
+    "width":  1920,
+    "height":  1080,
+    "duration_sec":  52.68,
+    "bytes":  28257019,
+    "sha256":  "999ebf893460b2fcb40ed232c112e0344e15c678ff34a47c82ad4eec18d5ca01",
+    "people_check":  "licensed stock, Koda frame-judged",
+    "notes":  "Koda selected and judged this exact clip herself after harvest.py trail; helper placed mechanically, no helper searching/QC. Query: mediterranean coastline dusk. Real stock (Koda frame-judged PASS): Mediterranean-style coastline at sunset/dusk, sun over calm sea and beach. Marina candidates rejected: woman foreground texting/strolling. Source clip is harvest candidate 1 of short_b5 query.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/sun-shining-over-the-ocean-piplgoew3c/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "Real stock (Koda frame-judged PASS): Mediterranean-style coastline at sunset/dusk, sun over calm sea and beach. Marina candidates rejected: woman foreground texting/strolling. Source clip is harvest candidate 1 of short_b5 query."
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/stroll-by-the-marina-at-dusk/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest candidate 1: woman strolling marina at dusk, person foreground - rejected"
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/texting-by-the-marina-at-dusk/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest candidate 2: woman texting by marina - rejected"
+                    }
+                ]
+}
