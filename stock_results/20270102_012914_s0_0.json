@@ -1,0 +1,39 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "20270102_012914_s0_0",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T02:34:53-05:00",
+    "target_path":  "F:\\\\videos_test\\\\jobs\\\\20270102_012914\\\\assets\\\\s0_0_stock.mp4",
+    "source":  "Coverr",
+    "page_url":  "https://coverr.co/videos/desert-in-california-w2nkhdjqki/",
+    "download_url":  "https://cdn.coverr.co/videos/coverr-desert-in-california-3673/1080p.mp4",
+    "license":  "Coverr License",
+    "licence":  "Coverr License",
+    "attribution":  "Coverr",
+    "ai_generated":  false,
+    "width":  1920,
+    "height":  1012,
+    "duration_sec":  8.05,
+    "bytes":  4671229,
+    "sha256":  "f68e6d7ce623a9b7a3b4facdf88eec293a68f65b6b76f8a88c71f98cd384d036",
+    "people_check":  "licensed stock, Koda frame-judged",
+    "notes":  "Koda selected and judged this exact clip herself after harvest.py trail; helper placed mechanically, no helper searching/QC. Query: desert crossroad ancient path. Real stock (Koda frame-judged PASS with note): sun-baked desert plain and distant hills under blue sky; ancient crossroads/stone roads not visible. Candidate 2 dune travelers at dusk rejected.",
+    "options":  [
+                    {
+                        "page_url":  "https://coverr.co/videos/desert-in-california-w2nkhdjqki/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "used",
+                        "why":  "Real stock (Koda frame-judged PASS with note): sun-baked desert plain and distant hills under blue sky; ancient crossroads/stone roads not visible. Candidate 2 dune travelers at dusk rejected."
+                    },
+                    {
+                        "page_url":  "https://coverr.co/videos/travelers-in-the-desert-w8tfgwrkyl/",
+                        "source":  "Coverr",
+                        "licence":  "Coverr License",
+                        "attribution":  "Coverr",
+                        "verdict":  "rejected",
+                        "why":  "harvest candidate 2: silhouetted travelers on dune at dusk, no crossroads - rejected"
+                    }
+                ]
+}
