@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270102_012914_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T01:45:17-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270102_012914\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162212,
+    "sha256":  "45bcb3a558c6b2d6d81e43ce9c526b0bf168334e23509d49be34de3dc435b216",
+    "notes":  "Free library track (D1515; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3 Title: Carefree by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Carefree Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light bouncy warm synths/keys, unobtrusive loopable quiet under narrator, 90s; soft four-on-the-floor exactly, ambient textures and slow cello not claimed. Koda judged fit; honest mismatch noted."
+}
