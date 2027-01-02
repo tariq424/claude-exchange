@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270102_075317_music_short_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T08:22:08-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270102_075317\\assets\\music_short_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162170,
+    "sha256":  "9645bbfb182d6c42e41f7280ff02c75c92ce842513db900ff5625a2b7510fde7",
+    "notes":  "Free library track (D1522; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3 Title: Gymnopedie No 1 by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Gymnopedie No 1 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: light classical elegant gentle piano (Satie), calming relaxed 77bpm, steady quiet under narrator, 90s; string quartet/cello/ambient not claimed, piano only. Koda judged fit; honest mismatch noted."
+}

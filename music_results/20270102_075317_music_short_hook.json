@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270102_075317_music_short_hook",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T08:21:43-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270102_075317\\assets\\music_short_hook.mp3",
+    "duration_sec":  20,
+    "bytes":  482024,
+    "sha256":  "6a2aae20ebd097887187138a40fd2def377ad90ae1c403993a5652847d7e035e",
+    "notes":  "Free library track (D1522; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clash%20Defiant.mp3 Title: Clash Defiant by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Clash Defiant Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 20s. Fit: dramatic orchestral opener, big drums and brass/choir swell, first 20s; clean closing hit not claimed, ends faded. Koda judged fit; honest mismatch noted."
+}
