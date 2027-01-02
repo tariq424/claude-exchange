@@ -1,0 +1,11 @@
+{
+    "schema":  "music-result/1",
+    "request_id":  "20270102_075317_music_long_bed",
+    "status":  "delivered",
+    "delivered_at":  "2027-01-02T08:14:46-05:00",
+    "target_path":  "F:\\videos_test\\jobs\\20270102_075317\\assets\\music_long_bed.mp3",
+    "duration_sec":  90,
+    "bytes":  2162198,
+    "sha256":  "33e009cb211c25e6b91115b42b34108a69f8ab06a4a2f6eb4575084b653895f1",
+    "notes":  "Free library track (D1521; bounded curl/ffmpeg). Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3 Title: Bittersweet by Kevin MacLeod (incompetech.com), CC BY - attribution required: \"Bittersweet Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\". Trimmed to 90s. Fit: somber reflective synth/cello/piano/choir, calming relaxed 73bpm, soft piano and pads with slow cello, quiet loopable under narrator, 90s. Koda judged fit; honest mismatch noted."
+}
